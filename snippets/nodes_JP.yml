@@ -1,91 +1,90 @@
 proxies:
 - alterId: 0
   cipher: auto
-  name: JP 🇯🇵 | @Raydikalx | 102B75
+  name: JP 🇯🇵 | @Raydikalx | A940D6
   network: ws
-  port: 13118
-  server: 140.83.57.20
-  tls: true
-  type: vmess
-  uuid: 1f01e389-fbcb-494c-e46a-210ec36329c2
-  ws-opts:
-    headers:
-      Host: sg.11160321.de5.net
-    path: /
-- alterId: 1
-  cipher: auto
-  name: 🇯🇵 日本 | JPN
-  network: tcp
-  port: 11777
-  server: lkqf7pi-g05.jp02-e3-vm0.entry.fr0528.art
-  skip-cert-verify: true
+  port: 80
+  server: 168.138.43.75
+  servername: null
   tls: false
   type: vmess
-  uuid: 8ba17b4b-600f-34d1-b082-548a7bc05d1e
-- alterId: 1
+  uuid: 11c3627f-31e8-4695-dfbd-34076e2f1f5d
+  ws-opts:
+    headers:
+      Host: 168.138.43.75
+    path: /cctv13.m3u8
+- alterId: 64
   cipher: auto
-  name: 🇯🇵 日本 | JPN 3
-  network: tcp
-  port: 21585
-  server: 2kgw7p9-g05.jp03-j7-vm0.entry.fr0528.art
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 8ba17b4b-600f-34d1-b082-548a7bc05d1e
-- alterId: 0
-  cipher: auto
-  name: 🇯🇵JP-139.162.117.173-1814
+  name: 🇯🇵JP-104.219.208.195-1373
   network: ws
-  port: 443
-  server: 139.162.117.173
+  port: 34001
+  server: 104.219.208.195
   servername: ''
   skip-cert-verify: true
   tls: true
   type: vmess
-  uuid: 927094d3-d678-4763-8591-e240d0bcae87
+  uuid: 418048af-a293-4b99-9b0c-98ca3580dd24
   ws-opts:
-    path: /chat
+    headers:
+      Host: www.56982071.xyz
+    path: /path/191019072927
+- alterId: 64
+  cipher: auto
+  name: 🇯🇵JP-152.70.103.195-1502
+  network: ws
+  port: 37206
+  server: 152.70.103.195
+  servername: ''
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  uuid: ff3fd078-99b5-46b6-8cd5-d48ff271719a
+  ws-opts:
+    headers:
+      Host: 152.70.103.195
+    path: /
+- alterId: 0
+  cipher: auto
+  name: 🇯🇵JP-168.110.63.247-0234
+  network: ws
+  port: 8081
+  server: 168.110.63.247
+  servername: ''
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  uuid: c3bde296-8e44-4b8c-a325-577d5b3cc7c8
+  ws-opts:
+    path: /
 - cipher: aes-256-gcm
   name: 🇯🇵 JP日本(mibei77.com 米贝节点分享)
-  password: '!!str 123456'
-  port: 5555
-  server: 47.74.24.29
-  type: ss
-- cipher: aes-256-gcm
-  name: '🇯🇵 JP日本(mibei77.com 米贝节点分享) #1'
-  password: '!!str 123456'
-  port: 5555
-  server: 47.74.18.249
-  type: ss
-- cipher: aes-256-gcm
-  name: '🇯🇵 JP日本(mibei77.com 米贝节点分享) #2'
-  password: '!!str 123456'
-  port: 5555
-  server: 47.245.54.15
-  type: ss
-- cipher: aes-256-gcm
-  name: '🇯🇵 JP日本(mibei77.com 米贝节点分享) #3'
-  password: '!!str 123456'
-  port: 5555
-  server: 47.245.32.129
-  type: ss
-- cipher: aes-256-gcm
-  name: '🇯🇵 JP日本(mibei77.com 米贝节点分享) #4'
   password: '!!str 123456'
   port: 5555
   server: 8.211.129.80
   type: ss
 - cipher: aes-256-gcm
-  name: '🇯🇵 JP日本(mibei77.com 米贝节点分享) #5'
+  name: '🇯🇵 JP日本(mibei77.com 米贝节点分享) #1'
+  password: '!!str 123456'
+  port: 5555
+  server: 47.245.54.15
+  type: ss
+- cipher: aes-256-gcm
+  name: '🇯🇵 JP日本(mibei77.com 米贝节点分享) #2'
   password: '!!str 123456'
   port: 5555
   server: 47.74.41.139
   type: ss
 - cipher: aes-256-gcm
-  name: '🇯🇵 JP日本(mibei77.com 米贝节点分享) #6'
+  name: '🇯🇵 JP日本(mibei77.com 米贝节点分享) #3'
   password: '!!str 123456'
   port: 5555
   server: 47.74.49.154
+  type: ss
+- cipher: aes-256-gcm
+  name: '🇯🇵 JP日本(mibei77.com 米贝节点分享) #4'
+  password: '!!str 123456'
+  port: 5555
+  server: 47.245.32.129
   type: ss
 - cipher: aes-128-gcm
   name: 🇯🇵JP-168.138.205.100-0245

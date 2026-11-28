@@ -1,18 +1,60 @@
 proxies:
 - alterId: 0
   cipher: auto
-  name: FR 🇫🇷 | @Raydikalx | 246A8D
+  name: FR 🇫🇷 | @Raydikalx | 8C32A6
   network: tcp
   port: 1270
-  server: 91.134.35.72
+  server: 79.137.99.183
   servername: xmfhlpy.com
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇫🇷FR-146.59.85.226-1344
+  network: ws
+  port: 443
+  server: 146.59.85.226
+  servername: ''
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+  ws-opts:
+    headers:
+      Host: pelang.org
+    path: linkvws
+- alterId: 0
+  cipher: auto
+  name: 🇫🇷FR-51.83.97.167-7482
+  network: ws
+  port: 80
+  server: 51.83.97.167
+  servername: ''
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  uuid: 6e7ef21f-4736-480e-93aa-1f7d54f28089
+  ws-opts:
+    path: /vmess
+- alpn:
+  - http/1.1
+  name: '🇫🇷 法国 | FRA #1'
+  network: ws
+  port: 443
+  server: 108.158.198.2
+  servername: dkfsoyk9ju2as.cloudfront.net
+  tls: true
+  type: vless
+  uuid: 7a42d986-f0b8-46e7-82cf-9516e168a613
+  ws-opts:
+    headers:
+      Host: dkfsoyk9ju2as.cloudfront.net
+    path: /fp=chrome
 - alpn:
   - http/1.1
   client-fingerprint: chrome
-  name: '🇫🇷 法国 | FRA #2'
+  name: '🇫🇷 法国 | FRA #3'
   network: ws
   port: 443
   server: 108.158.198.2
@@ -26,7 +68,7 @@ proxies:
       Host: dkfsoyk9ju2as.cloudfront.net
     path: /
 - client-fingerprint: chrome
-  name: '🇫🇷 法国 | FRA #3'
+  name: '🇫🇷 法国 | FRA #4'
   network: xhttp
   port: 443
   server: 167.82.64.7
@@ -40,51 +82,13 @@ proxies:
     mode: auto
     path: /
     x-padding-bytes: 100-1000
-- client-fingerprint: chrome
-  name: 🇫🇷FR_3|2.4MB/s
-  port: 443
-  server: 87.120.126.127
-  servername: mama147.baklajann.ru
-  tls: true
-  type: vless
-  uuid: 7a42d986-f0b8-46e7-82cf-9516e168a613
-- client-fingerprint: chrome
-  name: 🇫🇷FR_4|3.4MB/s
-  port: 443
-  server: 193.42.109.29
-  servername: mama1455.baklajann.ru
-  tls: true
-  type: vless
-  uuid: 7a42d986-f0b8-46e7-82cf-9516e168a613
-- alpn:
-  - http/1.1
-  name: 🇫🇷FR_5|3.2MB/s
-  network: ws
-  port: 443
-  server: 194.76.146.25
-  servername: app-base-njw3ky.pages.dev
-  tls: true
-  type: vless
-  uuid: 92e8d9dc-8e3b-4f81-a278-d18c6bf1b962
-  ws-opts:
-    headers:
-      Host: app-base-njw3ky.pages.dev
-    path: /ws?ip=194.76.146.25:443fp=chrome
-- alpn:
-  - http/1.1
-  name: 🇫🇷FR_6|3.1MB/s
-  network: ws
-  port: 443
-  server: 45.155.103.57
-  servername: app-base-njw3ky.pages.dev
-  tls: true
-  type: vless
-  uuid: 92e8d9dc-8e3b-4f81-a278-d18c6bf1b962
-  ws-opts:
-    headers:
-      Host: app-base-njw3ky.pages.dev
-    path: /ws?ip=45.155.103.57:443fp=chrome
 - name: '🇫🇷[www.v2nodes.com] vless-FR-1... #1'
+  port: 23576
+  server: 62.210.91.2
+  tls: false
+  type: vless
+  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
+- name: '🇫🇷[www.v2nodes.com] vless-FR-1... #2'
   network: ws
   port: 443
   server: ipfast.kingmna.com
@@ -96,8 +100,19 @@ proxies:
     headers:
       Host: fraboijji.global.ssl.fastly.net.
     path: /fp=chrome
+- name: '🇫🇷[www.v2nodes.com] vless-FR-1... #4'
+  network: ws
+  port: 80
+  server: 188.114.99.137
+  tls: false
+  type: vless
+  uuid: c762af05-2e92-4133-bc30-8cf45dd40a28
+  ws-opts:
+    headers:
+      Host: suh.cryptofront.uk
+    path: /
 - client-fingerprint: chrome
-  name: '🇫🇷[www.v2nodes.com] vless-FR-1... #4'
+  name: '🇫🇷[www.v2nodes.com] vless-FR-1... #6'
   network: ws
   port: 443
   server: ipfast.kingmna.com
@@ -109,7 +124,19 @@ proxies:
     headers:
       Host: fraboijji.global.ssl.fastly.net.
     path: /
-- name: '🇫🇷[www.v2nodes.com] vless-FR-1... #6'
+- name: '🇫🇷[www.v2nodes.com] vless-FR-1... #7'
+  network: ws
+  port: 14430
+  server: 138.124.70.41
+  servername: 138.124.70.41
+  tls: false
+  type: vless
+  uuid: 6cc745e3-4eb9-46c8-a4a1-85dee7b87edc
+  ws-opts:
+    headers:
+      Host: 138.124.70.41
+    path: /vless
+- name: '🇫🇷[www.v2nodes.com] vless-FR-1... #9'
   network: ws
   port: 80
   server: ov-france1.09vpn.com
@@ -121,12 +148,6 @@ proxies:
     headers:
       Host: ov-france1.09vpn.com
     path: /vless/
-- name: '🇫🇷[www.v2nodes.com] vless-FR-1... #7'
-  port: 23576
-  server: 62.210.91.2
-  tls: false
-  type: vless
-  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
 - name: 🇫🇷FR法国丨yoyapai.com\r
   password: humanity
   port: 443
@@ -169,6 +190,12 @@ proxies:
   server: 172.99.189.142
   type: ss
 - cipher: aes-256-gcm
+  name: '🇫🇷[www.v2nodes.com] ss-FR-1615... #7'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 167.17.64.175
+  type: ss
+- cipher: aes-256-gcm
   name: '🇫🇷[www.v2nodes.com] ss-FR-1615... #8'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
@@ -179,12 +206,6 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 23.162.152.22
-  type: ss
-- cipher: aes-256-gcm
-  name: '🏳[www.v2nodes.com] ss- #7'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.109.228.110
   type: ss
 - name: FR_speednode_0007
   port: 6103

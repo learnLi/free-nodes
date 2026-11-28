@@ -1,21 +1,6 @@
 proxies:
 - alterId: 0
   cipher: auto
-  name: 🇰🇷KR-132.145.80.230-0236
-  network: ws
-  port: 80
-  server: 132.145.80.230
-  servername: ''
-  skip-cert-verify: true
-  tls: false
-  type: vmess
-  uuid: 5155860e-d07d-46c3-9128-3afbd84626c7
-  ws-opts:
-    headers:
-      Host: kr02.a0a.xyz
-    path: /
-- alterId: 0
-  cipher: auto
   name: 🇰🇷KR-138.2.122.225-0084
   network: ws
   port: 443
@@ -29,6 +14,34 @@ proxies:
     headers:
       Host: lg30.cfcdn3.xyz
     path: /ray
+- alterId: 0
+  cipher: auto
+  name: 🇰🇷KR-146.56.162.25-1416
+  network: ws
+  port: 443
+  server: 146.56.162.25
+  servername: ''
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 91646f9a-b4e9-4aca-bfe3-8892b3e58fe7
+  ws-opts:
+    headers:
+      Host: lg30.cfcdn3.xyz
+    path: /ray
+- alterId: 0
+  cipher: auto
+  name: 🇰🇷KR-211.177.40.235-7495
+  network: ws
+  port: 30001
+  server: 211.177.40.235
+  servername: p3.chigua.tk
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  uuid: ffffffff-ffff-ffff-ffff-ffffffffffff
+  ws-opts:
+    path: /vmess
 - cipher: aes-256-cfb
   name: shadowsocks-1827145973
   password: qwerREWQ@@

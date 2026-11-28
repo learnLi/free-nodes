@@ -1,30 +1,42 @@
 proxies:
+- alterId: 64
+  cipher: auto
+  name: CN 🇨🇳 | @Raydikalx | 7CFD90
+  network: ws
+  port: 30004
+  server: 192.74.236.148
+  servername: www.91334565.xyz
+  tls: true
+  type: vmess
+  uuid: 418048af-a293-4b99-9b0c-98ca3580dd24
+  ws-opts:
+    path: /path/1733477783705
 - alterId: 0
   cipher: auto
-  name: CN 🇨🇳 | @Raydikalx | 0B9564
+  name: CN 🇨🇳 | @Raydikalx | B50C46
   network: ws
   port: 10086
   server: 120.48.133.162
   servername: ''
   tls: false
   type: vmess
-  uuid: a01e5d56-464f-45b9-b600-164db4700162
-  ws-opts: {}
-- alterId: 64
-  cipher: auto
-  name: 🇺🇸 美国-001
-  network: ws
-  port: 30004
-  server: 192.74.236.148
-  servername: ''
-  tls: true
-  type: vmess
-  uuid: 418048af-a293-4b99-9b0c-98ca3580dd24
+  uuid: fde10e39-48bb-4dcf-b3ba-71d711323a54
   ws-opts:
-    headers:
-      Host: www.91334565.xyz
-    path: /path/1733477783705
-- name: '🇨🇳 CN_53 #1'
+    path: /?TELEGRAM--BYA--@V2ray_AM---@V2ray_AM@V2ray_AM---@V2ray_AM@V2ray_AM---@V2ray_AM@V2ray_AM---@V2ray_AM@V2ray_AM---@V2ray_AM@V2ray_AM---@V2ray_AM@V2ray_AM---@V2ray_AM@V2ray_AM---@V2ray_AM
+- alterId: 0
+  cipher: auto
+  name: 🇨🇳CN-218.76.244.216-0005
+  network: ws
+  port: 30281
+  server: 218.76.244.216
+  servername: ''
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  uuid: 3f421e27-5bf8-40c9-86cb-7b8c41dddea2
+  ws-opts:
+    path: /lXvA0Vse/
+- name: '🇨🇳 CN_53 #2'
   password: 40a8a71b-91d3-4b63-9907-5e12ad2259c1
   port: 20101
   server: sclass-01.catcat321.com
