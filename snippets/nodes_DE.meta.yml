@@ -1,48 +1,32 @@
 proxies:
 - alterId: 0
   cipher: auto
-  name: DE 🇩🇪 | @Raydikalx | 00D302
-  network: tcp
-  port: 54738
-  server: 109.70.74.94
-  servername: ''
-  tls: false
-  type: vmess
-  uuid: c430cc57-5dfe-4406-8bc6-21be059b2cd8
-- alterId: 0
-  cipher: auto
-  name: DE 🇩🇪 | @Raydikalx | 1028F3
-  network: tcp
-  port: 19829
-  server: 109.70.74.217
-  servername: ''
-  tls: false
-  type: vmess
-  uuid: 2c00cd64-2ba3-4400-b227-04be9bddb15a
-- alterId: 0
-  cipher: auto
-  name: DE 🇩🇪 | @Raydikalx | 18928B
+  name: DE 🇩🇪 | @Raydikalx | 165088
   network: ws
-  port: 8080
-  server: octpus1.gsmonline.ir
-  servername: ''
-  tls: false
+  port: 443
+  server: 64.188.106.254
+  servername: renderer-stream-2-62.mirra.now
+  tls: true
   type: vmess
-  uuid: 1be76d49-cdfe-4ef0-bf88-fcf80618ae42
+  uuid: db50a20e-7ff5-4e70-948f-17cc9ca7c154
   ws-opts:
     headers:
-      Host: snapp.ir
-    path: /
+      Host: renderer-stream-2-62.mirra.now
+    path: /api/v1/gpu-stream/socket
 - alterId: 0
   cipher: auto
-  name: DE 🇩🇪 | @Raydikalx | 2343B2
-  network: tcp
-  port: 9443
-  server: ar.paydar.site
-  servername: ''
-  tls: false
+  name: DE 🇩🇪 | @Raydikalx | 1E5553
+  network: ws
+  port: 443
+  server: qexQourmGimzvkWY.v.3dns.vip
+  servername: qexQourmGimzvkWY.v.3dns.vip
+  tls: true
   type: vmess
-  uuid: b092208e-5589-4206-ab8e-d15df701b958
+  uuid: 88888888-8888-8888-8888-888888888888
+  ws-opts:
+    headers:
+      Host: qexQourmGimzvkWY.v.3dns.vip
+    path: /ws-vmess
 - alterId: 0
   cipher: auto
   name: DE 🇩🇪 | @Raydikalx | 238226
@@ -70,24 +54,14 @@ proxies:
     path: /api/v1/gpu-stream/socket
 - alterId: 0
   cipher: auto
-  name: DE 🇩🇪 | @Raydikalx | 3A6795
+  name: DE 🇩🇪 | @Raydikalx | 4E2A76
   network: tcp
-  port: 10916
-  server: afshin.sub-daltoon.ir
-  servername: ''
-  tls: false
+  port: 443
+  server: 45.131.153.56
+  servername: de.zhou-yufan.com
+  tls: true
   type: vmess
-  uuid: 744cf0f9-9fc6-4929-8de9-34b346408558
-- alterId: 0
-  cipher: auto
-  name: DE 🇩🇪 | @Raydikalx | 4143B3
-  network: tcp
-  port: 38555
-  server: 109.70.74.198
-  servername: ''
-  tls: false
-  type: vmess
-  uuid: db8026b4-28d7-42ad-8cb2-80ce91a6ad4c
+  uuid: f38e591d-d13a-4c30-9763-6be3ad65f3ec
 - alterId: 0
   cipher: auto
   name: DE 🇩🇪 | @Raydikalx | 53A099
@@ -102,6 +76,60 @@ proxies:
     headers:
       Host: kentspark.org
     path: /linkvws
+- alterId: 0
+  cipher: auto
+  name: DE 🇩🇪 | @Raydikalx | 5D4C54
+  network: ws
+  port: 443
+  server: xIvYT9T3GrgoRgc5.v.3dns.vip
+  servername: xIvYT9T3GrgoRgc5.v.3dns.vip
+  tls: true
+  type: vmess
+  uuid: 88888888-8888-8888-8888-888888888888
+  ws-opts:
+    headers:
+      Host: xIvYT9T3GrgoRgc5.v.3dns.vip
+    path: /ws-vmess
+- alterId: 0
+  cipher: auto
+  name: DE 🇩🇪 | @Raydikalx | 6ADF21
+  network: tcp
+  port: 27501
+  server: 191.96.94.50
+  servername: ''
+  tls: false
+  type: vmess
+  uuid: 93842911-bc7f-47e9-a036-904d205b3d11
+- alterId: 0
+  cipher: auto
+  name: DE 🇩🇪 | @Raydikalx | 72A1B1
+  network: tcp
+  port: 28110
+  server: 91.107.255.181
+  servername: ''
+  tls: false
+  type: vmess
+  uuid: 753fa7bf-b0be-4c2e-adbe-7e49977f1e3d
+- alterId: 0
+  cipher: auto
+  name: DE 🇩🇪 | @Raydikalx | 754B6C
+  network: tcp
+  port: 28111
+  server: 46.224.171.220
+  servername: ''
+  tls: false
+  type: vmess
+  uuid: c8157082-1ed4-4504-9245-57425320c465
+- alterId: 0
+  cipher: auto
+  name: DE 🇩🇪 | @Raydikalx | 75ED1D
+  network: tcp
+  port: 30553
+  server: 109.70.74.113
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  uuid: 1806f2cf-ba89-4c53-990f-81aa7d89cf78
 - alterId: 0
   cipher: auto
   name: DE 🇩🇪 | @Raydikalx | 8A637D
@@ -124,107 +152,90 @@ proxies:
   uuid: e147fa91-0c93-4bf8-af6c-02ca5179f585
 - alterId: 0
   cipher: auto
-  name: DE 🇩🇪 | @Raydikalx | A6D7D3
-  network: tcp
-  port: 20402
-  server: 109.70.74.135
-  servername: ''
-  tls: false
-  type: vmess
-  uuid: 6ae9de27-c255-4620-ab40-097dd6a89478
-- alterId: 0
-  cipher: auto
-  name: DE 🇩🇪 | @Raydikalx | CCFAC6
-  network: tcp
-  port: 2085
-  server: 51.83.52.172
-  servername: ''
-  tls: false
-  type: vmess
-  uuid: 2c72c667-093c-47a5-a108-493c93282b57
-- alterId: 0
-  cipher: auto
-  name: DE 🇩🇪 | @Raydikalx | DCDD20
-  network: tcp
-  port: 30553
-  server: 109.70.74.113
-  servername: ''
-  tls: false
-  type: vmess
-  uuid: ef7de3d4-d488-4506-b01d-8b6fe6d3aad8
-- alterId: 0
-  cipher: auto
-  name: DE 🇩🇪 | @Raydikalx | EFF254
+  name: DE 🇩🇪 | @Raydikalx | 95F1F3
   network: ws
-  port: 443
-  server: 142.132.178.99
-  servername: apjhdggyx.com
-  tls: true
+  port: 16632
+  server: m.cnmjin.net
+  tls: false
   type: vmess
-  uuid: 5f72f180-b21b-4b7a-8484-240759012604
+  uuid: 21af4a11-cf99-4370-bdd7-8a50cd0c6c49
   ws-opts:
     headers:
-      Host: apjhdggyx.com
-    path: /5f72f180-b21b-4b7a-8484-240759096785
+      Host: e176d51869ea80390a96391ec8361f3f.mobgslb.tbcache.com
+    path: /
 - alterId: 0
   cipher: auto
-  name: 🇩🇪DE-45.76.88.37-7902
+  name: MY 🇲🇾 | @Raydikalx | E7C7DE
   network: ws
-  port: 2087
-  server: 45.76.88.37
+  port: 43063
+  server: 47.250.45.234
+  tls: false
+  type: vmess
+  uuid: c77f48f5-4be3-4461-b52b-49998e7b897b
+  ws-opts:
+    headers:
+      Host: 47.250.45.234
+    path: /arki
+- alterId: 0
+  cipher: auto
+  name: US VMESS-02 | free-nodes
+  network: ws
+  port: 16648
+  server: fctwi.xiaoyan.io
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  uuid: 967fbc94-fccd-46c2-9241-be92d4906186
+  ws-opts:
+    headers:
+      Host: 86714acc4cc5924e812db1c117db832f.mobgslb.tbcache.com
+    path: /
+- alterId: 0
+  cipher: auto
+  name: 🇩🇪DE-130.162.47.123-8052
+  network: ws
+  port: 6854
+  server: 130.162.47.123
+  servername: ''
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: b5f7e932-f730-4ad2-b425-40977b9db332
+  ws-opts:
+    path: /zBLPou
+- alterId: 0
+  cipher: auto
+  name: 🇩🇪DE-138.68.90.231-2437
+  network: ws
+  port: 8080
+  server: 138.68.90.231
   servername: ''
   skip-cert-verify: true
   tls: false
   type: vmess
-  uuid: d5350465-ab63-4d30-ebda-5cbe0751cbd6
-  ws-opts:
-    path: /
-- alpn:
-  - http/1.1
-  client-fingerprint: firefox
-  name: '🇩🇪 德国 | DEU #10'
-  network: ws
-  port: 443
-  server: woodgrain.filnex.baby
-  servername: larchbank.elvano.website
-  tls: true
-  type: vless
-  udp: true
-  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
+  uuid: 294ffdc3-5942-45ae-a154-dc6c92eacf1d
   ws-opts:
     headers:
-      Host: woodgrain.filnex.baby
-    path: /api/de2/stream
-- client-fingerprint: chrome
-  name: '🇩🇪 德国 | DEU #4'
-  port: 16893
-  server: 91.107.185.86
-  servername: play.google.com
-  tls: true
-  type: vless
-  uuid: 80256d6f-7cd3-4a3a-8df6-2981e52551dc
+      Host: 138.68.90.231
+    path: /cctv13/hd.m3u8
 - alpn:
   - h2
-  - http/1.1
   client-fingerprint: firefox
-  name: '🇩🇪 德国 | DEU #7'
-  network: xhttp
+  grpc-opts:
+    grpc-service-name: ''
+  name: '🇩🇪 德国 | DEU #11'
+  network: grpc
   port: 443
-  server: sunfield.moltex.click
-  servername: fennel.moltex.click
+  server: pebble.gerqix.online
+  servername: windlass.gerqix.online
   tls: true
   type: vless
-  udp: true
   uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
-  xhttp-opts:
-    host: sunfield.moltex.click
-    mode: auto
-    path: /api/de1/sync
 - alpn:
   - h2
   - http/1.1
   client-fingerprint: firefox
-  name: '🇩🇪 德国 | DEU #8'
+  name: '🇩🇪 德国 | DEU #12'
   network: xhttp
   port: 443
   server: prairie.moltex.click
@@ -238,11 +249,43 @@ proxies:
     mode: auto
     path: /api/de2/sync
 - alpn:
+  - http/1.1
+  client-fingerprint: firefox
+  name: '🇩🇪 德国 | DEU #14'
+  network: ws
+  port: 443
+  server: woodgrain.filnex.baby
+  servername: larchbank.elvano.website
+  tls: true
+  type: vless
+  udp: true
+  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
+  ws-opts:
+    headers:
+      Host: woodgrain.filnex.baby
+    path: /api/de2/stream
+- alpn:
+  - http/1.1
+  client-fingerprint: firefox
+  name: '🇩🇪 德国 | DEU #15'
+  network: ws
+  port: 443
+  server: 81.200.158.26
+  servername: bookcloth.merlano.monster
+  tls: true
+  type: vless
+  udp: true
+  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
+  ws-opts:
+    headers:
+      Host: foliose.merlano.monster
+    path: /api/de2/stream
+- alpn:
   - h2
   client-fingerprint: firefox
   grpc-opts:
     grpc-service-name: ''
-  name: '🇩🇪 德国 | DEU #9'
+  name: '🇩🇪 德国 | DEU #16'
   network: grpc
   port: 443
   server: cobblestone.merlano.monster
@@ -252,15 +295,106 @@ proxies:
   uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
 - alpn:
   - h2
+  - http/1.1
+  client-fingerprint: firefox
+  name: '🇩🇪 德国 | DEU #2'
+  port: 443
+  server: sunfield.moltex.click
+  servername: fennel.moltex.click
+  tls: true
+  type: vless
+  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
+- client-fingerprint: chrome
+  name: '🇩🇪 德国 | DEU #4'
+  port: 16893
+  server: 91.107.185.86
+  servername: play.google.com
+  tls: true
+  type: vless
+  uuid: 80256d6f-7cd3-4a3a-8df6-2981e52551dc
+- client-fingerprint: chrome
+  encryption: mlkem768x25519plus.native.0rtt.7uOyrccvTH3o41kiN6Rqh7gb3jyvBhcLGhaXL2e1K3o
+  name: '🇩🇪 德国 | DEU #5'
+  network: ws
+  port: 42130
+  server: enter.toyotacamry2026.ir
+  servername: login.zanjanphone.ir
+  tls: true
+  type: vless
+  udp: true
+  uuid: 2729e79d-1638-403d-b55c-83c2182a7ea0
+  ws-opts:
+    headers:
+      Host: login.zanjanphone.ir
+    path: /
+- client-fingerprint: chrome
+  name: '🇩🇪 德国 | DEU #8'
+  network: ws
+  port: 443
+  server: 104.26.14.111
+  servername: cj1-e06.pages.dev
+  tls: true
+  type: vless
+  udp: true
+  uuid: 9be9e1e4-d1fc-4423-b22d-cd07a4381acb
+  ws-opts:
+    headers:
+      Host: cj1-e06.pages.dev
+    path: /fp=random
+- alpn:
+  - h2
+  client-fingerprint: firefox
+  grpc-opts:
+    grpc-service-name: ''
+  name: '🇩🇪 德国 | DEU #9'
+  network: grpc
+  port: 443
+  server: sandstone.gerqix.online
+  servername: sandstone.gerqix.online
+  tls: true
+  type: vless
+  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
+- alpn:
+  - h2
   client-fingerprint: firefox
   grpc-opts:
     grpc-mode: gun
     grpc-service-name: glush.de5.v1
-  name: '🇩🇪 德国 | DEU 4 #1'
+  name: 🇩🇪 德国 | DEU 11
   network: grpc
   port: 443
   server: cobblestone.merlano.monster
   servername: cobblestone.merlano.monster
+  tls: true
+  type: vless
+  udp: true
+  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
+- alpn:
+  - h2
+  client-fingerprint: firefox
+  grpc-opts:
+    grpc-mode: gun
+    grpc-service-name: glush.de6.v1
+  name: '🇩🇪 德国 | DEU 4 #1'
+  network: grpc
+  port: 443
+  server: sandstone.gerqix.online
+  servername: sandstone.gerqix.online
+  tls: true
+  type: vless
+  udp: true
+  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
+- alpn:
+  - h2
+  client-fingerprint: firefox
+  grpc-opts:
+    grpc-mode: gun
+    grpc-service-name: glush.de2.v1
+  name: 🇩🇪 德国 | DEU 6
+  network: grpc
+  port: 443
+  server: pebble.gerqix.online
+  servername: windlass.gerqix.online
   tls: true
   type: vless
   udp: true
@@ -344,36 +478,40 @@ proxies:
     headers:
       Host: lagoon.gerqix.online
     path: /api/de5/streamfp=firefox
-- name: ᴛᴇʟᴇɢʀᴀᴍ ɪᴅ = @ꜰxxɴᴇᴛ🐞
-  password: 2vwMMy8t5Sjl5lfK9dNF1OrU9d0K25V2RNWLbTKwJ6o
+- alpn:
+  - http/1.1
+  client-fingerprint: firefox
+  name: '🇩🇪[www.v2nodes.com] vless-DE-1... #6'
+  network: ws
   port: 443
-  server: pixelcast.wwwinternetvideo.click
-  skip-cert-verify: true
-  sni: pixelcast.wwwinternetvideo.click
-  tls: false
-  type: hysteria2
-- name: ᴛᴇʟᴇɢʀᴀᴍ ɪᴅ = @ꜰxxɴᴇᴛ🦔
-  password: zhangyang
-  port: 6443
-  server: 130.61.50.75
-  skip-cert-verify: true
-  sni: 130.61.50.75
-  tls: false
-  type: hysteria2
-- name: ᴛᴇʟᴇɢʀᴀᴍ ɪᴅ = @ꜰxxɴᴇᴛ🩹
-  password: umnDU7jgFYUjpVjVM2sW9HL0rRYLJNgzVwRu2HzWEhyZKkRx
+  server: sienna.merlano.monster
+  servername: sienna.merlano.monster
+  tls: true
+  type: vless
+  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
+  ws-opts:
+    headers:
+      Host: sienna.merlano.monster
+    path: /api/de4/stream
+- cipher: 2022-blake3-chacha20-poly1305
+  name: 🇩🇪 DE德国(mibei77.com 米贝节点分享)
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
   port: 443
-  server: de.1.22.washing.help
-  skip-cert-verify: true
-  sni: germany1.h2corp.local
-  tls: false
-  type: hysteria2
+  server: 47.254.167.157
+  type: ss
 - cipher: 2022-blake3-chacha20-poly1305
   name: '🇩🇪 DE德国(mibei77.com 米贝节点分享) #1'
   password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
   port: 443
   server: 47.254.128.109
   type: ss
+- cipher: 2022-blake3-chacha20-poly1305
+  name: '🇩🇪 德国 | DEU #7'
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  port: 443
+  server: 47.254.143.169
+  type: ss
+  udp: true
 - cipher: 2022-blake3-chacha20-poly1305
   name: '🇩🇪DE_1|2.5MB/s #1'
   password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
@@ -411,7 +549,7 @@ proxies:
   name: '🇩🇪[www.v2nodes.com] ss-DE-1624... #2'
   password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
   port: 443
-  server: 47.254.167.157
+  server: 47.254.170.95
   type: ss
 - name: DE_speednode_0003
   password: None

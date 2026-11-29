@@ -1,49 +1,49 @@
 {
-  "total": 871,
+  "total": 893,
   "egress": {
-    "ip": "3.41.210.136",
+    "ip": "20.51.119.181",
     "method": "direct",
     "country": "United States",
-    "city": "Washington",
-    "org": "Amazon.com, Inc."
+    "city": "Quincy",
+    "org": "Microsoft Corporation"
   },
-  "tcp_applicable": 803,
-  "tcp_ok": 674,
-  "tcp_rate": "83.9%",
-  "tls_applicable": 355,
-  "tls_ok": 323,
-  "tls_rate": "91.0%",
-  "quic_applicable": 68,
+  "tcp_applicable": 835,
+  "tcp_ok": 703,
+  "tcp_rate": "84.2%",
+  "tls_applicable": 388,
+  "tls_ok": 354,
+  "tls_rate": "91.2%",
+  "quic_applicable": 58,
   "quic_ok": 0,
   "quic_rate": "0.0%",
-  "udp_skipped": 68,
+  "udp_skipped": 58,
   "refs": [
     {
       "host": "1.1.1.1",
       "port": 443,
       "ok": true,
-      "ms": 3,
+      "ms": 5,
       "err": ""
     },
     {
       "host": "8.8.8.8",
       "port": 443,
       "ok": true,
-      "ms": 3,
+      "ms": 5,
       "err": ""
     },
     {
       "host": "github.com",
       "port": 443,
       "ok": true,
-      "ms": 3,
+      "ms": 4,
       "err": ""
     }
   ],
   "by_type": {
     "anytls": {
-      "total": 10,
-      "ok": 10
+      "total": 6,
+      "ok": 5
     },
     "http": {
       "total": 30,
@@ -55,23 +55,23 @@
     },
     "socks5": {
       "total": 3,
-      "ok": 2
+      "ok": 3
     },
     "ss": {
-      "total": 252,
-      "ok": 204
+      "total": 251,
+      "ok": 206
     },
     "trojan": {
-      "total": 124,
-      "ok": 117
+      "total": 123,
+      "ok": 116
     },
     "vless": {
-      "total": 183,
-      "ok": 180
+      "total": 208,
+      "ok": 205
     },
     "vmess": {
-      "total": 197,
-      "ok": 131
+      "total": 210,
+      "ok": 138
     },
     "wireguard": {
       "total": 3,
@@ -80,7 +80,7 @@
   },
   "by_type_quic": {
     "hysteria2": {
-      "total": 68,
+      "total": 58,
       "ok": 0
     }
   }

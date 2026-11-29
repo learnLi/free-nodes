@@ -1,14 +1,4 @@
 proxies:
-- alterId: 0
-  cipher: auto
-  name: SE 🇸🇪 | @Raydikalx | 03C877
-  network: tcp
-  port: 1270
-  server: leviko-se3307.shopingggg.ir
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - name: '🇸🇪[www.v2nodes.com] vless-SE-1... #1'
   network: ws
   port: 443
@@ -46,9 +36,14 @@ proxies:
     headers:
       Host: ws.dhafhdtjdti.site
     path: /
-- name: 🇸🇪233376 | ⚡️Telegram = t.me/L...
-  password: b30a65eb02a5574777e74d752169bfcdbbde5da18317119f12d2f8404cd31e01
-  port: 31443
-  server: 172.232.136.76
-  tls: false
-  type: hysteria2
+- client-fingerprint: firefox
+  grpc-opts:
+    grpc-service-name: 138-124-86-230-sslip-io
+  name: '🇸🇪[www.v2nodes.com] vless-SE-1... #4'
+  network: grpc
+  port: 48115
+  server: 138.124.86.230
+  servername: 138-124-86-230.sslip.io
+  tls: true
+  type: vless
+  uuid: b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b
