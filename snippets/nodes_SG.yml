@@ -1,56 +1,21 @@
 proxies:
 - alterId: 0
   cipher: auto
-  name: SG VMESS-04 | free-nodes
+  name: SG 🇸🇬 | @Raydikalx | F8FF1A
   network: ws
-  port: 16618
-  server: fctwi.xiaoyan.io
-  tls: false
-  type: vmess
-  uuid: 967fbc94-fccd-46c2-9241-be92d4906186
-  ws-opts:
-    headers:
-      Host: 86714acc4cc5924e812db1c117db832f.mobgslb.tbcache.com
-    path: /
-- alterId: 0
-  cipher: auto
-  name: SG 🇸🇬 | @Raydikalx | 290599
-  network: none
-  port: 8443
-  server: 13.250.114.194
-  tls: false
-  type: vmess
-  uuid: 9dcb8d73-cc0b-4fcc-a12d-d7affb56267c
-- alterId: 0
-  cipher: auto
-  name: SG 🇸🇬 | @Raydikalx | ABC357
-  network: ws
-  port: 31414
-  server: sg-transit-3.nebulacloud.win
-  skip-cert-verify: true
+  port: 443
+  server: superjinx-production-3aac.up.railway.app
+  servername: superjinx-production-3aac.up.railway.app
   tls: true
   type: vmess
-  uuid: dfa9f875-3805-49d9-8636-46b6899be24e
+  uuid: d0b644a4-df8f-4195-8cc5-d9915e368ca2
   ws-opts:
     headers:
-      Host: sg-transit-3.nebulacloud.win
-    path: /getData/us
+      Host: superjinx-production-3aac.up.railway.app
+    path: /cdn/82b3976f-b7c9-462d-80dd-6ee426d5a410/m?ed=2560
 - alterId: 0
   cipher: auto
-  name: SG 🇸🇬 | @Raydikalx | F7373E
-  network: ws
-  port: 36801
-  server: cindy50.ceoiii.com
-  tls: false
-  type: vmess
-  uuid: a6ab6513-6ec3-327f-a068-b89fe72954b8
-  ws-opts:
-    headers:
-      Host: ajax.microsoft.com
-    path: /hls/cctv5phd.m3u8
-- alterId: 0
-  cipher: auto
-  name: 🇸🇬SG-15.235.147.186-0101
+  name: 🇸🇬SG-15.235.147.186-0057
   network: ws
   port: 80
   server: 15.235.147.186
@@ -63,15 +28,46 @@ proxies:
     headers:
       Host: 15.235.147.186
     path: /sshkit/Ertusg86/635014638c264/
+- alterId: 64
+  cipher: auto
+  name: 🇸🇬SG-159.223.94.156-5143
+  network: ws
+  port: 80
+  server: 159.223.94.156
+  servername: ''
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  uuid: 533724ad-58ef-4147-88dc-9da523c15fc4
+  ws-opts:
+    path: /anti13.zingfast.vn
+- cipher: rc4-md5
+  name: shadowsocks-1827147315
+  password: 14fFPrbezE3HDZzsMOr6
+  port: 8080
+  server: 68.183.227.4
+  type: ss
 - cipher: aes-256-gcm
-  name: 🇸🇬SG-149.88.106.73-0190
+  name: 🇸🇬SG-149.88.106.73-0154
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 149.88.106.73
   type: ss
 - cipher: aes-256-gcm
-  name: '🇸🇬[www.v2nodes.com] ss-SG-1615... #1'
+  name: '🇸🇬[www.v2nodes.com] ss-SG-1615... #3'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 149.88.106.74
+  type: ss
+- cipher: aes-256-gcm
+  name: '🇸🇬[www.v2nodes.com] ss-SG-1615... #4'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 149.88.107.74
+  type: ss
+- cipher: aes-256-gcm
+  name: '🇸🇬[www.v2nodes.com] ss-SG-1615... #5'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 149.88.107.47
   type: ss
