@@ -1,81 +1,30 @@
 proxies:
 - alterId: 0
   cipher: auto
-  name: HK 🇭🇰 | @Raydikalx | 02123C
+  name: HK 🇭🇰 | @Raydikalx | 037F5D
   network: ws
   port: 443
-  server: 6jdvarazgu3qqr6q.v.3dns.vip
-  servername: 6JDvArazgU3qQR6Q.v.3dns.vip
+  server: 47.76.57.83
+  servername: vah4urdzl3jdx5r2.v.3dns.vip
   tls: true
   type: vmess
   uuid: 88888888-8888-8888-8888-888888888888
   ws-opts:
-    headers:
-      Host: 6JDvArazgU3qQR6Q.v.3dns.vip
     path: /ws-vmess
 - alterId: 0
   cipher: auto
-  name: HK 🇭🇰 | @Raydikalx | 38F400
+  name: HK 🇭🇰 | @Raydikalx | 2F845E
   network: ws
   port: 443
-  server: 47.83.207.148
-  servername: VAH4URdZL3jDX5r2.v.3dns.vip
-  skip-cert-verify: true
+  server: vah4urdzl3jdx5r2.v.3dns.vip
+  servername: vah4urdzl3jdx5r2.v.3dns.vip
   tls: true
   type: vmess
-  uuid: 88888888-8888-8888-8888-888888888888
+  uuid: f23bb427-c1f9-4373-876c-2f43e9f790f3
   ws-opts:
     headers:
       Host: VAH4URdZL3jDX5r2.v.3dns.vip
     path: /ws-vmess
-- alterId: 0
-  cipher: auto
-  name: HK 🇭🇰 | @Raydikalx | 41F02E
-  network: ws
-  port: 443
-  server: 47.76.137.85
-  servername: null
-  tls: true
-  type: vmess
-  uuid: 88888888-8888-8888-8888-888888888888
-  ws-opts:
-    headers:
-      Host: I2PSm3Knof5qjjix.v.3dns.vip
-    path: /ws-vmess
-- alterId: 2
-  cipher: auto
-  name: HK 🇭🇰 | @Raydikalx | 4DA707
-  network: tcp
-  port: 30806
-  server: v6.hdacd.com
-  servername: v6.hdacd.com
-  tls: false
-  type: vmess
-  uuid: cbb3f877-d1fb-344c-87a9-d153bffd5484
-- alterId: 0
-  cipher: auto
-  name: HK 🇭🇰 | @Raydikalx | 682920
-  network: tcp
-  port: 16113
-  server: zfd-hkv1.kunlun01dns.com
-  servername: ''
-  tls: false
-  type: vmess
-  uuid: 0802ac03-7973-39ef-a019-ba02de6c01e1
-- alterId: 0
-  cipher: auto
-  name: HK 🇭🇰 | @Raydikalx | 9DC261
-  network: ws
-  port: 13080
-  server: 182.160.14.145
-  servername: tw.appleid.bf
-  tls: true
-  type: vmess
-  uuid: 3960f128-1163-40a3-8dd7-7c91176e14a5
-  ws-opts:
-    headers:
-      Host: tw.appleid.bf
-    path: /ws?ed=2048
 - alterId: 0
   cipher: auto
   name: HK 🇭🇰 | @Raydikalx | 9FC75B
@@ -92,25 +41,6 @@ proxies:
     path: /ws-vmess
 - alterId: 0
   cipher: auto
-  name: HK 🇭🇰 | @Raydikalx | A36995
-  network: tcp
-  port: 21009
-  server: dog-us.kunlun01dns.com
-  servername: null
-  tls: false
-  type: vmess
-  uuid: 9464ca40-dd75-3742-a628-d931a9f413b2
-- alterId: 2
-  cipher: auto
-  name: HK 🇭🇰 | @Raydikalx | AD83BD
-  network: tcp
-  port: 30845
-  server: v45.hdacd.com
-  tls: false
-  type: vmess
-  uuid: cbb3f877-d1fb-344c-87a9-d153bffd5484
-- alterId: 0
-  cipher: auto
   name: HK 🇭🇰 | @Raydikalx | B3A799
   network: ws
   port: 16632
@@ -124,43 +54,48 @@ proxies:
     path: /
 - alterId: 0
   cipher: auto
-  name: HK 🇭🇰 | @Raydikalx | BBC46A
+  name: HK 🇭🇰 | @Raydikalx | E94C44
   network: ws
-  port: 21316
-  server: 143.14.189.125
-  tls: false
+  port: 8443
+  server: 20.2.218.142
+  servername: 01.appleid.bf
+  tls: true
   type: vmess
-  uuid: 116f6ecd-275e-4b50-921d-780e78a526cb
+  uuid: 3960f128-1163-40a3-8dd7-7c91176e14a5
   ws-opts:
-    path: /
+    headers:
+      Host: 01.appleid.bf
+    path: /ws?ed=2048
 - alterId: 0
   cipher: auto
-  name: HK 🇭🇰 | @Raydikalx | DF7D7A
-  network: tcp
-  port: 16310
-  server: zfd-boardv2.kunlun01dns.com
+  name: 🇭🇰 Hong Kong هنگ کنگ
+  network: ws
+  port: 54809
+  server: 8.210.140.23
   servername: ''
   tls: false
   type: vmess
-  uuid: 0802ac03-7973-39ef-a019-ba02de6c01e1
-- alterId: 0
+  uuid: fde73daf-cc67-42f3-9935-35b132b01abd
+  ws-opts:
+    path: /arki?ed=2048
+- alpn:
+  - ''
+  alterId: 0
   cipher: auto
-  name: 🇭🇰HK-103.24.95.119-0601
+  name: '🇭🇰 香港 | HKG #3'
   network: ws
-  port: 8080
-  server: yh1.dtku41.xyz
-  servername: ''
+  port: 2082
+  server: 38.55.96.246
   skip-cert-verify: true
   tls: false
   type: vmess
-  uuid: 34c0bb5e-c120-432d-9c58-bd7d82c7397b
+  udp: true
+  uuid: e8d0f1ad-1b9c-4d92-a334-449dc4c38ff8
   ws-opts:
-    headers:
-      Host: uh-lawyers-instruments-kernel.trycloudflare.com
-    path: 34c0bb5e-c120-432d-9c58-bd7d82c7397b-vm
+    path: /vmess
 - alterId: 0
   cipher: auto
-  name: 🇭🇰HK-47.244.120.197-0524
+  name: '🇭🇰 香港 | HKG #4'
   network: ws
   port: 23026
   server: 47.244.120.197
@@ -168,6 +103,7 @@ proxies:
   skip-cert-verify: true
   tls: false
   type: vmess
+  udp: true
   uuid: b9de1bc9-baa7-41ac-86f7-ccd59695cb21
   ws-opts:
     headers:
