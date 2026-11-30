@@ -1,5 +1,18 @@
 proxies:
-- name: 🇷🇺[www.v2nodes.com] vless-RU-1...
+- client-fingerprint: chrome
+  grpc-opts:
+    grpc-mode: gun
+    grpc-service-name: v3-tiraru-globalinetforallalwaysandneverbanyoubelieveme-com
+  name: 🇷🇺 俄罗斯 | RUS 2
+  network: grpc
+  port: 443
+  server: 201.34.129.176
+  servername: v3.tiraru.globalinetforallalwaysandneverbanyoubelieveme.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: e5a80650-1c87-42c8-b10b-688475d05b84
+- name: '🇷🇺[www.v2nodes.com] vless-RU-1... #1'
   network: ws
   port: 443
   server: er5we.cf.877774.xyz
@@ -11,7 +24,7 @@ proxies:
     headers:
       Host: era01.gg9901.uk
     path: /imagessecurity=tls
-- name: '🇷🇺[www.v2nodes.com] vless-RU-1... #4'
+- name: '🇷🇺[www.v2nodes.com] vless-RU-1... #5'
   network: ws
   port: 443
   server: er5we.cf.877774.xyz
@@ -26,7 +39,7 @@ proxies:
 - client-fingerprint: random
   grpc-opts:
     grpc-service-name: grpc-ru
-  name: '🇷🇺[www.v2nodes.com] vless-RU-1... #5'
+  name: '🇷🇺[www.v2nodes.com] vless-RU-1... #6'
   network: grpc
   port: 443
   server: xssite.webredirect.org
