@@ -1,18 +1,31 @@
 proxies:
 - alterId: 0
   cipher: auto
-  name: SG 🇸🇬 | @Raydikalx | F8FF1A
+  name: SG 🇸🇬 | @Raydikalx | 1C3F85
   network: ws
   port: 443
-  server: superjinx-production-3aac.up.railway.app
-  servername: superjinx-production-3aac.up.railway.app
+  server: wjofHsQtEuEywxEq.v.3dns.vip
+  servername: wjofHsQtEuEywxEq.v.3dns.vip
   tls: true
   type: vmess
-  uuid: d0b644a4-df8f-4195-8cc5-d9915e368ca2
+  uuid: a9f4de8b-68f1-44b6-b6a2-1db60940503a
   ws-opts:
     headers:
-      Host: superjinx-production-3aac.up.railway.app
-    path: /cdn/82b3976f-b7c9-462d-80dd-6ee426d5a410/m?ed=2560
+      Host: wjofHsQtEuEywxEq.v.3dns.vip
+    path: /ws-vmess
+- alterId: 0
+  cipher: auto
+  name: SG 🇸🇬 | @Raydikalx | 8DCEC7
+  network: ws
+  port: 443
+  server: 47.237.85.7
+  tls: true
+  type: vmess
+  uuid: 284c8008-5a85-4451-a8d1-b79c62f74d32
+  ws-opts:
+    headers:
+      Host: gathered-fat-gsm-weekend.trycloudflare.com
+    path: /vmess-argo
 - alterId: 0
   cipher: auto
   name: 🇸🇬SG-15.235.147.186-0057
@@ -98,26 +111,18 @@ proxies:
     path: /proxyip=ProxyIP.JP.CMLiussss.net
 - name: 🇸🇬[www.v2nodes.com] vless-SG-1...
   network: ws
-  port: 443
-  server: 172.64.146.181
-  servername: sg2-cdn.rip.lgbt
+  port: 2096
+  server: 139.162.27.96
+  servername: free-server.techsonic.dev
   tls: true
   type: vless
-  uuid: 366449c5-ac1e-4314-8142-27a6b1c8c0fb
+  uuid: 6e59d5c5-7aa3-4c36-a4c4-e3b899525ed2
   ws-opts:
     headers:
-      Host: sg2-cdn.rip.lgbt
-    path: /yn-3ba202c6491cfp=chrome
+      Host: free-server.techsonic.dev
+    path: /free-server.techsonic.devfp=chrome
 - client-fingerprint: chrome
   name: '🇸🇬[www.v2nodes.com] vless-SG-1... #4'
-  port: 443
-  server: free.server.darknetlk.com
-  servername: aka.ms
-  tls: true
-  type: vless
-  uuid: 076799f8-d922-4bf1-805d-e758e6eb925f
-- client-fingerprint: chrome
-  name: '🇸🇬[www.v2nodes.com] vless-SG-1... #5'
   network: ws
   port: 2053
   server: 104.16.244.34
@@ -129,18 +134,20 @@ proxies:
     headers:
       Host: cffq.pages.dev
     path: /?ed=2560
-- name: '🇸🇬[www.v2nodes.com] vless-SG-2... #1'
+- client-fingerprint: chrome
+  name: '🇸🇬[www.v2nodes.com] vless-SG-1... #7'
   network: ws
-  port: 2052
-  server: 104.18.109.147
-  tls: false
+  port: 2096
+  server: 139.162.27.96
+  servername: free-server.techsonic.dev
+  tls: true
   type: vless
-  uuid: c29d39bd-92a4-45db-bb61-56013998617c
+  uuid: 6e59d5c5-7aa3-4c36-a4c4-e3b899525ed2
   ws-opts:
     headers:
-      Host: www.speedtest.net.www.1google.com.bing.com.visa.com.tls.xv98.ip-ddns.com
-    path: /Telegram-XV2ry2?ed=2048
-- name: 🇸🇬[www.v2nodes.com] vless-SG-3...
+      Host: free-server.techsonic.dev
+    path: /free-server.techsonic.dev
+- name: '🇸🇬[www.v2nodes.com] vless-SG-2... #1'
   network: ws
   port: 8443
   server: 172.64.154.113
@@ -152,6 +159,17 @@ proxies:
     headers:
       Host: freeceshi6.frii.site
     path: /proxyip=ProxyIP.JP.CMLiussss.netfp=chromesecurity=tls
+- name: '🇸🇬[www.v2nodes.com] vless-SG-2... #3'
+  network: ws
+  port: 2052
+  server: 104.18.109.147
+  tls: false
+  type: vless
+  uuid: c29d39bd-92a4-45db-bb61-56013998617c
+  ws-opts:
+    headers:
+      Host: www.speedtest.net.www.1google.com.bing.com.visa.com.tls.xv98.ip-ddns.com
+    path: /Telegram-XV2ry2?ed=2048
 - name: '🇸🇬[www.v2nodes.com] vless-SG-3... #3'
   network: ws
   port: 8080
@@ -176,6 +194,22 @@ proxies:
     headers:
       Host: cffq.pages.dev
     path: /?ed=2560fp=chromesecurity=tls
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  name: '🇺🇸 美国 | USA #14'
+  network: ws
+  port: 443
+  server: 104.16.148.244
+  servername: freeceshi6.frii.site
+  tls: true
+  type: vless
+  udp: true
+  uuid: 53bbdad4-2f4e-45db-8df4-fa491a6a7227
+  ws-opts:
+    headers:
+      Host: freeceshi6.frii.site
+    path: /?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
 - name: 🇸🇬214601 | ⚡️Telegram = t.me/v...
   password: 7e68e32f-8015-4f37-9082-70e8b0b58043
   port: 443

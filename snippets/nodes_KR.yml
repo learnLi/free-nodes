@@ -1,15 +1,31 @@
 proxies:
 - alterId: 0
   cipher: auto
-  name: KR 🇰🇷 | @Raydikalx | 2AF607
+  name: KR 🇰🇷 | @Raydikalx | CCD3E7
   network: ws
   port: 443
   server: seoul02.zgjok.com
-  servername: seoul02.zgjok.com
+  servername: ''
   tls: true
   type: vmess
   uuid: 1a1e5196-eab4-4772-9012-65c27f19a524
-  ws-opts: {}
+  ws-opts:
+    headers:
+      Host: seoul02.zgjok.com
+    path: /
+- alterId: 0
+  cipher: auto
+  name: 🇰🇷KR-13.125.24.112-4194
+  network: ws
+  port: 49517
+  server: 13.125.24.112
+  servername: ''
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  uuid: b5b5209f-bcbd-4bac-b044-0d179698c62d
+  ws-opts:
+    path: /
 - alterId: 0
   cipher: auto
   name: 🇰🇷KR-132.145.80.230-1003
