@@ -1,58 +1,57 @@
 proxies:
 - alterId: 0
   cipher: auto
-  name: SG 🇸🇬 | @Raydikalx | 28BB8C
+  name: SG 🇸🇬 | @Raydikalx | 083E88
   network: ws
   port: 443
-  server: karemddert-production.up.railway.app
-  servername: karemddert-production.up.railway.app
+  server: 13.249.231.85
+  servername: ''
   tls: true
   type: vmess
-  uuid: 5ce30b34-b2ca-4651-8600-ad217f62e866
+  uuid: a84c132a-3151-40fe-947b-4dd9a7d2122c
   ws-opts:
     headers:
-      Host: karemddert-production.up.railway.app
-    path: /api/4_vjvD
+      Host: d7pu5mzr9c4b0.cloudfront.net
+    path: /vmess
 - alterId: 0
   cipher: auto
-  name: SG 🇸🇬 | @Raydikalx | 5F9B5A
+  name: SG 🇸🇬 | @Raydikalx | 09AA26
   network: ws
   port: 443
-  server: wjofHsQtEuEywxEq.v.3dns.vip
-  servername: wjofHsQtEuEywxEq.v.3dns.vip
+  server: singapore01.zgjok.com
   tls: true
   type: vmess
-  uuid: a9f4de8b-68f1-44b6-b6a2-1db60940503a
-  ws-opts:
-    path: /ws-vmess
-- alterId: 0
-  cipher: auto
-  name: SG 🇸🇬 | @Raydikalx | 668299
-  network: ws
-  port: 443
-  server: mtndderwtede-production.up.railway.app
-  servername: mtndderwtede-production.up.railway.app
-  tls: true
-  type: vmess
-  uuid: 463ac4e8-bd3e-48b0-860f-3badc76fda14
+  uuid: 9469bf84-6e2a-4cc2-84e9-f334161a9e94
   ws-opts:
     headers:
-      Host: mtndderwtede-production.up.railway.app
-    path: /api/P_HDMD
+      Host: singapore01.zgjok.com
+    path: /
 - alterId: 0
   cipher: auto
-  name: SG 🇸🇬 | @Raydikalx | 7BB621
+  name: SG 🇸🇬 | @Raydikalx | 677B3F
   network: ws
   port: 443
-  server: stanngv2-production-20ea.up.railway.app
-  servername: stanngv2-production-20ea.up.railway.app
+  server: dklietestyui-production.up.railway.app
+  servername: dklietestyui-production.up.railway.app
   tls: true
   type: vmess
-  uuid: d71c0a7c-a781-4a6c-8ba2-2534de9551fb
+  uuid: 50de15cf-c737-42f1-bbe5-6ad3ab433a07
   ws-opts:
     headers:
-      Host: stanngv2-production-20ea.up.railway.app
-    path: /vm-ws
+      Host: dklietestyui-production.up.railway.app
+    path: /api/oBQ3uf
+- alterId: 0
+  cipher: auto
+  name: SG 🇸🇬 | @Raydikalx | C5D91D
+  network: ws
+  port: 53267
+  server: 167.150.100.81
+  servername: ''
+  tls: false
+  type: vmess
+  uuid: 0a4e5d12-f804-4991-a3bf-e45dbfcb1201
+  ws-opts:
+    path: /gx5hemjvd8
 - alterId: 0
   cipher: auto
   name: 🇸🇬SG-143.198.219.182-2193
@@ -68,7 +67,7 @@ proxies:
     path: /v2ray
 - alterId: 0
   cipher: auto
-  name: 🇸🇬SG-15.235.147.186-0058
+  name: 🇸🇬SG-15.235.147.186-0080
   network: ws
   port: 80
   server: 15.235.147.186
@@ -83,6 +82,17 @@ proxies:
     path: /sshkit/Ertusg86/635014638c264/
 - alterId: 0
   cipher: auto
+  name: 🇸🇬SG-152.69.211.235-1547
+  network: http
+  port: 80
+  server: 152.69.211.235
+  servername: ''
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  uuid: d345916f-1673-4a98-f37d-49357c84ce03
+- alterId: 0
+  cipher: auto
   name: 🇸🇬SG-157.230.36.235-3280
   network: ws
   port: 80
@@ -94,37 +104,32 @@ proxies:
   uuid: b484d576-b3e3-4ac5-b108-88a300dfe7e3
   ws-opts:
     path: /graphql
-- alterId: 0
-  cipher: auto
-  name: 🇸🇬SG-8.219.150.28-7687
-  network: ws
-  port: 443
-  server: 8.219.150.28
-  servername: ''
+- name: '🇸🇬 新加坡 | SGP #3'
+  password: 82a1c880-a864-4966-9cdd-d606ef82a83b
+  port: 20162
+  server: sclass-c2.catcat321.com
   skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 1d4379ed-27c2-4f12-9f69-25b8ca8b084c
-  ws-opts:
-    path: /
-- cipher: rc4-md5
-  name: shadowsocks-1827147315
-  password: 14fFPrbezE3HDZzsMOr6
-  port: 8080
-  server: 68.183.227.4
-  type: ss
-- cipher: chacha20-ietf-poly1305
-  name: '🇸🇬 新加坡 | SGP #3'
-  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
-  port: 8443
-  server: 56.10.84.169
-  type: ss
+  sni: sg.catxstar.com
+  type: trojan
   udp: true
 - cipher: aes-256-gcm
-  name: 🇸🇬SG-149.88.106.73-0157
+  name: shadowsocks-1959069402
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 149.88.106.73
+  type: ss
+- cipher: chacha20-ietf-poly1305
+  name: '🇸🇬 新加坡 | SGP #6'
+  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  port: 8443
+  server: 54.169.214.77
+  type: ss
+  udp: true
+- cipher: rc4-md5
+  name: 🇸🇬SG-68.183.227.4-0211
+  password: 14fFPrbezE3HDZzsMOr6
+  port: 8080
+  server: 68.183.227.4
   type: ss
 - cipher: aes-256-gcm
   name: '🇸🇬[www.v2nodes.com] ss-SG-1615... #3'
@@ -139,7 +144,7 @@ proxies:
   server: 149.88.107.74
   type: ss
 - cipher: aes-256-gcm
-  name: '🏳[www.v2nodes.com] ss- #7'
+  name: '🇸🇬[www.v2nodes.com] ss-SG-1615... #5'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 149.88.107.47

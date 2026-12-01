@@ -1,7 +1,54 @@
 proxies:
 - alterId: 0
   cipher: auto
-  name: 🇫🇷FR-162.19.192.89-0187
+  name: FR 🇫🇷 | @Raydikalx | 10A4FB
+  network: ws
+  port: 20026
+  server: 51.75.118.170
+  tls: false
+  type: vmess
+  uuid: d521503c-1b16-4263-89e8-d0f198e5a144
+  ws-opts:
+    headers:
+      Host: 51.75.118.170
+    path: /vmess/d521503c-1b16-4263-89e8-d0f198e5a144
+- alterId: 0
+  cipher: auto
+  name: FR 🇫🇷 | @Raydikalx | 12A854
+  network: tcp
+  port: 919
+  server: 212.47.250.77
+  servername: ''
+  tls: false
+  type: vmess
+  uuid: a3aabbed-7636-41a6-8263-c6aadd723d29
+- alterId: 0
+  cipher: auto
+  name: FR 🇫🇷 | @Raydikalx | 4DD710
+  network: ws
+  port: 18901
+  server: 2001:bc8:32d7:1a9::7
+  servername: ''
+  tls: false
+  type: vmess
+  uuid: 3a966d20-7b9d-48cc-ba2c-8d38161b6d3a
+  ws-opts:
+    path: /github.com/Alvin9999-newpac/fanqiang
+- alterId: 0
+  cipher: auto
+  name: FR 🇫🇷 | @Raydikalx | 7B3678
+  network: ws
+  port: 18901
+  server: 2001:bc8:32d7:1a9::2
+  servername: ''
+  tls: false
+  type: vmess
+  uuid: 3a966d20-7b9d-48cc-ba2c-8d38161b6d3a
+  ws-opts:
+    path: /github.com/Alvin9999-newpac/fanqiang?ed#Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
+- alterId: 0
+  cipher: auto
+  name: 🇫🇷FR-162.19.192.89-0263
   network: ws
   port: 16622
   server: 162.19.192.89
@@ -14,53 +61,33 @@ proxies:
     headers:
       Host: 3416cbe57b7c52733721859d4e23be39.mobgslb.tbcache.com
     path: /
-- name: 🇫🇷FR法国丨yoyapai.com\r
-  password: humanity
+- alterId: 0
+  cipher: auto
+  name: 🇫🇷FR-217.182.76.202-7998
+  network: ws
   port: 443
-  server: 104.18.152.152
+  server: 217.182.76.202
+  servername: ''
   skip-cert-verify: true
-  sni: www.ignitelimit.com
-  type: trojan
-- name: 🇫🇷FR法國丨yoyapai.com\r
-  password: humanity
-  port: 443
-  server: 104.18.152.50
-  skip-cert-verify: true
-  sni: www.ignitelimit.com
-  type: trojan
-- name: '🇫🇷FR法國丨yoyapai.com\r #1'
-  password: humanity
-  port: 443
-  server: 104.18.152.77
-  skip-cert-verify: true
-  sni: www.ignitelimit.com
-  type: trojan
+  tls: true
+  type: vmess
+  uuid: 2e68015f-a8b2-4893-a7a3-4edb19b178d9
+  ws-opts:
+    path: /
 - cipher: aes-256-gcm
-  name: '🇫🇷[www.v2nodes.com] ss-FR-1615... #5'
+  name: '🇫🇷[www.v2nodes.com] ss-FR-1615... #4'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 38.109.228.110
   type: ss
 - cipher: aes-256-gcm
-  name: '🇫🇷[www.v2nodes.com] ss-FR-1615... #6'
+  name: '🇫🇷[www.v2nodes.com] ss-FR-1615... #5'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 167.17.64.27
   type: ss
 - cipher: aes-256-gcm
-  name: '🇫🇷[www.v2nodes.com] ss-FR-1615... #7'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 172.99.189.142
-  type: ss
-- cipher: aes-256-gcm
-  name: '🇫🇷[www.v2nodes.com] ss-FR-1615... #8'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 167.17.64.175
-  type: ss
-- cipher: aes-256-gcm
-  name: '🇫🇷[www.v2nodes.com] ss-FR-1615... #9'
+  name: '🇫🇷[www.v2nodes.com] ss-FR-1615... #6'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 167.17.64.22
@@ -70,4 +97,10 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 23.162.152.22
+  type: ss
+- cipher: aes-256-gcm
+  name: '🏳[www.v2nodes.com] ss- #16'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 172.99.189.142
   type: ss

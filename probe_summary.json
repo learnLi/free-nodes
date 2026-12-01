@@ -1,87 +1,83 @@
 {
-  "total": 936,
+  "total": 942,
   "egress": {
-    "ip": "20.169.105.182",
+    "ip": "135.119.23.222",
     "method": "direct",
     "country": "United States",
-    "city": "Phoenix",
+    "city": "Des Moines",
     "org": "Microsoft Corporation"
   },
-  "tcp_applicable": 868,
-  "tcp_ok": 734,
-  "tcp_rate": "84.6%",
-  "tls_applicable": 411,
-  "tls_ok": 379,
-  "tls_rate": "92.2%",
-  "quic_applicable": 68,
-  "quic_ok": 0,
-  "quic_rate": "0.0%",
-  "udp_skipped": 68,
+  "tcp_applicable": 858,
+  "tcp_ok": 725,
+  "tcp_rate": "84.5%",
+  "tls_applicable": 328,
+  "tls_ok": 287,
+  "tls_rate": "87.5%",
+  "quic_applicable": 84,
+  "quic_ok": 1,
+  "quic_rate": "1.2%",
+  "udp_skipped": 84,
   "refs": [
     {
       "host": "1.1.1.1",
-      "port": 443,
-      "ok": true,
-      "ms": 13,
-      "err": ""
-    },
-    {
-      "host": "8.8.8.8",
       "port": 443,
       "ok": true,
       "ms": 6,
       "err": ""
     },
     {
+      "host": "8.8.8.8",
+      "port": 443,
+      "ok": true,
+      "ms": 15,
+      "err": ""
+    },
+    {
       "host": "github.com",
       "port": 443,
       "ok": true,
-      "ms": 55,
+      "ms": 36,
       "err": ""
     }
   ],
   "by_type": {
     "anytls": {
-      "total": 6,
-      "ok": 6
+      "total": 4,
+      "ok": 4
     },
     "http": {
-      "total": 50,
-      "ok": 48
+      "total": 23,
+      "ok": 22
     },
     "hysteria": {
-      "total": 4,
+      "total": 1,
       "ok": 0
     },
     "socks5": {
-      "total": 9,
-      "ok": 9
+      "total": 2,
+      "ok": 2
     },
     "ss": {
-      "total": 253,
-      "ok": 211
+      "total": 318,
+      "ok": 276
     },
     "trojan": {
-      "total": 129,
-      "ok": 119
+      "total": 35,
+      "ok": 25
     },
     "vless": {
-      "total": 224,
-      "ok": 219
+      "total": 216,
+      "ok": 211
     },
     "vmess": {
-      "total": 186,
-      "ok": 122
-    },
-    "wireguard": {
-      "total": 7,
-      "ok": 0
+      "total": 259,
+      "ok": 185
     }
   },
   "by_type_quic": {
     "hysteria2": {
-      "total": 68,
-      "ok": 0
+      "total": 84,
+      "ok": 1
     }
   }
 }

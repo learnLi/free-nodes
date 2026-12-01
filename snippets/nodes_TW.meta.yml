@@ -1,33 +1,31 @@
 proxies:
 - alterId: 0
   cipher: auto
-  name: TW 🇹🇼 | @Raydikalx | 1232A6
+  name: TW 🇹🇼 | @Raydikalx | 8818D4
   network: ws
-  port: 52300
-  server: hi.northcluster.info
+  port: 443
+  server: dee2309db4944c248b6d4672c6641e25.oylfmxz.cn
   servername: ''
-  tls: false
+  tls: true
   type: vmess
-  uuid: 6e571484-4166-4699-8f58-b34a1823691f
+  uuid: d90e4077-bc7e-414d-a650-70bf1baae4d6
   ws-opts:
-    headers:
-      Host: hi.northcluster.info
-    path: /video
+    path: /
 - alterId: 0
   cipher: auto
-  name: 🇹🇼TW-165.154.246.71-1475
+  name: 🇹🇼TW-165.154.246.107-1600
   network: ws
   port: 80
-  server: 165.154.246.71
+  server: 165.154.246.107
   servername: ''
   skip-cert-verify: true
   tls: false
   type: vmess
-  uuid: 13581ae8-65c9-4fbe-9c78-77fac9ca503a
+  uuid: fa0702f4-8ec9-48e5-9b53-a0afb7c3717e
   ws-opts:
     headers:
-      Host: 165.154.246.71
-    path: ?ed=2048
+      Host: tms.dingtalk.com
+    path: /
 - client-fingerprint: chrome
   name: 🇹🇼 台湾2|@ripaojiedian
   password: 0324fbc29561
@@ -46,22 +44,11 @@ proxies:
   type: anytls
   udp: true
 - client-fingerprint: chrome
-  name: 🇹🇼TW_2|4.6MB/s
-  password: 2902c46c8493
-  port: 443
-  server: rtifgjdr.df6h451rh.xin
-  skip-cert-verify: true
-  sni: docs.microsoft.com
-  type: anytls
-  udp: true
-- client-fingerprint: chrome
-  name: 🇹🇼TW_3|2.5MB/s
+  name: 🇹🇼 台湾|@ripaojiedian
   password: 0324fbc29561
   port: 443
   server: mfjh645drfj1dr6j5.df6h451rh.xin
-  servername: px.ads.linkedin.com
   skip-cert-verify: true
   sni: px.ads.linkedin.com
-  tls: true
   type: anytls
   udp: true

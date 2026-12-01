@@ -1,17 +1,13 @@
 proxies:
 - alterId: 0
-  cipher: auto
-  name: SE 🇸🇪 | @Raydikalx | B239B4
-  network: tcp
-  port: 1270
-  server: 62.93.166.184
-  servername: xmfhlpy.com
+  cipher: aes-128-gcm
+  name: SE 🇸🇪 | @Raydikalx | 86DF31
+  network: ws
+  port: 8086
+  server: 13.51.184.77
+  servername: 13.51.184.77
   tls: true
   type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- cipher: aes-256-gcm
-  name: '🇸🇪[www.v2nodes.com] ss-SE-1615... #1'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 138.199.55.243
-  type: ss
+  uuid: f970052a-8381-40c7-875e-ef0892e01b7b
+  ws-opts:
+    path: /xjf3ry

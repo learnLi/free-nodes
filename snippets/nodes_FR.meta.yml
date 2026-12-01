@@ -1,7 +1,54 @@
 proxies:
 - alterId: 0
   cipher: auto
-  name: 🇫🇷FR-162.19.192.89-0187
+  name: FR 🇫🇷 | @Raydikalx | 10A4FB
+  network: ws
+  port: 20026
+  server: 51.75.118.170
+  tls: false
+  type: vmess
+  uuid: d521503c-1b16-4263-89e8-d0f198e5a144
+  ws-opts:
+    headers:
+      Host: 51.75.118.170
+    path: /vmess/d521503c-1b16-4263-89e8-d0f198e5a144
+- alterId: 0
+  cipher: auto
+  name: FR 🇫🇷 | @Raydikalx | 12A854
+  network: tcp
+  port: 919
+  server: 212.47.250.77
+  servername: ''
+  tls: false
+  type: vmess
+  uuid: a3aabbed-7636-41a6-8263-c6aadd723d29
+- alterId: 0
+  cipher: auto
+  name: FR 🇫🇷 | @Raydikalx | 4DD710
+  network: ws
+  port: 18901
+  server: 2001:bc8:32d7:1a9::7
+  servername: ''
+  tls: false
+  type: vmess
+  uuid: 3a966d20-7b9d-48cc-ba2c-8d38161b6d3a
+  ws-opts:
+    path: /github.com/Alvin9999-newpac/fanqiang
+- alterId: 0
+  cipher: auto
+  name: FR 🇫🇷 | @Raydikalx | 7B3678
+  network: ws
+  port: 18901
+  server: 2001:bc8:32d7:1a9::2
+  servername: ''
+  tls: false
+  type: vmess
+  uuid: 3a966d20-7b9d-48cc-ba2c-8d38161b6d3a
+  ws-opts:
+    path: /github.com/Alvin9999-newpac/fanqiang?ed#Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
+- alterId: 0
+  cipher: auto
+  name: 🇫🇷FR-162.19.192.89-0263
   network: ws
   port: 16622
   server: 162.19.192.89
@@ -14,11 +61,38 @@ proxies:
     headers:
       Host: 3416cbe57b7c52733721859d4e23be39.mobgslb.tbcache.com
     path: /
+- alterId: 0
+  cipher: auto
+  name: 🇫🇷FR-217.182.76.202-7998
+  network: ws
+  port: 443
+  server: 217.182.76.202
+  servername: ''
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 2e68015f-a8b2-4893-a7a3-4edb19b178d9
+  ws-opts:
+    path: /
+- client-fingerprint: chrome
+  name: '🇫🇷 法国 | FRA #2'
+  network: xhttp
+  port: 443
+  server: 45.67.215.204
+  servername: mama1472.baklajann.ru
+  tls: true
+  type: vless
+  udp: true
+  uuid: d7fbdeef-5394-4d68-96b0-6a836dbcbc69
+  xhttp-opts:
+    host: mama1472.baklajann.ru
+    mode: auto
+    path: /
 - alpn:
   - h2
   - http/1.1
   client-fingerprint: chrome
-  name: '🇫🇷 法国 | FRA #2'
+  name: '🇫🇷 法国 | FRA #3'
   network: xhttp
   port: 443
   server: 186.246.8.13
@@ -31,7 +105,18 @@ proxies:
     host: wnl.bootless.ru
     mode: auto
     path: /api/v2/stream
-- name: '🇫🇷[www.v2nodes.com] vless-FR-1... #11'
+- name: 🇫🇷[www.v2nodes.com] vless-FR-1...
+  network: ws
+  port: 80
+  server: 188.114.99.137
+  tls: false
+  type: vless
+  uuid: c762af05-2e92-4133-bc30-8cf45dd40a28
+  ws-opts:
+    headers:
+      Host: suh.cryptofront.uk
+    path: /
+- name: '🇫🇷[www.v2nodes.com] vless-FR-1... #10'
   network: ws
   port: 80
   server: ov-france1.09vpn.com
@@ -69,21 +154,10 @@ proxies:
     headers:
       Host: fraboijji.global.ssl.fastly.net.
     path: /fp=chrome
-- name: '🇫🇷[www.v2nodes.com] vless-FR-1... #6'
-  network: ws
-  port: 80
-  server: 188.114.99.137
-  tls: false
-  type: vless
-  uuid: c762af05-2e92-4133-bc30-8cf45dd40a28
-  ws-opts:
-    headers:
-      Host: suh.cryptofront.uk
-    path: /
 - alpn:
   - http/1.1
   client-fingerprint: chrome
-  name: '🇫🇷[www.v2nodes.com] vless-FR-1... #7'
+  name: '🇫🇷[www.v2nodes.com] vless-FR-1... #5'
   network: ws
   port: 443
   server: 108.158.198.2
@@ -95,65 +169,28 @@ proxies:
     headers:
       Host: dkfsoyk9ju2as.cloudfront.net
     path: /
-- name: '🇫🇷[www.v2nodes.com] vless-FR-1... #8'
-  network: ws
-  port: 14430
-  server: 138.124.70.41
-  servername: 138.124.70.41
+- name: 🇫🇷234430 | ⚡️Telegram = t.me/L...
+  password: dongtaiwang.com
+  port: 22000
+  server: 62.210.124.146
+  skip-cert-verify: true
+  sni: www.microsoft.com
   tls: false
-  type: vless
-  uuid: 6cc745e3-4eb9-46c8-a4a1-85dee7b87edc
-  ws-opts:
-    headers:
-      Host: 138.124.70.41
-    path: /vless
-- name: 🇫🇷FR法国丨yoyapai.com\r
-  password: humanity
-  port: 443
-  server: 104.18.152.152
-  skip-cert-verify: true
-  sni: www.ignitelimit.com
-  type: trojan
-- name: 🇫🇷FR法國丨yoyapai.com\r
-  password: humanity
-  port: 443
-  server: 104.18.152.50
-  skip-cert-verify: true
-  sni: www.ignitelimit.com
-  type: trojan
-- name: '🇫🇷FR法國丨yoyapai.com\r #1'
-  password: humanity
-  port: 443
-  server: 104.18.152.77
-  skip-cert-verify: true
-  sni: www.ignitelimit.com
-  type: trojan
+  type: hysteria2
 - cipher: aes-256-gcm
-  name: '🇫🇷[www.v2nodes.com] ss-FR-1615... #5'
+  name: '🇫🇷[www.v2nodes.com] ss-FR-1615... #4'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 38.109.228.110
   type: ss
 - cipher: aes-256-gcm
-  name: '🇫🇷[www.v2nodes.com] ss-FR-1615... #6'
+  name: '🇫🇷[www.v2nodes.com] ss-FR-1615... #5'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 167.17.64.27
   type: ss
 - cipher: aes-256-gcm
-  name: '🇫🇷[www.v2nodes.com] ss-FR-1615... #7'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 172.99.189.142
-  type: ss
-- cipher: aes-256-gcm
-  name: '🇫🇷[www.v2nodes.com] ss-FR-1615... #8'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 167.17.64.175
-  type: ss
-- cipher: aes-256-gcm
-  name: '🇫🇷[www.v2nodes.com] ss-FR-1615... #9'
+  name: '🇫🇷[www.v2nodes.com] ss-FR-1615... #6'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 167.17.64.22
@@ -164,6 +201,12 @@ proxies:
   port: 19999
   server: 23.162.152.22
   type: ss
+- cipher: aes-256-gcm
+  name: '🏳[www.v2nodes.com] ss- #16'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 172.99.189.142
+  type: ss
 - name: FR_speednode_0007
   port: 6103
   server: 87.98.174.157
@@ -171,25 +214,3 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: 🇫🇷FR_3|1.8MB/s
-  password: 'null'
-  port: 8081
-  server: 31.32.19.111
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: 'null'
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  down: '55'
-  name: 🇫🇷FR_1|3.4MB/s
-  password: dongtaiwang.com
-  port: 24667
-  server: 62.210.124.132
-  servername: bing.com
-  skip-cert-verify: true
-  sni: bing.com
-  tls: true
-  type: hysteria
-  up: '11'

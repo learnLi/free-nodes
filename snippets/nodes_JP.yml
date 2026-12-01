@@ -1,72 +1,109 @@
 proxies:
-- alterId: 0
-  cipher: auto
-  name: JP 🇯🇵 | @Raydikalx | 98A489
-  network: ws
-  port: 8880
-  server: 161.33.20.255
-  servername: ''
-  tls: false
-  type: vmess
-  uuid: e0856508-d693-450a-a099-455091dc4f25
-  ws-opts:
-    path: e0856508-d693-450a-a099-455091dc4f25-vm
-- alterId: 0
-  cipher: auto
-  name: JP 🇯🇵 | @Raydikalx | ABFDC7
-  network: ws
-  port: 2083
-  server: or.521166.xyz
-  servername: or.521166.xyz
-  tls: true
-  type: vmess
-  uuid: ac251237-576f-40c8-a543-554960c958b1
-  ws-opts:
-    path: /or3
 - alterId: 1
   cipher: auto
-  name: JP 🇯🇵 | @Raydikalx | B58673
+  name: JP VMESS-16 | free-nodes
   network: tcp
-  port: 28787
-  server: l3gzwx9-g05.jp06-jz-vm0.entry.fr0528.art
-  tls: true
+  port: 46486
+  server: liqzf4z-g05.jp05-h6-vm0.entry.fr0528.art
+  tls: false
   type: vmess
   uuid: 8ba17b4b-600f-34d1-b082-548a7bc05d1e
+- alterId: 0
+  cipher: auto
+  name: 🇯🇵JP-140.83.84.209-2210
+  network: ws
+  port: 1234
+  server: 140.83.84.209
+  servername: ''
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  uuid: e94247e0-d3e5-4f96-d8f3-b2144b383292
+  ws-opts:
+    path: /1234
+- alterId: 0
+  cipher: auto
+  name: 🇯🇵JP-172.105.219.18-0554
+  network: ws
+  port: 443
+  server: 172.105.219.18
+  servername: ''
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 927094d3-d678-4763-8591-e240d0bcae87
+  ws-opts:
+    path: /
 - alterId: '1'
   cipher: auto
-  name: 🇯🇵JP_1|5.0MB/s
+  name: 🇯🇵JP_1|4.9MB/s
   network: tcp
-  port: 28787
-  server: qdiysly-g05.jp06-jz-vm0.entry.fr0528.art
-  servername: qdiysly-g05.jp06-jz-vm0.entry.fr0528.art
+  port: 46482
+  server: vt50k-g01.jp05-6786-vm0.entry.fr0307a.art
+  skip-cert-verify: false
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 7a6cb59b-fbcd-3f50-b5f2-a2534326c4c8
+  xudp: true
+- alterId: '1'
+  cipher: auto
+  name: 🇯🇵JP_2|5.2MB/s
+  network: tcp
+  port: 21584
+  server: hhz4qxs-g04.jp03-j7-vm0.entry.fr0528.art
+  servername: hhz4qxs-g04.jp03-j7-vm0.entry.fr0528.art
   skip-cert-verify: false
   tls: true
   type: vmess
   udp: true
-  uuid: 2ce005b4-e57a-3670-be88-60eeeb078bb7
+  uuid: d687b024-a5cf-3433-8d06-1c99e2e28821
+  xudp: true
+- alterId: '1'
+  cipher: auto
+  name: 🇯🇵JP_3|4.9MB/s
+  network: tcp
+  port: 28786
+  server: ou44bxs-g04.jp06-jz-vm0.entry.fr0528.art
+  servername: ou44bxs-g04.jp06-jz-vm0.entry.fr0528.art
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: d687b024-a5cf-3433-8d06-1c99e2e28821
   xudp: true
 - name: '🇯🇵 日本 | JPN #1'
-  password: 40a8a71b-91d3-4b63-9907-5e12ad2259c1
-  port: 20072
-  server: sclass-c2.catcat321.com
-  skip-cert-verify: true
-  sni: sg.catxstar.com
-  type: trojan
-- name: '🇯🇵 日本 | JPN #2'
   password: 7ad79fc1-d708-45cb-8bfc-a3cbe1400957
-  port: 20200
+  port: 20096
   server: sclass-c2.catcat321.com
   skip-cert-verify: true
   sni: hk.catxstar.com
   type: trojan
+- name: '🇯🇵 日本 | JPN #2'
+  password: 2e7ebefd-1572-4a4e-b1ec-51a9cb4157b8
+  port: 20034
+  server: sclass-c2.catcat321.com
+  skip-cert-verify: true
+  sni: hk.catxstar.com
+  type: trojan
+- name: '🇯🇵 日本 | JPN #6'
+  password: 7ad79fc1-d708-45cb-8bfc-a3cbe1400957
+  port: 20165
+  server: sclass-c2.catcat321.com
+  skip-cert-verify: true
+  sni: hk.catxstar.com
+  type: trojan
+  udp: true
+- name: '🇳🇬 尼日利亚 | NGA #1'
+  password: 82a1c880-a864-4966-9cdd-d606ef82a83b
+  port: 20051
+  server: sclass-c2.catcat321.com
+  skip-cert-verify: true
+  sni: hk.catxstar.com
+  type: trojan
+  udp: true
 - cipher: aes-128-gcm
-  name: 🇯🇵 日本 | JPN 3
-  password: 78f30e05-8bbb-4460-a7e1-df58039d4282
-  port: 36610
-  server: dlyqv8kg.jhm.qwer123.net
-  type: ss
-- cipher: aes-128-gcm
-  name: 🇯🇵JP-168.138.205.100-0188
+  name: shadowsocks-2014574605
   password: Bwlqh7GcFB
   port: 53758
   server: 168.138.205.100
@@ -88,10 +125,4 @@ proxies:
   password: shadowsocks
   port: 443
   server: 149.22.87.241
-  type: ss
-- cipher: aes-128-gcm
-  name: '🏳[www.v2nodes.com] ss- #4'
-  password: shadowsocks
-  port: 443
-  server: 149.22.87.240
   type: ss

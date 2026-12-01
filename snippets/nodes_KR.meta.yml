@@ -1,44 +1,46 @@
 proxies:
 - alterId: 0
   cipher: auto
-  name: KR 🇰🇷 | @Raydikalx | 19EBD7
+  name: KR 🇰🇷 | @Raydikalx | 0752C6
   network: ws
   port: 443
-  server: seoul01.zgjok.com
-  servername: seoul01.zgjok.com
+  server: chuncheon02.zgjok.com
+  servername: chuncheon02.zgjok.com
   tls: true
   type: vmess
-  uuid: 182f1650-ca13-480c-b0b4-1ca44ed0504e
+  uuid: d1a1cb91-0f1f-41eb-a307-631bba00f1bb
   ws-opts:
     headers:
-      Host: seoul01.zgjok.com
-    path: /henis01
-- alterId: 0
-  cipher: auto
-  name: 🇰🇷KR-132.145.80.230-0212
-  network: ws
-  port: 80
-  server: 132.145.80.230
-  servername: ''
-  skip-cert-verify: true
-  tls: false
-  type: vmess
-  uuid: 5155860e-d07d-46c3-9128-3afbd84626c7
-  ws-opts:
-    headers:
-      Host: kr02.a0a.xyz
+      Host: chuncheon02.zgjok.com
     path: /
 - alterId: 0
   cipher: auto
-  name: 🇰🇷KR-150.230.249.15-1537
-  network: http
-  port: 46842
-  server: 150.230.249.15
+  name: KR 🇰🇷 | @Raydikalx | E90108
+  network: ws
+  port: 443
+  server: zwRcf79GExd13VGH.v.3dns.vip
+  servername: zwRcf79GExd13VGH.v.3dns.vip
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: ad8685f2-5d17-411e-855c-1cc2ed5144a9
+  ws-opts:
+    headers:
+      Host: zwRcf79GExd13VGH.v.3dns.vip
+    path: /ws-vmess
+- alterId: 0
+  cipher: auto
+  name: 🇰🇷KR-131.186.24.103-2557
+  network: ws
+  port: 443
+  server: 131.186.24.103
   servername: ''
   skip-cert-verify: true
-  tls: false
+  tls: true
   type: vmess
-  uuid: 4530b5ee-ced4-4e64-9285-1867fc5df7f8
+  uuid: 6093eefb-7ab6-41df-aba0-d5fa58147e10
+  ws-opts:
+    path: /reffs7y26g0ua
 - client-fingerprint: chrome
   name: 韩国|@ripaojiedian
   network: ws
@@ -54,18 +56,6 @@ proxies:
     path: /flow=
 - name: '🇰🇷[www.v2nodes.com] vless-KR-1... #1'
   network: ws
-  port: 443
-  server: krd.80782636.xyz
-  servername: krd.80782636.xyz
-  tls: true
-  type: vless
-  uuid: db906786-8c49-4b17-9182-cea680ef954d
-  ws-opts:
-    headers:
-      Host: krd.80782636.xyz
-    path: /kw7x2mq9fp=chrome
-- name: '🏳[www.v2nodes.com] vless- #14'
-  network: ws
   port: 25555
   server: 152.69.226.63
   tls: false
@@ -73,10 +63,12 @@ proxies:
   uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
   ws-opts:
     path: /
-- name: 🇰🇷KR-🚀@VPNine1
+- auth: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  fingerprint: 89:61:86:FE:B2:0C:B7:40:31:87:A4:5F:F3:BD:5D:DC:8B:FB:DD:41:9D:77:9D:55:D7:86:18:9D:36:73:1A:69
+  name: '🇰🇷 韩国 | KOR #4'
   password: 7e68e32f-8015-4f37-9082-70e8b0b58043
   port: 443
-  server: 3.35.19.113
+  server: 43.202.37.145
   skip-cert-verify: true
   sni: www.bing.com
   tls: false
@@ -88,10 +80,17 @@ proxies:
   server: 211.178.105.134
   type: ss
 - cipher: chacha20-ietf-poly1305
-  name: 🇰🇷[www.v2nodes.com] ss-KR-1126...
-  password: '!!str 12242'
-  port: 10099
-  server: 115.161.136.145
+  name: '🇰🇷 韩国 | KOR #3'
+  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  port: 8443
+  server: 43.202.37.145
+  type: ss
+  udp: true
+- cipher: chacha20-ietf-poly1305
+  name: 🇰🇷KR-43.203.223.135-0575
+  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  port: 8443
+  server: 43.203.223.135
   type: ss
 - cipher: aes-256-gcm
   name: '🇰🇷[www.v2nodes.com] ss-KR-1624... #1'
@@ -99,3 +98,8 @@ proxies:
   port: 8388
   server: 211.233.33.228
   type: ss
+- name: 🇰🇷KR_1|1.6MB/s
+  port: 1080
+  server: 59.11.209.162
+  skip-cert-verify: true
+  type: socks5
