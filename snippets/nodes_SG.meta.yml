@@ -15,58 +15,6 @@ proxies:
     path: /vmess
 - alterId: 0
   cipher: auto
-  name: SG 🇸🇬 | @Raydikalx | 09AA26
-  network: ws
-  port: 443
-  server: singapore01.zgjok.com
-  tls: true
-  type: vmess
-  uuid: 9469bf84-6e2a-4cc2-84e9-f334161a9e94
-  ws-opts:
-    headers:
-      Host: singapore01.zgjok.com
-    path: /
-- alterId: 0
-  cipher: auto
-  name: SG 🇸🇬 | @Raydikalx | 677B3F
-  network: ws
-  port: 443
-  server: dklietestyui-production.up.railway.app
-  servername: dklietestyui-production.up.railway.app
-  tls: true
-  type: vmess
-  uuid: 50de15cf-c737-42f1-bbe5-6ad3ab433a07
-  ws-opts:
-    headers:
-      Host: dklietestyui-production.up.railway.app
-    path: /api/oBQ3uf
-- alterId: 0
-  cipher: auto
-  name: SG 🇸🇬 | @Raydikalx | C5D91D
-  network: ws
-  port: 53267
-  server: 167.150.100.81
-  servername: ''
-  tls: false
-  type: vmess
-  uuid: 0a4e5d12-f804-4991-a3bf-e45dbfcb1201
-  ws-opts:
-    path: /gx5hemjvd8
-- alterId: 0
-  cipher: auto
-  name: 🇸🇬SG-143.198.219.182-2193
-  network: ws
-  port: 80
-  server: 143.198.219.182
-  servername: ''
-  skip-cert-verify: true
-  tls: false
-  type: vmess
-  uuid: e9c4ce52-9a78-4381-b6f8-23350bc4d606
-  ws-opts:
-    path: /v2ray
-- alterId: 0
-  cipher: auto
   name: 🇸🇬SG-15.235.147.186-0080
   network: ws
   port: 80
@@ -80,30 +28,6 @@ proxies:
     headers:
       Host: 15.235.147.186
     path: /sshkit/Ertusg86/635014638c264/
-- alterId: 0
-  cipher: auto
-  name: 🇸🇬SG-152.69.211.235-1547
-  network: http
-  port: 80
-  server: 152.69.211.235
-  servername: ''
-  skip-cert-verify: true
-  tls: false
-  type: vmess
-  uuid: d345916f-1673-4a98-f37d-49357c84ce03
-- alterId: 0
-  cipher: auto
-  name: 🇸🇬SG-157.230.36.235-3280
-  network: ws
-  port: 80
-  server: 157.230.36.235
-  servername: ''
-  skip-cert-verify: true
-  tls: false
-  type: vmess
-  uuid: b484d576-b3e3-4ac5-b108-88a300dfe7e3
-  ws-opts:
-    path: /graphql
 - client-fingerprint: chrome
   name: 新加坡2|@ripaojiedian
   network: ws
@@ -146,21 +70,135 @@ proxies:
     headers:
       Host: itunes.apple.com
     path: /wsflow=
-- client-fingerprint: chrome
-  name: '🇸🇬 新加坡 | SGP #1'
+- name: '🇸🇬 新加坡 | SGP #1'
   network: ws
   port: 443
-  server: www.zoom.us
-  servername: matrix.phonicsindia.mobi
+  server: 104.18.38.186
+  servername: aaangw.ccwu.cc
+  tls: true
+  type: vless
+  uuid: 73bcd72f-9545-4cb8-8daf-7d004501880d
+  ws-opts:
+    headers:
+      Host: aaangw.ccwu.cc
+    path: /proxyip=proxy.mia.xx.kg?ed=2560fp=chrome
+- client-fingerprint: chrome
+  name: '🇸🇬 新加坡 | SGP #2'
+  network: tcp
+  port: 443
+  server: free.server.darknetlk.com
+  servername: aka.ms
   tls: true
   type: vless
   udp: true
-  uuid: b19c62cc-f2c2-4895-aee1-978a0f58f8c8
+  uuid: 076799f8-d922-4bf1-805d-e758e6eb925f
   ws-opts:
     headers:
-      Host: matrix.phonicsindia.mobi
+      Host: free.server.darknetlk.com
     path: /
+- name: '🇸🇬 新加坡 | SGP #3'
+  network: ws
+  port: 443
+  server: 172.64.148.99
+  servername: aaangw.ccwu.cc
+  tls: true
+  type: vless
+  uuid: 73bcd72f-9545-4cb8-8daf-7d004501880d
+  ws-opts:
+    headers:
+      Host: aaangw.ccwu.cc
+    path: /proxyip=proxy.mia.xx.kg?ed=2560fp=chrome
+- name: '🇸🇬 新加坡 | SGP #4'
+  network: ws
+  port: 443
+  server: 104.18.42.163
+  servername: aaangw.ccwu.cc
+  tls: true
+  type: vless
+  uuid: 73bcd72f-9545-4cb8-8daf-7d004501880d
+  ws-opts:
+    headers:
+      Host: aaangw.ccwu.cc
+    path: /proxyip=proxy.mia.xx.kg?ed=2560fp=chrome
+- name: '🇸🇬 新加坡 | SGP #6'
+  network: ws
+  port: 443
+  server: 172.64.148.161
+  servername: aaangw.ccwu.cc
+  tls: true
+  type: vless
+  uuid: 73bcd72f-9545-4cb8-8daf-7d004501880d
+  ws-opts:
+    headers:
+      Host: aaangw.ccwu.cc
+    path: /proxyip=proxy.mia.xx.kg?ed=2560fp=chrome
+- alpn:
+  - http/1.1
+  name: '🇸🇬[www.v2nodes.com] vless-SG #...'
+  network: ws
+  port: 443
+  server: 172.64.154.211
+  servername: freeceshi6.frii.site
+  tls: true
+  type: vless
+  uuid: 53bbdad4-2f4e-45db-8df4-fa491a6a7227
+  ws-opts:
+    headers:
+      Host: freeceshi6.frii.site
+    path: /?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NETfp=chrome
+- alpn:
+  - http/1.1
+  name: 🇸🇬[www.v2nodes.com] vless-SG-1...
+  network: ws
+  port: 443
+  server: 104.16.148.244
+  servername: freeceshi6.frii.site
+  tls: false
+  type: vless
+  uuid: 53bbdad4-2f4e-45db-8df4-fa491a6a7227
+  ws-opts:
+    headers:
+      Host: freeceshi6.frii.site
+    path: /?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NETfp=chromesecurity=tls
 - name: '🇸🇬[www.v2nodes.com] vless-SG-1... #1'
+  network: ws
+  port: 2053
+  server: 104.16.244.34
+  servername: cffq.pages.dev
+  tls: false
+  type: vless
+  uuid: 97514cec-cf70-42b1-9743-3f89122adc8e
+  ws-opts:
+    headers:
+      Host: cffq.pages.dev
+    path: /?ed=2560fp=chromesecurity=tls
+- alpn:
+  - http/1.1
+  name: '🇸🇬[www.v2nodes.com] vless-SG-1... #10'
+  network: ws
+  port: 443
+  server: 104.16.148.244
+  servername: freeceshi6.frii.site
+  tls: true
+  type: vless
+  uuid: 53bbdad4-2f4e-45db-8df4-fa491a6a7227
+  ws-opts:
+    headers:
+      Host: freeceshi6.frii.site
+    path: /?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NETfp=chrome
+- name: '🇸🇬[www.v2nodes.com] vless-SG-1... #2'
+  network: ws
+  port: 8443
+  server: 172.64.154.113
+  servername: freeceshi6.frii.site
+  tls: false
+  type: vless
+  uuid: 53bbdad4-2f4e-45db-8df4-fa491a6a7227
+  ws-opts:
+    headers:
+      Host: freeceshi6.frii.site
+    path: /proxyip=ProxyIP.JP.CMLiussss.netfp=chromesecurity=tls
+- name: '🇸🇬[www.v2nodes.com] vless-SG-1... #3'
   network: ws
   port: 2096
   server: 139.162.27.96
@@ -173,7 +211,7 @@ proxies:
       Host: free-server.techsonic.dev
     path: /free-server.techsonic.devfp=chrome
 - client-fingerprint: chrome
-  name: '🇸🇬[www.v2nodes.com] vless-SG-1... #4'
+  name: '🇸🇬[www.v2nodes.com] vless-SG-1... #6'
   network: ws
   port: 2096
   server: 139.162.27.96
@@ -185,32 +223,18 @@ proxies:
     headers:
       Host: free-server.techsonic.dev
     path: /free-server.techsonic.dev
-- alpn:
-  - http/1.1
-  name: '🇸🇬[www.v2nodes.com] vless-SG-1... #8'
+- name: '🇸🇬[www.v2nodes.com] vless-SG-1... #9'
   network: ws
-  port: 443
-  server: 104.16.148.244
-  servername: freeceshi6.frii.site
+  port: 2053
+  server: 104.16.244.34
+  servername: cffq.pages.dev
   tls: true
   type: vless
-  uuid: 53bbdad4-2f4e-45db-8df4-fa491a6a7227
+  uuid: 97514cec-cf70-42b1-9743-3f89122adc8e
   ws-opts:
     headers:
-      Host: freeceshi6.frii.site
-    path: /?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NETfp=chrome
-- name: 🇸🇬[www.v2nodes.com] vless-SG-2...
-  network: ws
-  port: 8443
-  server: 172.64.154.113
-  servername: freeceshi6.frii.site
-  tls: false
-  type: vless
-  uuid: 53bbdad4-2f4e-45db-8df4-fa491a6a7227
-  ws-opts:
-    headers:
-      Host: freeceshi6.frii.site
-    path: /proxyip=ProxyIP.JP.CMLiussss.netfp=chromesecurity=tls
+      Host: cffq.pages.dev
+    path: /?ed=2560fp=chrome
 - name: '🇸🇬[www.v2nodes.com] vless-SG-2... #1'
   network: ws
   port: 2052
@@ -238,7 +262,7 @@ proxies:
 - alpn:
   - http/1.1
   client-fingerprint: chrome
-  name: '🇸🇬[www.v2nodes.com] vless-SG-3... #2'
+  name: '🇸🇬[www.v2nodes.com] vless-SG-3... #1'
   network: ws
   port: 443
   server: 104.16.148.244
@@ -250,7 +274,32 @@ proxies:
     headers:
       Host: freeceshi6.frii.site
     path: /?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
+- client-fingerprint: chrome
+  name: 🇸🇬[www.v2nodes.com] vless-SG-8...
+  network: ws
+  port: 2083
+  server: www.visa.com
+  servername: v4-77j.pages.dev
+  tls: true
+  type: vless
+  uuid: bf14dc50-e9f2-49fd-8642-620446edeafb
+  ws-opts:
+    headers:
+      Host: v4-77j.pages.dev
+    path: /
 - name: '🇸🇬[www.v2nodes.com] vless-SG-9... #1'
+  network: ws
+  port: 8080
+  server: 104.26.13.31
+  servername: ip.sb
+  tls: false
+  type: vless
+  uuid: 3e06b1db-2efb-446e-ba2d-68850dfd2f9d
+  ws-opts:
+    headers:
+      Host: bdfba-cool-tree-b580.v8fz4kbv.workers.dev
+    path: /
+- name: '🇸🇬[www.v2nodes.com] vless-SG-9... #2'
   network: ws
   port: 8080
   server: www.gov.se
@@ -262,24 +311,18 @@ proxies:
     headers:
       Host: sdf23g-billowing-moon-348e.mzm468gc.workers.dev
     path: /
-- name: '🇸🇬 新加坡 | SGP #3'
-  password: 82a1c880-a864-4966-9cdd-d606ef82a83b
-  port: 20162
-  server: sclass-c2.catcat321.com
+- name: 🇨🇦[www.v2nodes.com] trojan-CA-...
+  network: ws
+  password: ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f
+  port: 8443
+  server: www.wto.org
   skip-cert-verify: true
-  sni: sg.catxstar.com
+  sni: jiangjc.pages.dev
   type: trojan
-  udp: true
-- auth: 7e68e32f-8015-4f37-9082-70e8b0b58043
-  fingerprint: C1:FD:40:94:1F:91:9B:5C:78:96:24:40:97:F2:2D:9D:95:8E:62:5C:D9:58:B7:5F:34:CC:FA:42:18:1F:50:B2
-  name: '🇸🇬 新加坡 | SGP #4'
-  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
-  port: 443
-  server: 54.169.214.77
-  skip-cert-verify: true
-  sni: www.bing.com
-  tls: false
-  type: hysteria2
+  ws-opts:
+    headers:
+      Host: jiangjc.pages.dev
+    path: /
 - name: 🇸🇬214601 | ⚡️Telegram = t.me/v...
   password: 7e68e32f-8015-4f37-9082-70e8b0b58043
   port: 443
@@ -288,24 +331,17 @@ proxies:
   sni: www.bing.com
   tls: false
   type: hysteria2
+- cipher: rc4-md5
+  name: shadowsocks-1827147315
+  password: 14fFPrbezE3HDZzsMOr6
+  port: 8080
+  server: 68.183.227.4
+  type: ss
 - cipher: aes-256-gcm
   name: shadowsocks-1959069402
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 149.88.106.73
-  type: ss
-- cipher: chacha20-ietf-poly1305
-  name: '🇸🇬 新加坡 | SGP #6'
-  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
-  port: 8443
-  server: 54.169.214.77
-  type: ss
-  udp: true
-- cipher: rc4-md5
-  name: 🇸🇬SG-68.183.227.4-0211
-  password: 14fFPrbezE3HDZzsMOr6
-  port: 8080
-  server: 68.183.227.4
   type: ss
 - cipher: aes-256-gcm
   name: '🇸🇬[www.v2nodes.com] ss-SG-1615... #3'
