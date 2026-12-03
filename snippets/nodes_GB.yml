@@ -15,30 +15,38 @@ proxies:
     path: /vmess/?TELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM
 - alterId: 0
   cipher: auto
-  name: 🇬🇧GB-51.75.160.126-4924
-  network: ws
-  port: 80
-  server: 51.75.160.126
+  name: GB 🇬🇧 | @Raydikalx | 1CCC9A
+  network: tcp
+  port: 22324
+  server: 66.163.117.58
   servername: ''
-  skip-cert-verify: true
   tls: false
   type: vmess
-  uuid: b739a204-ea0d-428b-bbf5-a632ec05edcf
-  ws-opts:
-    path: /vmess
-- alterId: 64
+  uuid: 04621bae-ab36-11ec-b909-0242ac120002
+- alterId: 0
   cipher: auto
-  name: 🇬🇧GB-83.142.225.59-0609
+  name: GB 🇬🇧 | @Raydikalx | 5F2922
   network: ws
   port: 443
-  server: 83.142.225.59
-  servername: ''
-  skip-cert-verify: true
+  server: bBbNHJ.890634.xyz
+  servername: bBbNHJ.890634.xyz
   tls: true
   type: vmess
-  uuid: 5267ca71-97e6-44c8-8fb5-9fe4afe0954e
+  uuid: 5cccb4da-8aee-4b01-be84-2056265e52dc
   ws-opts:
-    path: /
+    headers:
+      Host: bbbnHJ.890634.XYz
+    path: /AwUJyGh9Ym6vVzg35A6ueyyZnWd
+- alterId: 0
+  cipher: auto
+  name: GB 🇬🇧 | @Raydikalx | 624BDA
+  network: tcp
+  port: 20004
+  server: 82.152.197.167
+  servername: ''
+  tls: false
+  type: vmess
+  uuid: 1c7b2d6c-ddd8-4944-9329-d0eb6eb64686
 - cipher: aes-128-gcm
   name: 🇬🇧GB-141.98.101.179-0272
   password: shadowsocks
@@ -202,12 +210,6 @@ proxies:
   server: 82.38.31.35
   type: ss
 - cipher: chacha20-ietf-poly1305
-  name: 🇬🇧GB-82.38.31.47-0213
-  password: oZIoA69Q8yhcQV8ka3Pa3A
-  port: 8080
-  server: 82.38.31.47
-  type: ss
-- cipher: chacha20-ietf-poly1305
   name: 🇬🇧GB-82.38.31.48-0214
   password: oZIoA69Q8yhcQV8ka3Pa3A
   port: 8080
@@ -253,29 +255,23 @@ proxies:
   name: '🇬🇧[www.v2nodes.com] ss-GB-1615... #2'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 38.114.120.221
+  server: 142.202.51.22
   type: ss
 - cipher: aes-256-gcm
-  name: '🇬🇧[www.v2nodes.com] ss-GB-1616... #2'
+  name: '🇬🇧[www.v2nodes.com] ss-GB-1615... #3'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 38.114.120.221
+  type: ss
+- cipher: aes-128-gcm
+  name: '🇬🇧[www.v2nodes.com] ss-GB-9184... #1'
+  password: shadowsocks
+  port: 443
+  server: 141.98.101.181
+  type: ss
+- cipher: aes-256-gcm
+  name: '🏳[www.v2nodes.com] ss- #14'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 198.244.202.215
-  type: ss
-- cipher: aes-256-gcm
-  name: '🏳[www.v2nodes.com] ss- #16'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 198.244.201.129
-  type: ss
-- cipher: aes-256-gcm
-  name: '🏳[www.v2nodes.com] ss- #17'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 185.176.206.9
-  type: ss
-- cipher: aes-128-gcm
-  name: '🏳[www.v2nodes.com] ss- #18'
-  password: shadowsocks
-  port: 443
-  server: 141.98.101.178
   type: ss
