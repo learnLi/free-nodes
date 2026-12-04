@@ -1,37 +1,38 @@
 proxies:
 - alterId: 0
   cipher: auto
-  name: HK 🇭🇰 | @Raydikalx | 2E825C
-  network: ws
-  port: 443
-  server: mtckundigepwu3up.v.3dns.vip
-  servername: mtckundigepwu3up.v.3dns.vip
-  tls: true
-  type: vmess
-  uuid: 88888888-8888-8888-8888-888888888888
-  ws-opts:
-    headers:
-      Host: mtckundigepwu3up.v.3dns.vip
-    path: /ws-vmess
-- alterId: 0
-  cipher: auto
-  name: HK 🇭🇰 | @Raydikalx | 4F89A3
+  name: HK 🇭🇰 | @Raydikalx | 049278
   network: tcp
-  port: 21016
-  server: dog-jp.kunlun01dns.com
-  tls: false
-  type: vmess
-  uuid: 9464ca40-dd75-3742-a628-d931a9f413b2
-- alterId: 0
-  cipher: auto
-  name: HK 🇭🇰 | @Raydikalx | 9643FA
-  network: tcp
-  port: 21041
+  port: 21018
   server: dog-hk.kunlun01dns.com
   servername: ''
   tls: false
   type: vmess
   uuid: 9464ca40-dd75-3742-a628-d931a9f413b2
+- alterId: 0
+  cipher: auto
+  name: HK 🇭🇰 | @Raydikalx | 1A26A5
+  network: ws
+  port: 443
+  server: 2b9hwy8ocx7q74nm.v.3dns.vip
+  servername: null
+  tls: true
+  type: vmess
+  uuid: 88888888-8888-8888-8888-888888888888
+  ws-opts:
+    headers:
+      Host: 2b9hwY8oCx7Q74NM.v.3dns.vip
+    path: /ws-vmess
+- alterId: 0
+  cipher: auto
+  name: HK 🇭🇰 | @Raydikalx | 6F6D1D
+  network: tcp
+  port: 16114
+  server: zfd-hkv1.kunlun01dns.com
+  servername: ''
+  tls: false
+  type: vmess
+  uuid: 0802ac03-7973-39ef-a019-ba02de6c01e1
 - alterId: 0
   cipher: auto
   name: HK 🇭🇰 | @Raydikalx | 9D01B9
@@ -45,10 +46,33 @@ proxies:
   ws-opts: {}
 - alterId: 0
   cipher: auto
+  name: HK 🇭🇰 | @Raydikalx | A36995
+  network: tcp
+  port: 21009
+  server: dog-us.kunlun01dns.com
+  servername: null
+  tls: false
+  type: vmess
+  uuid: 9464ca40-dd75-3742-a628-d931a9f413b2
+- alterId: 0
+  cipher: auto
+  name: HK 🇭🇰 | @Raydikalx | B0A9AB
+  network: ws
+  port: 55185
+  server: 47.243.135.74
+  servername: ''
+  tls: false
+  type: vmess
+  uuid: 1375985e-334a-4c25-8f64-52a182bc8037
+  ws-opts:
+    path: /Notif_Chat
+- alterId: 0
+  cipher: auto
   name: HK 🇭🇰 | @Raydikalx | BB18E3
   network: ws
   port: 443
   server: 47.243.92.155
+  servername: mTCKUNDiGePwU3uP.v.3dns.vip
   skip-cert-verify: true
   tls: true
   type: vmess
@@ -59,52 +83,22 @@ proxies:
     path: /ws-vmess
 - alterId: 0
   cipher: auto
-  name: '🇭🇰 香港 | HKG #10'
+  name: '🇭🇰 香港 | HKG #21'
   network: ws
   port: 443
-  server: 47.86.90.31
-  servername: bywxdhirqkjj8xaz.v.3dns.vip
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 234a8041-2b4d-44a3-a8d8-523cbfd58dc4
-  ws-opts:
-    headers:
-      Host: bywxdhirqkjj8xaz.v.3dns.vip
-    path: /ws-vmess
-- alterId: 0
-  cipher: auto
-  name: '🇭🇰 香港 | HKG #3'
-  network: ws
-  port: 443
-  server: maintained-therefore-publications-transport.trycloudflare.com
-  servername: maintained-therefore-publications-transport.trycloudflare.com
+  server: continent-urw-caribbean-respective.trycloudflare.com
+  servername: continent-urw-caribbean-respective.trycloudflare.com
   skip-cert-verify: true
   tls: true
   type: vmess
   uuid: 2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea
   ws-opts:
     headers:
-      Host: maintained-therefore-publications-transport.trycloudflare.com
+      Host: continent-urw-caribbean-respective.trycloudflare.com
     path: /2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea-vm
 - alterId: 0
   cipher: auto
   name: '🇭🇰 香港 | HKG #6'
-  network: ws
-  port: 44867
-  server: 47.244.120.197
-  skip-cert-verify: true
-  tls: false
-  type: vmess
-  uuid: 845e6b08-2919-4290-ade0-5dc7dcea59ca
-  ws-opts:
-    headers:
-      Host: 47.244.120.197
-    path: /arki
-- alterId: 0
-  cipher: auto
-  name: '🇭🇰 香港 | HKG #8'
   network: ws
   port: 23026
   server: 47.244.120.197
@@ -119,7 +113,7 @@ proxies:
     path: /arki
 - alterId: 0
   cipher: auto
-  name: '🇭🇰 香港 | HKG #9'
+  name: '🇭🇰 香港 | HKG #7'
   network: ws
   port: 36703
   server: 47.244.120.197
@@ -132,14 +126,16 @@ proxies:
     path: /arki
 - alterId: 0
   cipher: auto
-  name: 🇭🇰HK-156.245.232.239-5745
+  name: 🇭🇰HK-47.86.90.31-0309
   network: ws
-  port: 35043
-  server: 156.245.232.239
-  servername: ''
-  skip-cert-verify: true
-  tls: false
+  port: 443
+  server: 47.86.90.31
+  servername: bywxdhirqkjj8xaz.v.3dns.vip
+  skip-cert-verify: false
+  tls: true
   type: vmess
-  uuid: b15e481d-17e4-41a8-84c2-23d4f0514d9a
+  uuid: 234a8041-2b4d-44a3-a8d8-523cbfd58dc4
   ws-opts:
+    headers:
+      Host: bywxdhirqkjj8xaz.v.3dns.vip
     path: /

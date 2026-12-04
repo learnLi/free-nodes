@@ -14,49 +14,31 @@ proxies:
     path: /
 - alterId: 0
   cipher: auto
-  name: JP 🇯🇵 | @Raydikalx | 5BD3AF
+  name: 🇯🇵JP-168.110.63.247-5828
   network: ws
-  port: 10086
-  server: 45.76.100.238
+  port: 8081
+  server: 168.110.63.247
+  servername: ''
+  skip-cert-verify: true
   tls: false
   type: vmess
-  uuid: ee2927f6-b76a-4011-957c-fe7c4865b36c
+  uuid: c3bde296-8e44-4b8c-a325-577d5b3cc7c8
   ws-opts:
-    path: /ws
-- alterId: 0
-  cipher: auto
-  name: JP 🇯🇵 | @Raydikalx | 909ACC
-  network: ws
-  port: 23801
-  server: gz1.polymarket.party
-  tls: true
-  type: vmess
-  uuid: aec8e5e3-bb81-4b22-8802-0b88c54997b3
-  ws-opts:
-    headers:
-      Host: us4.australiacaregroup.site
-    path: /vmess
+    path: /vless
 - cipher: aes-128-gcm
   name: shadowsocks-2014574605
   password: Bwlqh7GcFB
   port: 53758
   server: 168.138.205.100
   type: ss
-- cipher: aes-128-gcm
-  name: '🇯🇵 日本 | JPN #1'
-  password: nz5ZH0UdJ3ETvoF48hSwtxbp
+- cipher: aes-256-gcm
+  name: 🇯🇵JP-84.247.155.196-5716
+  password: 3eOFeNssde7PYYMv
   port: 443
-  server: a.xstupid.com
-  type: ss
-  udp: true
-- cipher: aes-128-gcm
-  name: '🇯🇵[www.v2nodes.com] ss-JP-1291... #1'
-  password: shadowsocks
-  port: 443
-  server: 149.22.87.240
+  server: 84.247.155.196
   type: ss
 - cipher: aes-256-gcm
-  name: 🇯🇵[www.v2nodes.com] ss-JP-1544...
+  name: '🇯🇵[www.v2nodes.com] ss-JP-1544... #1'
   password: 3eOFeNssde7PYYMv
   port: 80
   server: 84.247.155.196
@@ -66,16 +48,4 @@ proxies:
   password: '!!str 123456'
   port: 5555
   server: 47.245.40.193
-  type: ss
-- cipher: aes-128-gcm
-  name: '🇯🇵[www.v2nodes.com] ss-JP-5141... #1'
-  password: shadowsocks
-  port: 443
-  server: 149.22.87.204
-  type: ss
-- cipher: aes-128-gcm
-  name: '🇯🇵[www.v2nodes.com] ss-JP-9223... #1'
-  password: shadowsocks
-  port: 443
-  server: 149.22.87.241
   type: ss
