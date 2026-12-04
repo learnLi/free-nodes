@@ -11,14 +11,48 @@ proxies:
   uuid: 04621bae-ab36-11ec-b909-0242ac120002
 - alterId: 0
   cipher: auto
-  name: GB 🇬🇧 | @Raydikalx | 391F0C
+  name: GB 🇬🇧 | @Raydikalx | 472910
   network: tcp
-  port: 8080
-  server: 212.74.39.88
+  port: 42970
+  server: vpn.rezapanel.ir
   servername: ''
   tls: false
   type: vmess
-  uuid: abe912e7-45d9-44d5-b079-c6933b853a56
+  uuid: 571d56be-1229-4280-b041-9c549dad03bd
+- alpn:
+  - ''
+  alterId: 0
+  cipher: auto
+  name: '🇬🇧 英国 | GBR #1'
+  network: ws
+  port: 16645
+  server: b3z1a.xiaoyan.io
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 40c97604-fae8-42cb-9c65-032432047f87
+  ws-opts:
+    headers:
+      Host: 52083e92ea89c1568c444959bf55f937.mobgslb.tbcache.com
+    path: /
+- alpn:
+  - ''
+  alterId: 0
+  cipher: auto
+  name: '🇬🇧 英国 | GBR #2'
+  network: ws
+  port: 16645
+  server: r5g9m.xiaoyan.io
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 40c97604-fae8-42cb-9c65-032432047f87
+  ws-opts:
+    headers:
+      Host: 52083e92ea89c1568c444959bf55f937.mobgslb.tbcache.com
+    path: /
 - alterId: 0
   cipher: auto
   name: 🇬🇧GB-51.75.160.126-0317
@@ -178,6 +212,12 @@ proxies:
   server: 82.38.31.214
   type: ss
 - cipher: chacha20-ietf-poly1305
+  name: 🇬🇧GB-82.38.31.217-0188
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  port: 8080
+  server: 82.38.31.217
+  type: ss
+- cipher: chacha20-ietf-poly1305
   name: 🇬🇧GB-82.38.31.218-0305
   password: k1dBOmOB4oqi7Ump37a1bQ
   port: 8080
@@ -219,6 +259,12 @@ proxies:
   port: 8080
   server: 82.38.31.62
   type: ss
+- cipher: chacha20-ietf-poly1305
+  name: 🇬🇧GB-82.38.31.66-0265
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+  port: 8080
+  server: 82.38.31.66
+  type: ss
 - cipher: aes-256-gcm
   name: '🇬🇧[www.v2nodes.com] ss-GB-1247... #1'
   password: RexnBgU7EV5ADxG
@@ -238,6 +284,12 @@ proxies:
   server: 142.202.51.22
   type: ss
 - cipher: aes-256-gcm
+  name: '🇬🇧[www.v2nodes.com] ss-GB-1615... #3'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 38.114.120.221
+  type: ss
+- cipher: aes-256-gcm
   name: '🇬🇧[www.v2nodes.com] ss-GB-1616... #1'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
@@ -249,14 +301,8 @@ proxies:
   port: 443
   server: 141.98.101.181
   type: ss
-- cipher: aes-256-gcm
-  name: '🏳[www.v2nodes.com] ss- #12'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.114.120.221
-  type: ss
 - cipher: aes-128-gcm
-  name: '🏳[www.v2nodes.com] ss- #13'
+  name: '🏳[www.v2nodes.com] ss- #10'
   password: shadowsocks
   port: 443
   server: 141.98.101.178

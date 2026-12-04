@@ -1,29 +1,6 @@
 proxies:
 - alterId: 0
   cipher: auto
-  name: SG 🇸🇬 | @Raydikalx | 000AB8
-  network: ws
-  port: 30330
-  server: 47.129.115.96
-  servername: sg-transit-3.nebulacloud.win
-  tls: true
-  type: vmess
-  uuid: dfa9f875-3805-49d9-8636-46b6899be24e
-  ws-opts:
-    headers:
-      Host: sg-transit-3.nebulacloud.win
-    path: /ca/getData
-- alterId: 2
-  cipher: auto
-  name: SG 🇸🇬 | @Raydikalx | 771433
-  network: tcp
-  port: 30836
-  server: v36.hdacd.com
-  tls: false
-  type: vmess
-  uuid: cbb3f877-d1fb-344c-87a9-d153bffd5484
-- alterId: 0
-  cipher: auto
   name: 🇸🇬SG-15.235.147.186-0080
   network: ws
   port: 80
@@ -39,23 +16,56 @@ proxies:
     path: /sshkit/Ertusg86/635014638c264/
 - alterId: 0
   cipher: auto
-  name: 🇸🇬SG-152.69.211.235-1610
-  network: http
+  name: 🇸🇬SG-15.235.184.36-3137
+  network: ws
   port: 80
-  server: 152.69.211.235
+  server: 15.235.184.36
   servername: ''
   skip-cert-verify: true
   tls: false
   type: vmess
-  uuid: d345916f-1673-4a98-f37d-49357c84ce03
-- name: '🇸🇬 新加坡 | SGP #3'
-  password: Z5lvhmLqSc
-  port: 48994
-  server: 173.234.15.84
+  uuid: 7ce525f5-3a9b-4627-ae0e-3ca0b57519e3
+  ws-opts:
+    path: /vmess
+- alterId: 0
+  cipher: auto
+  name: 🇸🇬SG-180.215.130.123-5477
+  network: ws
+  port: 46452
+  server: 180.215.130.123
+  servername: ''
   skip-cert-verify: true
-  sni: m.microsoft.com
-  type: trojan
-  udp: true
+  tls: false
+  type: vmess
+  uuid: c5414fe0-018b-473a-aa3b-f210f2ba42f5
+  ws-opts:
+    path: /
+- alterId: 0
+  cipher: auto
+  name: 🇸🇬SG-8.219.120.168-7552
+  network: ws
+  port: 443
+  server: 8.219.120.168
+  servername: p3.chigua.tk
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  uuid: ffffffff-ffff-ffff-ffff-ffffffffffff
+  ws-opts:
+    path: /vmess
+- alterId: 0
+  cipher: auto
+  name: 🇸🇬SG-8.219.214.221-7553
+  network: ws
+  port: 443
+  server: 8.219.214.221
+  servername: p3.chigua.tk
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  uuid: ffffffff-ffff-ffff-ffff-ffffffffffff
+  ws-opts:
+    path: /vmess
 - name: '🇸🇬[www.v2nodes.com] trojan-SG-... #1'
   network: ws
   password: '!!str 123456'
@@ -80,21 +90,35 @@ proxies:
   port: 19999
   server: 149.88.106.73
   type: ss
+- cipher: chacha20-ietf-poly1305
+  name: '🇸🇬 新加坡 | SGP #2'
+  password: bf5129f1-31f5-4edf-a07a-27ec31b26c1d
+  port: 2096
+  server: 13.229.226.96
+  type: ss
+  udp: true
+- cipher: chacha20-ietf-poly1305
+  name: '🇸🇬 新加坡 | SGP #3'
+  password: bf5129f1-31f5-4edf-a07a-27ec31b26c1d
+  port: 2096
+  server: 13.250.26.48
+  type: ss
+  udp: true
 - cipher: aes-256-gcm
   name: '🇸🇬[www.v2nodes.com] ss-SG-1615... #3'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 149.88.106.74
-  type: ss
-- cipher: aes-256-gcm
-  name: '🇸🇬[www.v2nodes.com] ss-SG-1615... #4'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 149.88.107.74
   type: ss
 - cipher: aes-256-gcm
-  name: '🇸🇬[www.v2nodes.com] ss-SG-1615... #5'
+  name: '🇸🇬[www.v2nodes.com] ss-SG-1615... #4'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 149.88.107.47
+  type: ss
+- cipher: aes-256-gcm
+  name: '🏳[www.v2nodes.com] ss- #15'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 149.88.106.74
   type: ss

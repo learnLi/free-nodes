@@ -1,17 +1,17 @@
 proxies:
 - alterId: 0
   cipher: auto
-  name: 🇰🇷KR-211.177.40.235-7482
+  name: KR 🇰🇷 | @Raydikalx | 1642FE
   network: ws
-  port: 30001
-  server: 211.177.40.235
-  servername: p3.chigua.tk
-  skip-cert-verify: false
-  tls: true
+  port: 443
+  server: 152.67.218.38
+  tls: false
   type: vmess
-  uuid: ffffffff-ffff-ffff-ffff-ffffffffffff
+  uuid: b5e9480a-b7aa-40a4-f9a7-5299b5e363b4
   ws-opts:
-    path: /vmess
+    headers:
+      Host: 152.67.218.38
+    path: /
 - cipher: aes-256-gcm
   name: '🇰🇷[www.v2nodes.com] ss-KR-1624... #1'
   password: qpowi_vip_tunnel_2026_secure

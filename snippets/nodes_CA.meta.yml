@@ -1,43 +1,29 @@
 proxies:
 - alterId: 0
   cipher: auto
-  name: CA 🇨🇦 | @Raydikalx | 35E0C2
-  network: httpupgrade
-  port: 80
-  server: bmi.ir.kolman.com.de
-  servername: ''
-  tls: false
-  type: vmess
-  uuid: 7c356ae5-3b11-4040-9e76-2d2b7b8ea2f4
-- alterId: 0
-  cipher: auto
-  name: CA 🇨🇦 | @Raydikalx | 54B689
+  name: CA 🇨🇦 | @Raydikalx | 198A9F
   network: ws
   port: 443
-  server: rush-w1niu.teeopp.online
-  servername: rush-w1niu.teeopp.online
-  skip-cert-verify: true
+  server: node8.liudonghoe.com
+  servername: node8.liudonghoe.com
   tls: true
   type: vmess
-  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+  uuid: 47050e4e-965d-41ca-976d-73c1f11e6905
   ws-opts:
     headers:
-      Host: rush-w1niu.teeopp.online
-    path: /
+      Host: node8.liudonghoe.com
+    path: /hoe8
 - alterId: 0
-  cipher: none
-  name: CA 🇨🇦 | @Raydikalx | 81A1B6
+  cipher: auto
+  name: CA 🇨🇦 | @Raydikalx | 422677
   network: ws
-  port: 80
-  server: 198.41.193.181
-  servername: ''
+  port: 2086
+  server: 162.159.140.19
+  skip-cert-verify: true
   tls: false
   type: vmess
-  uuid: 92791642-1471-4b93-980a-81030985f3ce
-  ws-opts:
-    headers:
-      Host: 127.0.0.1.mrarsha.kомната0.房間騎自行車的人.bелосипедисты.bikeriders.wonkacapitano.buzz.
-    path: /vmess
+  uuid: e9e3cc13-db48-4cc1-8c24-7626439a5339
+  ws-opts: {}
 - alterId: 0
   cipher: auto
   name: CA 🇨🇦 | @Raydikalx | 91E816
@@ -49,46 +35,83 @@ proxies:
   type: vmess
   uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
 - alterId: 0
-  cipher: auto
-  name: CA 🇨🇦 | @Raydikalx | 98B488
+  cipher: none
+  name: CA 🇨🇦 | @Raydikalx | E40DCB
   network: ws
-  port: 2095
-  server: n5.mobiza.ir
+  port: 80
+  server: 108.162.192.63
   servername: ''
   tls: false
   type: vmess
-  uuid: a55cdc40-5af5-4f02-9a46-41685120fe6f
+  uuid: 2ac4e269-1576-4f41-8c0d-6242e3c5fd8c
   ws-opts:
     headers:
-      Host: www.asamping.ir
-    path: /
+      Host: 1270.0.1.dl3.烏克爾拯救聖誕老人電影.yркельпасаетcанту.фильм.urkel.烏克爾救援.wonkacapitano.buzz.
+    path: /vmess
 - alterId: 0
   cipher: auto
-  name: CA 🇨🇦 | @Raydikalx | CF1435
-  network: ws
-  port: 80
-  server: 188.114.96.19
-  tls: false
-  type: vmess
-  uuid: af4be52a-aab3-4db1-a6bb-c23700dcb9c2
-  ws-opts:
-    headers:
-      Host: https.http.www.net.com.ramseyv2.ir.
-    path: /d3d3LmlyYW5ob3N0LmNvbQ==
-- client-fingerprint: chrome
-  name: '🇨🇦 加拿大 | CAN #1'
+  name: CA 🇨🇦 | @Raydikalx | F0B34E
   network: ws
   port: 443
-  server: wallweb-39fb-web-5686cfaf.hosted.cumin.dev
-  servername: wallweb-39fb-web-5686cfaf.hosted.cumin.dev
+  server: 66.154.113.180
+  servername: ''
+  tls: true
+  type: vmess
+  uuid: 1c3fb1c0-1204-49db-b842-f72d50f014c1
+  ws-opts:
+    headers:
+      Host: my.lovehk.xyz
+    path: /KualaLumpur1
+- alterId: 0
+  cipher: auto
+  name: CA 🇨🇦 | @Raydikalx | F7B777
+  network: ws
+  port: 443
+  server: 172.98.207.58
+  servername: renderer-stream-2-62.mirra.now
+  tls: true
+  type: vmess
+  uuid: db50a20e-7ff5-4e70-948f-17cc9ca7c154
+  ws-opts:
+    headers:
+      Host: renderer-stream-2-62.mirra.now
+    path: /api/v1/gpu-stream/socket
+- alterId: 0
+  cipher: aes-128-gcm
+  name: IR 🇮🇷 | @Raydikalx | 9CAF60
+  network: tcp
+  port: 1007
+  server: s1.connect.labex.pro
+  servername: ''
+  tls: false
+  type: vmess
+  uuid: d4c556a2-3d61-4b1d-9550-d6d010ff1d3f
+- alterId: 0
+  cipher: auto
+  name: NL 🇳🇱 | @Raydikalx | 1ECA70
+  network: tcp
+  port: 1015
+  server: 176.120.17.21
+  servername: astra.iraniangamersclub.ir
+  tls: true
+  type: vmess
+  uuid: ce194110-a895-4e54-9441-6e707ed8ab31
+- client-fingerprint: firefox
+  name: '🇨🇦 加拿大 | CAN #1'
+  network: xhttp
+  port: 443
+  server: cdn-411946.poiskfilma.org
+  servername: cdn-411946.poiskfilma.org
   tls: true
   type: vless
   udp: true
-  uuid: 39fb741d-6d6f-404a-8d30-74a36bfb5fd6
-  ws-opts:
-    headers:
-      Host: wallweb-39fb-web-5686cfaf.hosted.cumin.dev
-    path: /vless
+  uuid: ab92c3c2-8ffa-4818-a54b-d901b00e348b
+  xhttp-opts:
+    host: cdn-411946.poiskfilma.org
+    mode: packet-up
+    path: /assets-sync-7f9dbe2a/
+    sc-max-each-post-bytes: 16384
+    sc-min-posts-interval-ms: 10
 - name: 🇨🇦CA加拿大丨yoyapai.com\r
   password: humanity
   port: 443
@@ -103,6 +126,12 @@ proxies:
   skip-cert-verify: true
   sni: www.ignitelimit.com
   type: trojan
+- cipher: rc4-md5
+  name: shadowsocks-1827147479
+  password: 14fFPrbezE3HDZzsMOr6
+  port: 8080
+  server: 137.184.174.93
+  type: ss
 - cipher: aes-256-gcm
   name: '🇨🇦[www.v2nodes.com] ss-CA-1538... #1'
   password: zDNVedRFPQexG9v
@@ -146,7 +175,7 @@ proxies:
   server: 51.222.141.125
   type: ss
 - cipher: aes-256-gcm
-  name: '🏳[www.v2nodes.com] ss- #10'
+  name: '🇨🇦[www.v2nodes.com] ss-CA-1559... #3'
   password: cdBIDV42DCwnfIN
   port: 8118
   server: 51.79.85.185

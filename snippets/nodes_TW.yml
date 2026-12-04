@@ -1,42 +1,18 @@
 proxies:
-- alterId: 0
+- alpn:
+  - ''
+  alterId: 0
   cipher: auto
-  name: TW 🇹🇼 | @Raydikalx | 6AA117
+  name: '🇹🇼 🇨🇳 台湾 | TWN #1'
   network: ws
-  port: 53437
-  server: az-1.linkaa.xyz
-  servername: ''
+  port: 16616
+  server: r5g9m.xiaoyan.io
+  skip-cert-verify: true
   tls: false
   type: vmess
-  uuid: 6E571484-4166-4699-8F58-B34A1823691F
-  ws-opts:
-    path: /game/resources
-- alterId: 0
-  cipher: auto
-  name: TW 🇹🇼 | @Raydikalx | C51365
-  network: ws
-  port: 443
-  server: terutrrj.d6f54hd1j.cc
-  servername: terutrrj.d6f54hd1j.cc
-  tls: true
-  type: vmess
-  uuid: a904e307-771f-498b-87ad-8e6e0d0ade4a
+  udp: true
+  uuid: 40c97604-fae8-42cb-9c65-032432047f87
   ws-opts:
     headers:
-      Host: terutrrj.d6f54hd1j.cc
+      Host: 52083e92ea89c1568c444959bf55f937.mobgslb.tbcache.com
     path: /
-- alterId: 0
-  cipher: auto
-  name: 🇹🇼TW-211.72.35.110-1650
-  network: ws
-  port: 443
-  server: 211.72.35.110
-  servername: ''
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 2eb30779-2e8c-4b89-e6bd-a0ec760ca506
-  ws-opts:
-    headers:
-      Host: woideneu7.jsworld.eu.org
-    path: /nishikata
