@@ -3,7 +3,7 @@ proxies:
   - h2
   client-fingerprint: chrome
   encryption: none
-  name: 🇷🇺RU_1|1.8MB/s
+  name: '🇷🇺 俄罗斯 | RUS #3'
   network: xhttp
   port: 443
   server: ru1.meowcat.me
@@ -12,15 +12,18 @@ proxies:
   type: vless
   udp: true
   uuid: 9a14a0b0-fe92-4d5e-aeb6-2367c8440207
+  ws-opts:
+    headers:
+      Host: ru1.meowcat.me
+    path: /3d1dff6cb6b2
   xhttp-opts:
     host: ru1.meowcat.me
     mode: auto
     path: /3d1dff6cb6b2
-  xudp: true
 - client-fingerprint: random
   grpc-opts:
     grpc-service-name: grpc-ru
-  name: '🇷🇺[www.v2nodes.com] vless-RU-1... #2'
+  name: '🇷🇺[www.v2nodes.com] vless-RU-1... #3'
   network: grpc
   port: 443
   server: xssite.webredirect.org

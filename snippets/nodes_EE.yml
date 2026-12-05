@@ -1,1 +1,15 @@
-proxies: []
+proxies:
+- alpn:
+  - h2
+  client-fingerprint: firefox
+  grpc-opts:
+    grpc-service-name: ajv
+  name: 🇪🇪EE_1|1.0MB/s
+  network: grpc
+  password: dUM1T9ENeVo2XnH04YE7UrjuN-7MTM-w
+  port: 443
+  server: 31.77.138.33
+  skip-cert-verify: false
+  sni: fl.global-cdn.org
+  type: trojan
+  udp: true

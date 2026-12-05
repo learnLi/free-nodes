@@ -1,27 +1,17 @@
 proxies:
 - alterId: 0
   cipher: auto
-  name: FR 🇫🇷 | @Raydikalx | 24D78E
+  name: FR 🇫🇷 | @Raydikalx | 20ADF1
   network: ws
-  port: 20287
-  server: 147.135.213.72
+  port: 80
+  server: 145.239.55.210
   tls: false
   type: vmess
-  uuid: dcbb251a-90f2-454d-bf54-fc5efa789dbd
+  uuid: c5443f55-d405-4990-ac36-8fd83ae2c17e
   ws-opts:
-    path: /bp-vmess
-- alterId: 0
-  cipher: auto
-  name: FR 🇫🇷 | @Raydikalx | 2C09EB
-  network: ws
-  port: 20236
-  server: 147.135.213.72
-  servername: ''
-  tls: false
-  type: vmess
-  uuid: 2225ad93-b018-464c-8ec3-b33022668c80
-  ws-opts:
-    path: /vmess-3
+    headers:
+      Host: google.whatsapp.snapp.torob.basalam.fortresshost.ir.
+    path: /
 - alterId: 0
   cipher: auto
   name: FR 🇫🇷 | @Raydikalx | 334327
@@ -38,34 +28,18 @@ proxies:
     path: /api/v1/gpu-stream/socket
 - alterId: 0
   cipher: auto
-  name: 🇫🇷FR-141.94.155.224-1423
+  name: FR 🇫🇷 | @Raydikalx | 967D8A
   network: ws
-  port: 443
-  server: 141.94.155.224
+  port: 80
+  server: fr3.niekotin.de
   servername: ''
-  skip-cert-verify: true
-  tls: true
+  tls: false
   type: vmess
-  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+  uuid: 59e29918-53b3-4fa2-becf-56a601f33998
   ws-opts:
     headers:
-      Host: fapeng.org
-    path: linkvws
-- alterId: 0
-  cipher: auto
-  name: 🇫🇷FR-91.134.8.88-1414
-  network: ws
-  port: 443
-  server: 91.134.8.88
-  servername: ''
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
-  ws-opts:
-    headers:
-      Host: lammaland.org
-    path: linkvws
+      Host: fr3.niekotin.de
+    path: /vmess
 - name: 🇫🇷FR法国丨yoyapai.com\r
   password: humanity
   port: 443
@@ -88,13 +62,13 @@ proxies:
   sni: www.ignitelimit.com
   type: trojan
 - cipher: aes-256-gcm
-  name: '🇫🇷[www.v2nodes.com] ss-FR-1615... #4'
+  name: '🇫🇷[www.v2nodes.com] ss-FR-1615... #5'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 38.109.228.110
   type: ss
 - cipher: aes-256-gcm
-  name: '🇫🇷[www.v2nodes.com] ss-FR-1615... #5'
+  name: '🇫🇷[www.v2nodes.com] ss-FR-1615... #6'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 167.17.64.27
@@ -103,11 +77,23 @@ proxies:
   name: '🇫🇷[www.v2nodes.com] ss-FR-1615... #7'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 167.17.64.175
+  server: 172.99.189.142
   type: ss
 - cipher: aes-256-gcm
   name: '🇫🇷[www.v2nodes.com] ss-FR-1615... #8'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
+  server: 167.17.64.175
+  type: ss
+- cipher: aes-256-gcm
+  name: '🇫🇷[www.v2nodes.com] ss-FR-1615... #9'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
   server: 167.17.64.22
+  type: ss
+- cipher: aes-256-gcm
+  name: '🇫🇷[www.v2nodes.com] ss-FR-1616... #1'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 23.162.152.22
   type: ss
