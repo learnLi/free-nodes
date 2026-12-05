@@ -88,25 +88,6 @@ proxies:
   uuid: 1a53db41-a421-414f-bc32-3a21897fd1e8
 - alterId: 0
   cipher: auto
-  name: '🇩🇪 德国 | DEU #9'
-  network: tcp
-  port: 5382
-  server: dashboard.abdshop.top
-  tls: false
-  type: vmess
-  uuid: 34e168e5-61d8-4ec5-8331-bfdc76178137
-- alterId: 0
-  cipher: auto
-  name: 🇩🇪 德国 | DEU 3
-  port: 5382
-  server: dashboard.abdshop.top
-  skip-cert-verify: true
-  tls: false
-  type: vmess
-  udp: true
-  uuid: 34e168e5-61d8-4ec5-8331-bfdc76178137
-- alterId: 0
-  cipher: auto
   name: 🇩🇪 德国 | DEU 6
   network: tcp
   port: 5390
@@ -151,8 +132,15 @@ proxies:
   tls: false
   type: vmess
   uuid: 672cdade-bb05-4c86-b578-e5d09b79524a
+- name: 🇩🇪 DE德国(mibei77.com 米贝节点分享)
+  password: 19877587-ed94-4033-88cd-4ac50a5e8718
+  port: 443
+  server: 104.16.148.5
+  skip-cert-verify: false
+  sni: dimskiee.biz.id
+  type: trojan
 - cipher: chacha20-ietf-poly1305
-  name: '🇩🇪[www.v2nodes.com] ss-DE-1592... #1'
+  name: '🏳[www.v2nodes.com] ss- #3'
   password: NcAXc0UZI6yQJE1p8QmOv8
   port: 8388
   server: 57.129.113.16

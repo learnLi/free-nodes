@@ -1,6 +1,16 @@
 proxies:
 - alterId: 1
   cipher: auto
+  name: JP VMESS-02 | free-nodes
+  network: tcp
+  port: 21583
+  server: 8zgztjh-g03.jp03-j7-vm0.entry.fr0528.art
+  servername: 8zgztjh-g03.jp03-j7-vm0.entry.fr0528.art
+  tls: true
+  type: vmess
+  uuid: 9b46460c-cc69-30a9-be58-73ddd1d9dff9
+- alterId: 1
+  cipher: auto
   name: JP 🇯🇵 | @Raydikalx | 37A1AB
   network: tcp
   port: 46486
@@ -9,6 +19,40 @@ proxies:
   tls: false
   type: vmess
   uuid: 8ba17b4b-600f-34d1-b082-548a7bc05d1e
+- alpn:
+  - ''
+  alterId: 0
+  cipher: auto
+  name: '🇯🇵 日本 | JPN #1'
+  network: ws
+  port: 443
+  server: JP032006.ssgreen.org
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: d774e1a6-a606-4ca8-a9f5-ce311bb236e5
+  ws-opts:
+    headers:
+      Host: JP032006.ssgreen.org
+    path: /wes
+- alpn:
+  - ''
+  alterId: 0
+  cipher: auto
+  name: '🇯🇵 日本 | JPN #2'
+  network: ws
+  port: 443
+  server: JP032011.ssgreen.org
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 901145de-ec56-4e5c-babd-44ab7a0b633d
+  ws-opts:
+    headers:
+      Host: JP032011.ssgreen.org
+    path: /wes
 - alterId: 0
   cipher: auto
   name: 🇯🇵JP-168.110.63.247-5736
@@ -23,7 +67,7 @@ proxies:
   ws-opts:
     path: /vless
 - cipher: aes-128-gcm
-  name: shadowsocks-2014574605
+  name: 🇯🇵JP-168.138.205.100-0289
   password: Bwlqh7GcFB
   port: 53758
   server: 168.138.205.100
@@ -40,14 +84,8 @@ proxies:
   port: 80
   server: 84.247.155.196
   type: ss
-- cipher: aes-128-gcm
-  name: '🇯🇵[www.v2nodes.com] ss-JP-1624... #1'
-  password: nz5ZH0UdJ3ETvoF48hSwtxbp
-  port: 443
-  server: a.xstupid.com
-  type: ss
 - cipher: aes-256-gcm
-  name: '🇯🇵[www.v2nodes.com] ss-JP-1624... #2'
+  name: '🏳[www.v2nodes.com] ss- #9'
   password: '!!str 123456'
   port: 5555
   server: 47.245.40.193
