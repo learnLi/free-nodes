@@ -1,58 +1,55 @@
 proxies:
 - alterId: 0
   cipher: auto
-  name: CA 🇨🇦 | @Raydikalx | 46E1FB
+  name: CA 🇨🇦 | @Raydikalx | 1377C3
   network: ws
-  port: 443
-  server: grab-assistance-crawford-capital.trycloudflare.com
-  servername: grab-assistance-crawford-capital.trycloudflare.com
+  port: 2083
+  server: 162.159.135.234
+  servername: cdn.sfacg.uk
   tls: true
   type: vmess
-  uuid: 2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea
+  uuid: ac251237-576f-40c8-a543-554960c958b1
   ws-opts:
     headers:
-      Host: grab-assistance-crawford-capital.trycloudflare.com
-    path: /2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea-vm
+      Host: or3.sfacg.uk
+    path: /or3
+- alterId: 0
+  cipher: none
+  name: CA 🇨🇦 | @Raydikalx | 2FA67D
+  network: ws
+  port: 80
+  server: 188.114.98.40
+  servername: ''
+  tls: false
+  type: vmess
+  uuid: f491cbe4-7548-446c-8d3e-64008e3b1325
+  ws-opts:
+    headers:
+      Host: dl3.127.0.0.1.control.控制.kонтроль.cводкаhовостей.農達懲罰.wonkacapitano.buzz.
+    path: /vmess
 - alterId: 0
   cipher: auto
-  name: CA 🇨🇦 | @Raydikalx | F2383C
+  name: Global 🌐 | @Raydikalx | CA665C
   network: tcp
-  port: 1270
-  server: 134.195.196.154
-  servername: ''
+  port: 39998
+  server: tw-tb-b.zc20200426.club
   tls: true
   type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  uuid: 67c50f6a-816d-3555-89b4-19dd29608f8b
 - alterId: 0
   cipher: auto
-  name: IR 🇮🇷 | @Raydikalx | 4A0CA4
-  network: tcp
-  port: 1085
-  server: dd2.extraservices.ir
-  tls: false
-  type: vmess
-  uuid: 7e52d64b-9156-4b3b-9afe-9784269b0b4e
-- alterId: 0
-  cipher: auto
-  name: IR 🇮🇷 | @Raydikalx | 5ECAF4
-  network: tcp
-  port: 3051
-  server: 91.108.152.89
-  tls: false
-  type: vmess
-  uuid: 7b752188-1bc0-466f-b1a9-1f840f3c3aed
-- alterId: 0
-  cipher: auto
-  name: IR 🇮🇷 | @Raydikalx | CA380C
+  name: Global 🌐 | @Raydikalx | EFCA8E
   network: ws
-  port: 42376
-  server: 37.202.228.23
+  port: 2052
+  server: cfcdn1.sanfencdn9.com
   servername: ''
   tls: false
   type: vmess
-  uuid: 0b1c0bdc-d987-498a-ad54-6882595510cd
+  uuid: ab1ee1ac-884c-44dc-ab65-d533d32e2b1a
   ws-opts:
-    path: /V2RayyNGvpn/t.me/V2RayyNGvpn
+    headers:
+      Host: tw1bQiWSE4x.fzbqfrse.xyz
+    path: /video/GQ2qE5Us9g
 - name: 🇨🇦CA加拿大丨yoyapai.com\r
   password: humanity
   port: 443
@@ -73,18 +70,6 @@ proxies:
   port: 8080
   server: 137.184.174.93
   type: ss
-- cipher: chacha20-ietf-poly1305
-  name: 🇨🇦 加拿大 V2CROSS.COM
-  password: 6daLqV3AjUb3
-  port: 443
-  server: 108.181.124.226
-  type: ss
-- cipher: aes-256-gcm
-  name: '🇨🇦[www.v2nodes.com] ss-CA-1538... #1'
-  password: zDNVedRFPQexG9v
-  port: 445
-  server: 51.222.12.127
-  type: ss
 - cipher: aes-256-gcm
   name: 🇨🇦[www.v2nodes.com] ss-CA-1545...
   password: kDWvXYZoTBcGkC4
@@ -104,6 +89,12 @@ proxies:
   server: 51.222.155.32
   type: ss
 - cipher: aes-256-gcm
+  name: '🇨🇦[www.v2nodes.com] ss-CA-1557... #1'
+  password: kDWvXYZoTBcGkC4
+  port: 8882
+  server: 51.222.136.236
+  type: ss
+- cipher: aes-256-gcm
   name: 🇨🇦[www.v2nodes.com] ss-CA-1558...
   password: Y6R9pAtvxxzmGC
   port: 5000
@@ -121,9 +112,10 @@ proxies:
   port: 8118
   server: 51.79.85.185
   type: ss
-- cipher: aes-256-gcm
-  name: '🏳[www.v2nodes.com] ss- #2'
-  password: kDWvXYZoTBcGkC4
-  port: 8882
-  server: 51.222.136.236
+- cipher: chacha20-ietf-poly1305
+  name: 🇳🇱NL_11|3.2MB/s
+  password: 6daLqV3AjUb3
+  port: 443
+  server: 108.181.124.226
   type: ss
+  udp: true

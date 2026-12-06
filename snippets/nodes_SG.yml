@@ -1,13 +1,32 @@
 proxies:
-- alterId: 0
+- alterId: 2
   cipher: auto
-  name: SG 🇸🇬 | @Raydikalx | 58899B
+  name: SG 🇸🇬 | @Raydikalx | 21C649
   network: tcp
-  port: 53386
-  server: 129.150.61.136
+  port: 30833
+  server: v33.hdacd.com
   tls: false
   type: vmess
-  uuid: 32e75662-c1ed-4e8d-f78c-3dcc685cc795
+  uuid: cbb3f877-d1fb-344c-87a9-d153bffd5484
+- alterId: 2
+  cipher: auto
+  name: SG 🇸🇬 | @Raydikalx | CCB937
+  network: tcp
+  port: 30829
+  server: v29.hdacd.com
+  servername: v29.hdacd.com
+  tls: false
+  type: vmess
+  uuid: cbb3f877-d1fb-344c-87a9-d153bffd5484
+- alterId: 0
+  cipher: auto
+  name: SG 🇸🇬 | @Raydikalx | CF0750
+  network: tcp
+  port: 59121
+  server: 129.226.157.220
+  tls: false
+  type: vmess
+  uuid: d9865d63-d95c-454b-ba07-8e88b838a801
 - alterId: 0
   cipher: auto
   name: 🇸🇬SG-15.235.147.186-0104
@@ -57,10 +76,18 @@ proxies:
     headers:
       Host: 44-ml-2.ccc4vortex.top
     path: '%2Fimages'
-- name: '🇸🇬 新加坡 | SGP #11'
-  password: 224KGDpajJ8B4SYqxtC-lfh2
+- name: '🇸🇬 新加坡 | SGP #6'
+  password: V_PzBLuAVI339iLj3pn7Opbd
   port: 14443
   server: starlink-sg1.6send.com
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: trojan
+  udp: true
+- name: '🇸🇬 新加坡 | SGP #7'
+  password: V_PzBLuAVI339iLj3pn7Opbd
+  port: 443
+  server: starlink-sg8.6send.com
   skip-cert-verify: true
   sni: www.cloudflare.com
   type: trojan
@@ -96,7 +123,7 @@ proxies:
   server: 149.88.107.74
   type: ss
 - cipher: aes-256-gcm
-  name: '🇸🇬[www.v2nodes.com] ss-SG-1615... #5'
+  name: '🏳[www.v2nodes.com] ss- #18'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 149.88.107.47

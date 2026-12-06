@@ -1,4 +1,19 @@
 proxies:
+- alterId: 64
+  cipher: auto
+  name: 🇰🇷KR-104.37.215.83-1393
+  network: ws
+  port: 30000
+  server: 104.37.215.83
+  servername: ''
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 418048af-a293-4b99-9b0c-98ca3580dd24
+  ws-opts:
+    headers:
+      Host: www.19289243.xyz
+    path: /path/191019072927
 - alterId: 0
   cipher: auto
   name: 🇰🇷KR-132.145.80.230-0215
@@ -14,31 +29,6 @@ proxies:
     headers:
       Host: kr02.a0a.xyz
     path: /
-- alterId: 0
-  cipher: auto
-  name: 🇰🇷KR-150.230.249.15-2679
-  network: http
-  port: 46842
-  server: 150.230.249.15
-  servername: ''
-  skip-cert-verify: true
-  tls: false
-  type: vmess
-  uuid: 4530b5ee-ced4-4e64-9285-1867fc5df7f8
-- client-fingerprint: chrome
-  name: '🇰🇷 韩国 | KOR #2'
-  network: ws
-  port: 443
-  server: 131.186.16.166
-  servername: 6t.us.ci
-  tls: true
-  type: vless
-  udp: true
-  uuid: 9e6de9ae-8c01-403b-a4eb-0ce846d3734c
-  ws-opts:
-    headers:
-      Host: 6t.us.ci
-    path: /9e6de9ae-8c01-403b-a4eb-0ce846d3734c?ed=2048
 - name: '🇰🇷[www.v2nodes.com] vless-KR-1... #2'
   network: ws
   port: 25555
@@ -49,17 +39,17 @@ proxies:
   ws-opts:
     path: /
 - name: '🇰🇷 韩国 | KOR #1'
-  password: xtEhO9PxYujukjjVhHgsPhc7
+  password: V_PzBLuAVI339iLj3pn7Opbd
   port: 443
-  server: starlink-kr2.251313.xyz
+  server: starlink-kr1.251313.xyz
   skip-cert-verify: true
   sni: www.cloudflare.com
   type: trojan
   udp: true
-- name: '🇰🇷 韩国 | KOR #4'
-  password: ya-5J_WiHKymL-bowVHNsEvs
+- name: '🇰🇷 韩国 | KOR #2'
+  password: V_PzBLuAVI339iLj3pn7Opbd
   port: 443
-  server: starlink-kr1.251313.xyz
+  server: starlink-kr2.251313.xyz
   skip-cert-verify: true
   sni: www.cloudflare.com
   type: trojan

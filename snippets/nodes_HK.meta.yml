@@ -15,67 +15,71 @@ proxies:
     path: /ws-vmess
 - alterId: 0
   cipher: auto
-  name: HK 🇭🇰 | @Raydikalx | 12B766
-  network: ws
+  grpc-opts:
+    grpc-service-name: '12306'
+  name: HK 🇭🇰 | @Raydikalx | 381DBE
+  network: grpc
   port: 443
-  server: rhHiErkwRf6fHs2H.v.3dns.vip
-  servername: null
+  server: hk01.653ebeeb-5f60-4be5-958d-7bf4839cdccd.ef6616fd-5b06-482f-9d64-183745659cbf.byteprivatelink.com
+  servername: www.12306.cn
   tls: true
   type: vmess
-  uuid: 78b3f149-f037-465d-b2fb-11adb6f73ff8
+  uuid: f018361c-3d66-4635-80c9-22be36b70ac4
+- alterId: 0
+  cipher: auto
+  name: HK 🇭🇰 | @Raydikalx | 48EBAF
+  network: ws
+  port: 443
+  server: 47.76.57.83
+  servername: ''
+  tls: true
+  type: vmess
+  uuid: f23bb427-c1f9-4373-876c-2f43e9f790f3
   ws-opts:
     headers:
-      Host: rhHiErkwRf6fHs2H.v.3dns.vip
+      Host: vah4urdzl3jdx5r2.v.3dns.vip
     path: /ws-vmess
 - alterId: 0
   cipher: auto
-  name: HK 🇭🇰 | @Raydikalx | 3DFCFC
+  name: HK 🇭🇰 | @Raydikalx | 6AF575
   network: ws
   port: 443
-  server: 47.243.167.44
-  servername: rhHiErkwRf6fHs2H.v.3dns.vip
+  server: QlxYtBpuqj3qqJsJ.v.3dns.vip
   tls: true
   type: vmess
-  uuid: 78b3f149-f037-465d-b2fb-11adb6f73ff8
+  uuid: b664cc36-4896-454b-bb9c-1377c76176de
   ws-opts:
     headers:
-      Host: rhHiErkwRf6fHs2H.v.3dns.vip
+      Host: QlxYtBpuqj3qqJsJ.v.3dns.vip
     path: /ws-vmess
 - alterId: 0
   cipher: auto
-  name: HK 🇭🇰 | @Raydikalx | 8F1608
-  network: tcp
-  port: 21022
-  server: dog-hk.kunlun01dns.com
-  servername: ''
-  tls: false
-  type: vmess
-  uuid: 9464ca40-dd75-3742-a628-d931a9f413b2
-- alterId: 0
-  cipher: auto
-  name: HK 🇭🇰 | @Raydikalx | D35494
+  name: HK 🇭🇰 | @Raydikalx | B25A0D
   network: ws
   port: 443
-  server: 47.76.102.39
+  server: 8.217.229.155
   servername: ''
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: f23bb427-c1f9-4373-876c-2f43e9f790f3
+  ws-opts:
+    headers:
+      Host: qTKDR8jXE3wEFxJM.v.3dns.vip
+    path: /ws-vmess
+- alterId: 0
+  cipher: auto
+  name: HK 🇭🇰 | @Raydikalx | FB13EA
+  network: ws
+  port: 443
+  server: wwafj5lhl6bi8au9.v.3dns.vip
+  servername: wwafj5LHl6bI8aU9.v.3dns.vip
   tls: true
   type: vmess
   uuid: 88888888-8888-8888-8888-888888888888
   ws-opts:
     headers:
-      Host: ex1ogt73nzpqkac2.v.3dns.vip
-    path: /ws-vmess
-- alterId: 0
-  cipher: auto
-  name: HK 🇭🇰 | @Raydikalx | E68C8B
-  network: ws
-  port: 443
-  server: 2b9hwy8ocx7q74nm.v.3dns.vip
-  servername: 2b9hwy8ocx7q74nm.v.3dns.vip
-  tls: true
-  type: vmess
-  uuid: 88888888-8888-8888-8888-888888888888
-  ws-opts:
+      Host: wwafj5LHl6bI8aU9.v.3dns.vip
     path: /ws-vmess
 - alterId: 0
   cipher: auto
@@ -120,26 +124,15 @@ proxies:
     path: /ws-vmess
 - alterId: 0
   cipher: auto
-  name: 🇭🇰HK-47.242.21.177-2325
+  name: 🇭🇰HK-8.210.153.242-2640
   network: http
-  port: 51007
-  server: 47.242.21.177
-  servername: 47.242.21.177
-  skip-cert-verify: false
-  tls: false
-  type: vmess
-  uuid: 318b3dd1-09cf-4980-81ed-6cf689e5825a
-- alterId: 0
-  cipher: auto
-  name: 🇭🇰HK-47.242.52.13-2823
-  network: http
-  port: 31152
-  server: 47.242.52.13
+  port: 48577
+  server: 8.210.153.242
   servername: ''
   skip-cert-verify: true
   tls: false
   type: vmess
-  uuid: 59cf21e6-d029-47d8-9c37-7ef34280b9d1
+  uuid: dd3c5ce4-6741-4cdb-a54d-bf43475969e5
 - name: 🇭🇰 香港 | HKG 3
   network: ws
   password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
@@ -222,44 +215,47 @@ proxies:
   sni: nas.aizhzo.com
   tls: false
   type: hysteria2
-- auth: H0HtGAr01NqMADjEdV3NZg0k
+- auth: V_PzBLuAVI339iLj3pn7Opbd
   name: '🇭🇰 香港 | HKG #5'
-  password: H0HtGAr01NqMADjEdV3NZg0k
-  port: 443
-  server: starlink-hk2.251313.xyz
-  skip-cert-verify: true
-  sni: www.cloudflare.com
-  tls: false
-  type: hysteria2
-- auth: CG-LPMl3zidAEVb2mib0SPkW
-  name: '🇭🇰 香港 | HKG #6'
-  password: CG-LPMl3zidAEVb2mib0SPkW
+  password: V_PzBLuAVI339iLj3pn7Opbd
   port: 443
   server: starlink-hk3.251313.xyz
   skip-cert-verify: true
   sni: www.cloudflare.com
   tls: false
   type: hysteria2
-- auth: eoVTZqnEizU6AT5poBZD2DHI
-  name: '🇭🇰 香港 | HKG #7'
-  password: eoVTZqnEizU6AT5poBZD2DHI
-  port: 443
-  server: starlink-hk4.251313.xyz
-  skip-cert-verify: true
-  sni: www.cloudflare.com
-  tls: false
-  type: hysteria2
-- auth: fozIZtH5Plx3_baKO2REFvHq
-  name: '🇭🇰 香港 | HKG #8'
-  password: fozIZtH5Plx3_baKO2REFvHq
+- auth: V_PzBLuAVI339iLj3pn7Opbd
+  name: '🇭🇰 香港 | HKG #6'
+  password: V_PzBLuAVI339iLj3pn7Opbd
   port: 443
   server: starlink-hk2.251313.xyz
   skip-cert-verify: true
   sni: www.cloudflare.com
   tls: false
   type: hysteria2
+- auth: V_PzBLuAVI339iLj3pn7Opbd
+  name: '🇭🇰 香港 | HKG #7'
+  password: V_PzBLuAVI339iLj3pn7Opbd
+  port: 443
+  server: starlink-hk4.251313.xyz
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  tls: false
+  type: hysteria2
+- down: ''
+  fingerprint: ''
+  name: 🇭🇰HK_2|1005KB/s
+  obfs: ''
+  obfs-password: ''
+  password: 2c366360-0333-4738-9423-6d5b378e3594
+  port: 51463
+  server: 45.196.221.231
+  skip-cert-verify: true
+  sni: iosapps.itunes.apple.com
+  type: hysteria2
+  up: ''
 - client-fingerprint: chrome
-  name: 🇭🇰 香港2|@ripaojiedian
+  name: 🇭🇰 香港 | HKG
   password: 2902c46c8493
   port: 443
   server: ibsdsf.df6h451rh.xin

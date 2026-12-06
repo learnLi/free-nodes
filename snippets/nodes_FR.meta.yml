@@ -1,7 +1,20 @@
 proxies:
 - alterId: 0
   cipher: auto
-  name: 'FR 🇫🇷 | @Raydikalx | 09C126 #1'
+  name: FR 🇫🇷 | @Raydikalx | 0433E9
+  network: ws
+  port: 23388
+  server: 62.210.127.120
+  tls: false
+  type: vmess
+  uuid: 3a966d20-7b9d-48cc-ba2c-8d38161b6d3a
+  ws-opts:
+    headers:
+      Host: 62.210.127.120
+    path: /github.com/Alvin9999-newpac/fanqiang
+- alterId: 0
+  cipher: auto
+  name: FR 🇫🇷 | @Raydikalx | 09C126
   network: tcp
   port: 1270
   server: 172.99.189.239
@@ -11,21 +24,44 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: FR 🇫🇷 | @Raydikalx | B6B5B0
+  name: FR 🇫🇷 | @Raydikalx | 20ADF1
   network: ws
-  port: 20222
-  server: 51.75.118.5
-  servername: ''
+  port: 80
+  server: 145.239.55.210
   tls: false
   type: vmess
-  uuid: 541d46d8-5fc6-4d57-a7c4-9ccd3b5966eb
+  uuid: c5443f55-d405-4990-ac36-8fd83ae2c17e
   ws-opts:
     headers:
-      Host: 51.75.118.5
-    path: /parham-confing-vmess?u=6991fbdd-51e0-4970-b159-f9af46890c43-beda239a407a7eed66f791c6
+      Host: google.whatsapp.snapp.torob.basalam.fortresshost.ir.
+    path: /
 - alterId: 0
   cipher: auto
-  name: '🇫🇷FR-51.159.2.152-3096 #1'
+  name: FR 🇫🇷 | @Raydikalx | 24D78E
+  network: ws
+  port: 20287
+  server: 147.135.213.72
+  tls: false
+  type: vmess
+  uuid: dcbb251a-90f2-454d-bf54-fc5efa789dbd
+  ws-opts:
+    path: /bp-vmess
+- alterId: 0
+  cipher: auto
+  name: 🇫🇷FR-141.95.55.70-8065
+  network: ws
+  port: 443
+  server: 141.95.55.70
+  servername: ''
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 2496f711-f6c5-40ee-b9a3-972241fb09d4
+  ws-opts:
+    path: /vmess
+- alterId: 0
+  cipher: auto
+  name: 🇫🇷FR-51.159.2.152-3096
   network: ws
   port: 80
   server: 51.159.2.152
@@ -36,6 +72,20 @@ proxies:
   uuid: 43587dc1-34f1-4254-ab90-56507e72d7a8
   ws-opts:
     path: /
+- client-fingerprint: chrome
+  name: '🇫🇷 法国 | FRA #5'
+  network: ws
+  port: 443
+  server: proxy999.alwaysdata.net
+  servername: proxy999.alwaysdata.net
+  tls: true
+  type: vless
+  udp: true
+  uuid: 5efabea4-f6d4-91fd-b8f0-17e004c89c60
+  ws-opts:
+    headers:
+      Host: proxy999.alwaysdata.net
+    path: /node/5efabea4
 - alpn:
   - h3
   - h2
@@ -48,6 +98,18 @@ proxies:
   tls: true
   type: vless
   uuid: 7df34350-ff59-41a2-a5b4-cb6d335f7c0d
+- name: 🇫🇷[www.v2nodes.com] vless-FR-1...
+  network: ws
+  port: 14430
+  server: 138.124.70.41
+  servername: 138.124.70.41
+  tls: false
+  type: vless
+  uuid: 6cc745e3-4eb9-46c8-a4a1-85dee7b87edc
+  ws-opts:
+    headers:
+      Host: 138.124.70.41
+    path: /vless
 - alpn:
   - http/1.1
   client-fingerprint: chrome
@@ -65,18 +127,6 @@ proxies:
     path: /
 - name: '🇫🇷[www.v2nodes.com] vless-FR-1... #4'
   network: ws
-  port: 14430
-  server: 138.124.70.41
-  servername: 138.124.70.41
-  tls: false
-  type: vless
-  uuid: 6cc745e3-4eb9-46c8-a4a1-85dee7b87edc
-  ws-opts:
-    headers:
-      Host: 138.124.70.41
-    path: /vless
-- name: '🇫🇷[www.v2nodes.com] vless-FR-1... #5'
-  network: ws
   port: 80
   server: ov-france1.09vpn.com
   servername: ov-france1.09vpn.com
@@ -87,12 +137,23 @@ proxies:
     headers:
       Host: ov-france1.09vpn.com
     path: /vless/
-- name: '🇫🇷 法国 | FRA #5'
-  password: IhxAvkqJjKQvKDeV3VRlGOwd
+- name: '🇫🇷 法国 | FRA #4'
+  password: V_PzBLuAVI339iLj3pn7Opbd
   port: 443
-  server: starlink-fr1.251313.xyz
+  server: starlink-fr2.251313.xyz
   skip-cert-verify: true
   sni: www.cloudflare.com
+  type: trojan
+  udp: true
+- alpn:
+  - h2
+  client-fingerprint: ios
+  name: 🇫🇷FR_6|2.7MB/s
+  password: 5GLNLmNZFM
+  port: 8443
+  server: 159.194.246.98
+  skip-cert-verify: false
+  sni: 159.194.246.98
   type: trojan
   udp: true
 - name: 🇫🇷FR法国丨yoyapai.com\r
@@ -116,15 +177,24 @@ proxies:
   skip-cert-verify: true
   sni: www.ignitelimit.com
   type: trojan
-- auth: a2iewLmdr9DyvEkdvTFpPNBP
-  name: '🇫🇷 法国 | FRA #4'
-  password: a2iewLmdr9DyvEkdvTFpPNBP
+- name: AhmadV2ray 🇫🇷
+  obfs: salamander
+  obfs-password: dh3z8n838utg9hi7
+  password: k2y7esks2d8om6bf
   port: 443
-  server: starlink-fr2.251313.xyz
-  skip-cert-verify: true
-  sni: www.cloudflare.com
+  server: 130.49.179.132
+  skip-cert-verify: false
+  sni: 130.49.179.132
   tls: false
   type: hysteria2
+- name: 🇫🇷 法国 | FRA 6
+  password: dongtaiwang.com
+  port: 23550
+  server: ip5.934618.xyz
+  skip-cert-verify: true
+  sni: ip5.934618.xyz
+  type: anytls
+  udp: true
 - cipher: aes-256-gcm
   name: '🇫🇷[www.v2nodes.com] ss-FR-1615... #4'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -135,25 +205,25 @@ proxies:
   name: '🇫🇷[www.v2nodes.com] ss-FR-1615... #5'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 167.17.64.27
-  type: ss
-- cipher: aes-256-gcm
-  name: '🇫🇷[www.v2nodes.com] ss-FR-1615... #7'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
   server: 167.17.64.175
   type: ss
 - cipher: aes-256-gcm
-  name: '🇫🇷[www.v2nodes.com] ss-FR-1615... #8'
+  name: '🇫🇷[www.v2nodes.com] ss-FR-1615... #6'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 167.17.64.22
   type: ss
 - cipher: aes-256-gcm
-  name: '🏳[www.v2nodes.com] ss- #6'
+  name: '🇫🇷[www.v2nodes.com] ss-FR-1616... #1'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 23.162.152.22
+  type: ss
+- cipher: aes-256-gcm
+  name: '🏳[www.v2nodes.com] ss- #10'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 167.17.64.27
   type: ss
 - name: FR_speednode_0007
   port: 6103
@@ -162,3 +232,17 @@ proxies:
   tls: true
   type: http
   udp: true
+- alpn:
+  - h3
+  auth-str: dongtaiwang.com
+  down: '55'
+  name: 🇫🇷FR_3|2.3MB/s
+  password: dongtaiwang.com
+  port: 24667
+  server: 62.210.124.132
+  servername: bing.com
+  skip-cert-verify: true
+  sni: bing.com
+  tls: true
+  type: hysteria
+  up: '11'

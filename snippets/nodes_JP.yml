@@ -1,32 +1,28 @@
 proxies:
+- alterId: 1
+  cipher: auto
+  name: JP 🇯🇵 | @Raydikalx | 34233A
+  network: tcp
+  port: 28785
+  server: g03.jp06-jz-vm0.entry.fr0528.art
+  servername: ''
+  tls: true
+  type: vmess
+  uuid: a85150ba-dae3-3055-8984-700faca4d576
 - alterId: 0
   cipher: auto
-  name: JP 🇯🇵 | @Raydikalx | 3B0749
-  network: tcp
-  port: 55216
-  server: 155.248.176.44
+  name: JP 🇯🇵 | @Raydikalx | 3477B2
+  network: ws
+  port: 8080
+  server: 156.231.116.156
+  servername: images-na.ssl-images-amazon.com
   tls: false
   type: vmess
-  uuid: 154dbc39-0921-cf11-29bd-156c5000d763
-- alterId: 1
-  cipher: auto
-  name: JP 🇯🇵 | @Raydikalx | 63A33B
-  network: tcp
-  port: 11777
-  server: lkqf7pi-g05.jp02-e3-vm0.entry.fr0528.art
-  tls: false
-  type: vmess
-  uuid: 8ba17b4b-600f-34d1-b082-548a7bc05d1e
-- alterId: 1
-  cipher: auto
-  name: JP 🇯🇵 | @Raydikalx | 8FD0FE
-  network: tcp
-  port: 11773
-  server: 3wdoup6-g01.jp02-e3-vm0.entry.fr0528.art
-  servername: ''
-  tls: false
-  type: vmess
-  uuid: 1a9f857f-9a07-3a8c-a155-f9ab3c457343
+  uuid: 9ebecf5e-b160-43bd-806e-54cd994fc4c3
+  ws-opts:
+    headers:
+      Host: images-na.ssl-images-amazon.com
+    path: /image
 - alterId: 0
   cipher: auto
   name: 🇯🇵JP-168.110.63.247-5397
@@ -42,7 +38,7 @@ proxies:
     path: /vless
 - alterId: 0
   cipher: auto
-  name: '🇯🇵JP-172.104.78.98-2180 #1'
+  name: 🇯🇵JP-172.104.78.98-2180
   network: ws
   port: 443
   server: 172.104.78.98
@@ -66,42 +62,10 @@ proxies:
   uuid: 05b8c783-7f59-47f9-9923-06a465679f6a
   ws-opts:
     path: /
-- name: '🇯🇵 日本 | JPN #3'
-  password: xtEhO9PxYujukjjVhHgsPhc7
+- name: '🇯🇵 日本 | JPN #1'
+  password: V_PzBLuAVI339iLj3pn7Opbd
   port: 443
-  server: starlink-jp2.1card.cc
-  skip-cert-verify: true
-  sni: www.cloudflare.com
-  type: trojan
-  udp: true
-- name: '🇯🇵 日本 | JPN #4'
-  password: NJpH2C2BFTiRi56XH3yc-OMc
-  port: 443
-  server: starlink-jp6.1card.cc
-  skip-cert-verify: true
-  sni: www.cloudflare.com
-  type: trojan
-  udp: true
-- name: '🇯🇵 日本 | JPN #5'
-  password: H0HtGAr01NqMADjEdV3NZg0k
-  port: 443
-  server: starlink-jp7.1card.cc
-  skip-cert-verify: true
-  sni: www.cloudflare.com
-  type: trojan
-  udp: true
-- name: '🇯🇵 日本 | JPN #6'
-  password: G56238Q0EQESm3j5LFzql2DR
-  port: 443
-  server: starlink-jp6.1card.cc
-  skip-cert-verify: true
-  sni: www.cloudflare.com
-  type: trojan
-  udp: true
-- name: '🇯🇵 日本 | JPN #7'
-  password: OcxQQbblgRmqwNzMVxFhGs7Q
-  port: 443
-  server: starlink-jp7.1card.cc
+  server: starlink-jp5.1card.cc
   skip-cert-verify: true
   sni: www.cloudflare.com
   type: trojan
