@@ -1,4 +1,24 @@
 proxies:
+- client-fingerprint: firefox
+  grpc-opts:
+    grpc-service-name: fbc9077ac9ef
+  name: 🇨🇭 瑞士 | CHE
+  network: grpc
+  port: 443
+  server: 6484e3g.ch3.nodegate.club
+  servername: 6484e3g.ch3.nodegate.club
+  tls: true
+  type: vless
+  uuid: fa68695f-0b9a-444b-9c7a-654cdc44203d
+- auth: 224KGDpajJ8B4SYqxtC-lfh2
+  name: '🇨🇱 智利 | CHL #1'
+  password: 224KGDpajJ8B4SYqxtC-lfh2
+  port: 443
+  server: starlink-cl.251313.xyz
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  tls: false
+  type: hysteria2
 - cipher: aes-256-gcm
   name: '🇨🇭[www.v2nodes.com] ss-CH-1615... #2'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=

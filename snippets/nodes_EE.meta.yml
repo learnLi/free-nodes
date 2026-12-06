@@ -1,33 +1,9 @@
 proxies:
-- client-fingerprint: ios
+- client-fingerprint: firefox
   name: '🇪🇪 爱沙尼亚 | EST #1'
-  port: 2083
-  server: 13.143.184.248
-  servername: www.abb.com
+  port: 443
+  server: 13.141.36.164
+  servername: ea3933t.fi1.h1clayd.click
   tls: true
   type: vless
-  uuid: bca4a956-3e7f-439c-9cb7-f6982ecb8dc8
-- alpn:
-  - h2
-  client-fingerprint: firefox
-  grpc-opts:
-    grpc-service-name: ajv
-  name: 🇪🇪EE_2|3.8MB/s
-  network: grpc
-  password: dUM1T9ENeVo2XnH04YE7UrjuN-7MTM-w
-  port: 443
-  server: 31.77.138.33
-  servername: fl.global-cdn.org
-  skip-cert-verify: false
-  sni: fl.global-cdn.org
-  tls: true
-  type: trojan
-  udp: true
-- name: '@OutlineReleasedKey #1'
-  password: 89a4df1a-9b59-42e9-8dea-f859b0161d29
-  port: 443
-  server: 94.183.170.54
-  skip-cert-verify: true
-  sni: w2y31bt.codyone.ru
-  tls: false
-  type: hysteria2
+  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64

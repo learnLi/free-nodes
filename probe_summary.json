@@ -1,35 +1,35 @@
 {
   "total": 932,
   "egress": {
-    "ip": "40.75.163.243",
+    "ip": "3.42.157.16",
     "method": "direct",
     "country": "United States",
-    "city": "San Jose",
-    "org": "Microsoft Corporation"
+    "city": "Boardman",
+    "org": "Amazon.com, Inc."
   },
-  "tcp_applicable": 847,
-  "tcp_ok": 717,
-  "tcp_rate": "84.7%",
-  "tls_applicable": 336,
-  "tls_ok": 296,
-  "tls_rate": "88.1%",
-  "quic_applicable": 85,
+  "tcp_applicable": 814,
+  "tcp_ok": 693,
+  "tcp_rate": "85.1%",
+  "tls_applicable": 313,
+  "tls_ok": 274,
+  "tls_rate": "87.5%",
+  "quic_applicable": 118,
   "quic_ok": 0,
   "quic_rate": "0.0%",
-  "udp_skipped": 85,
+  "udp_skipped": 118,
   "refs": [
     {
       "host": "1.1.1.1",
       "port": 443,
       "ok": true,
-      "ms": 4,
+      "ms": 6,
       "err": ""
     },
     {
       "host": "8.8.8.8",
       "port": 443,
       "ok": true,
-      "ms": 5,
+      "ms": 6,
       "err": ""
     },
     {
@@ -42,45 +42,41 @@
   ],
   "by_type": {
     "anytls": {
-      "total": 8,
-      "ok": 8
+      "total": 4,
+      "ok": 4
     },
     "http": {
-      "total": 43,
-      "ok": 42
+      "total": 23,
+      "ok": 22
     },
     "hysteria": {
       "total": 1,
       "ok": 0
     },
     "socks5": {
-      "total": 3,
-      "ok": 3
+      "total": 1,
+      "ok": 1
     },
     "ss": {
-      "total": 272,
-      "ok": 240
+      "total": 286,
+      "ok": 252
     },
     "trojan": {
-      "total": 100,
-      "ok": 86
+      "total": 103,
+      "ok": 95
     },
     "vless": {
-      "total": 158,
-      "ok": 152
+      "total": 166,
+      "ok": 158
     },
     "vmess": {
-      "total": 257,
-      "ok": 186
-    },
-    "wireguard": {
-      "total": 5,
-      "ok": 0
+      "total": 230,
+      "ok": 161
     }
   },
   "by_type_quic": {
     "hysteria2": {
-      "total": 85,
+      "total": 118,
       "ok": 0
     }
   }
