@@ -1,43 +1,25 @@
 proxies:
 - alterId: 0
   cipher: auto
-  name: GB 🇬🇧 | @Raydikalx | 3FC13D
-  network: ws
-  port: 443
-  server: kentspark.org
-  servername: kentspark.org
+  name: GB 🇬🇧 | @Raydikalx | 0FCB5E
+  network: tcp
+  port: 2053
+  server: node-uk.connectsuite.org
+  servername: ''
   skip-cert-verify: true
   tls: true
   type: vmess
-  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
-  ws-opts:
-    headers:
-      Host: kentspark.org
-    path: /linkvws
+  uuid: 72f2cbe4-2874-45b7-b6aa-b93077c10c72
 - alterId: 0
   cipher: auto
-  name: GB 🇬🇧 | @Raydikalx | 88F306
+  name: GB 🇬🇧 | @Raydikalx | 23AFE4
   network: tcp
-  port: 34204
-  server: 206.245.166.132
+  port: 51595
+  server: vspjj8w2.selqora.ir
   servername: ''
   tls: false
   type: vmess
-  uuid: f004547b-58ec-4536-9608-0d68982ea904
-- alterId: 0
-  cipher: auto
-  name: GB 🇬🇧 | @Raydikalx | 9DBB35
-  network: ws
-  port: 443
-  server: nnnmjku.932.pp.ua
-  servername: nnnmjku.932.pp.ua
-  tls: true
-  type: vmess
-  uuid: 2bfe58f7-da1d-45df-ab43-7c665b20ee29
-  ws-opts:
-    headers:
-      Host: nnnmjku.932.pp.ua
-    path: /t1UV4HSrzbWGmJtbBhmKb8nOkg
+  uuid: 961acd2b-37a6-4214-b055-63ba6bf4f425
 - alterId: 0
   cipher: auto
   name: 🇬🇧GB-51.75.160.126-0339
@@ -51,60 +33,30 @@ proxies:
   uuid: b739a204-ea0d-428b-bbf5-a632ec05edcf
   ws-opts:
     path: /
-- alterId: 0
-  cipher: auto
-  name: 🇬🇧GB-8.208.30.41-7769
+- name: GB TROJAN-01 | free-nodes
   network: ws
-  port: 443
-  server: 8.208.30.41
-  servername: ''
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 3e9165fe-9145-4ff2-a058-56678d85ca6b
-  ws-opts:
-    path: /swoole
-- name: '🇬🇧 英国 | GBR #1'
-  network: ws
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 443
-  server: 88.218.92.205
-  skip-cert-verify: true
-  sni: 0o3vr2n5k2.bpuk2026.top
-  type: trojan
-  udp: true
-  ws-opts:
-    headers:
-      Host: 0o3vr2n5k2.bpuk2026.top
-    path: /images
-- name: '🇬🇧 英国 | GBR #2'
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 443
-  server: 88.218.92.205
-  skip-cert-verify: true
-  sni: 0o3vr2n5k2.bpuk2026.top
-  type: trojan
-- name: '🇬🇧 英国 | GBR #3'
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 443
-  server: 165.22.87.79
-  skip-cert-verify: true
-  sni: 0o3vr2n5k2.bpuk2026.top
-  type: trojan
-- name: '🇬🇧 英国 | GBR #4'
   password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
   port: 443
   server: eukhost.com
   skip-cert-verify: true
   sni: 0o3vr2n5k2.bpuk2026.top
   type: trojan
-- name: '🇬🇧 英国 | GBR #5'
+  ws-opts:
+    headers:
+      Host: 0o3vr2n5k2.bpuk2026.top
+    path: '%2Fimages'
+- name: 🇬🇧 英国 | GBR
+  network: ws
   password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
   port: 443
-  server: 77.239.98.161
+  server: 88.218.92.205
   skip-cert-verify: true
   sni: 0o3vr2n5k2.bpuk2026.top
   type: trojan
+  ws-opts:
+    headers:
+      Host: 0o3vr2n5k2.bpuk2026.top
+    path: /images
 - name: 🇬🇧 英国 | GBR 2
   network: ws
   password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
@@ -113,25 +65,22 @@ proxies:
   skip-cert-verify: true
   sni: 0o3vr2n5k2.bpuk2026.top
   type: trojan
-  udp: true
   ws-opts:
     headers:
       Host: 0o3vr2n5k2.bpuk2026.top
     path: /images
-- name: 🇬🇧 英国 | GBR 3
-  network: ws
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 443
-  server: eukhost.com
-  skip-cert-verify: true
-  sni: 0o3vr2n5k2.bpuk2026.top
+- alpn:
+  - h2
+  client-fingerprint: ios
+  name: 🇬🇧GB_1|2.5MB/s
+  password: 5GLNLmNZFM
+  port: 2095
+  server: 159.194.246.98
+  skip-cert-verify: false
+  sni: 159.194.246.98
   type: trojan
   udp: true
-  ws-opts:
-    headers:
-      Host: 0o3vr2n5k2.bpuk2026.top
-    path: /images
-- name: 🇬🇧 英国 | GBR 4
+- name: 🇬🇧[www.v2nodes.com] trojan-GB-...
   network: ws
   password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
   port: 443
@@ -139,7 +88,6 @@ proxies:
   skip-cert-verify: true
   sni: 0o3vr2n5k2.bpuk2026.top
   type: trojan
-  udp: true
   ws-opts:
     headers:
       Host: 0o3vr2n5k2.bpuk2026.top
@@ -223,10 +171,10 @@ proxies:
   server: 82.38.31.190
   type: ss
 - cipher: chacha20-ietf-poly1305
-  name: 🇬🇧GB-82.38.31.192-0188
+  name: 🇬🇧GB-82.38.31.191-0184
   password: k1dBOmOB4oqi7Ump37a1bQ
   port: 8080
-  server: 82.38.31.192
+  server: 82.38.31.191
   type: ss
 - cipher: chacha20-ietf-poly1305
   name: 🇬🇧GB-82.38.31.193-0185
@@ -241,22 +189,10 @@ proxies:
   server: 82.38.31.194
   type: ss
 - cipher: chacha20-ietf-poly1305
-  name: 🇬🇧GB-82.38.31.199-0275
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  port: 8080
-  server: 82.38.31.199
-  type: ss
-- cipher: chacha20-ietf-poly1305
   name: 🇬🇧GB-82.38.31.202-0190
   password: k1dBOmOB4oqi7Ump37a1bQ
   port: 8080
   server: 82.38.31.202
-  type: ss
-- cipher: chacha20-ietf-poly1305
-  name: 🇬🇧GB-82.38.31.203-0205
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  port: 8080
-  server: 82.38.31.203
   type: ss
 - cipher: chacha20-ietf-poly1305
   name: 🇬🇧GB-82.38.31.205-0199
@@ -287,6 +223,12 @@ proxies:
   password: k1dBOmOB4oqi7Ump37a1bQ
   port: 8080
   server: 82.38.31.213
+  type: ss
+- cipher: chacha20-ietf-poly1305
+  name: 🇬🇧GB-82.38.31.214-0180
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  port: 8080
+  server: 82.38.31.214
   type: ss
 - cipher: chacha20-ietf-poly1305
   name: 🇬🇧GB-82.38.31.217-0217
@@ -364,22 +306,22 @@ proxies:
   name: '🇬🇧[www.v2nodes.com] ss-GB-1615... #2'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 142.202.51.22
-  type: ss
-- cipher: aes-256-gcm
-  name: '🇬🇧[www.v2nodes.com] ss-GB-1615... #3'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
   server: 38.114.120.221
   type: ss
 - cipher: aes-256-gcm
   name: '🇬🇧[www.v2nodes.com] ss-GB-1616... #2'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
+  server: 198.244.201.129
+  type: ss
+- cipher: aes-256-gcm
+  name: '🇬🇧[www.v2nodes.com] ss-GB-1616... #3'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
   server: 198.244.202.215
   type: ss
 - cipher: aes-128-gcm
-  name: '🇬🇧[www.v2nodes.com] ss-GB-8004... #1'
+  name: 🇬🇧[www.v2nodes.com] ss-GB-8004...
   password: shadowsocks
   port: 443
   server: 141.98.101.178
@@ -391,26 +333,20 @@ proxies:
   server: 141.98.101.181
   type: ss
 - cipher: chacha20-ietf-poly1305
-  name: 🇳🇱[www.v2nodes.com] ss-NL-1452...
+  name: '🇳🇱[www.v2nodes.com] ss-NL-1452... #1'
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  port: 8080
+  server: 82.38.31.203
+  type: ss
+- cipher: chacha20-ietf-poly1305
+  name: '🏳[www.v2nodes.com] ss- #16'
   password: k1dBOmOB4oqi7Ump37a1bQ
   port: 8080
   server: 82.38.31.216
   type: ss
 - cipher: chacha20-ietf-poly1305
-  name: '🇳🇱[www.v2nodes.com] ss-NL-1452... #1'
+  name: '🏳[www.v2nodes.com] ss- #17'
   password: k1dBOmOB4oqi7Ump37a1bQ
   port: 8080
   server: 82.38.31.207
-  type: ss
-- cipher: aes-256-gcm
-  name: '🏳[www.v2nodes.com] ss- #3'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 198.244.201.129
-  type: ss
-- cipher: chacha20-ietf-poly1305
-  name: '🏳[www.v2nodes.com] ss- #6'
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  port: 8080
-  server: 82.38.31.181
   type: ss

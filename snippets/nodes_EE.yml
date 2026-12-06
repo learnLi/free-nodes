@@ -1,21 +1,17 @@
 proxies:
-- alterId: 0
-  cipher: auto
-  name: FI 🇫🇮 | @Raydikalx | BEE8AB
-  network: tcp
-  port: 2086
-  server: 65.109.189.128
-  servername: ''
-  tls: false
-  type: vmess
-  uuid: f6361af8-bb8f-4609-bf5d-3fc0f688f47b
-- alterId: 0
-  cipher: auto
-  name: Global 🌐 | @Raydikalx | EE2614
-  network: tcp
-  port: 28966
-  server: iran1.danqela.ir
-  servername: ''
-  tls: false
-  type: vmess
-  uuid: 9de7119b-c407-4677-955b-2679567c72c8
+- alpn:
+  - h2
+  client-fingerprint: firefox
+  grpc-opts:
+    grpc-service-name: ajv
+  name: 🇪🇪EE_2|3.8MB/s
+  network: grpc
+  password: dUM1T9ENeVo2XnH04YE7UrjuN-7MTM-w
+  port: 443
+  server: 31.77.138.33
+  servername: fl.global-cdn.org
+  skip-cert-verify: false
+  sni: fl.global-cdn.org
+  tls: true
+  type: trojan
+  udp: true

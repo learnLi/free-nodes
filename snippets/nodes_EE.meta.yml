@@ -1,24 +1,4 @@
 proxies:
-- alterId: 0
-  cipher: auto
-  name: FI 🇫🇮 | @Raydikalx | BEE8AB
-  network: tcp
-  port: 2086
-  server: 65.109.189.128
-  servername: ''
-  tls: false
-  type: vmess
-  uuid: f6361af8-bb8f-4609-bf5d-3fc0f688f47b
-- alterId: 0
-  cipher: auto
-  name: Global 🌐 | @Raydikalx | EE2614
-  network: tcp
-  port: 28966
-  server: iran1.danqela.ir
-  servername: ''
-  tls: false
-  type: vmess
-  uuid: 9de7119b-c407-4677-955b-2679567c72c8
 - client-fingerprint: ios
   name: '🇪🇪 爱沙尼亚 | EST #1'
   port: 2083
@@ -29,33 +9,20 @@ proxies:
   uuid: bca4a956-3e7f-439c-9cb7-f6982ecb8dc8
 - alpn:
   - h2
-  - http/1.1
   client-fingerprint: firefox
-  encryption: none
-  name: 🇪🇪EE_1|1.0MB/s
-  network: xhttp
+  grpc-opts:
+    grpc-service-name: ajv
+  name: 🇪🇪EE_2|3.8MB/s
+  network: grpc
+  password: dUM1T9ENeVo2XnH04YE7UrjuN-7MTM-w
   port: 443
-  server: ee.lockaway.top
-  servername: ee.lockaway.top
+  server: 31.77.138.33
+  servername: fl.global-cdn.org
+  skip-cert-verify: false
+  sni: fl.global-cdn.org
   tls: true
-  type: vless
+  type: trojan
   udp: true
-  uuid: 498caca5-db82-4aa5-aae3-2461f3985365
-  xhttp-opts:
-    host: ee.lockaway.top
-    mode: auto
-    path: /api/v2/stream/
-    reuse-settings:
-      c-max-reuse-times: '0'
-      h-keep-alive-period: 0
-      h-max-request-times: 600-900
-      h-max-reusable-secs: 1800-3000
-      max-concurrency: 16-32
-      max-connections: '0'
-    sc-max-each-post-bytes: 1000000
-    sc-min-posts-interval-ms: 30
-    x-padding-bytes: 100-1000
-  xudp: true
 - name: '@OutlineReleasedKey #1'
   password: 89a4df1a-9b59-42e9-8dea-f859b0161d29
   port: 443
