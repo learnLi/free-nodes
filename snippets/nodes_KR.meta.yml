@@ -1,67 +1,17 @@
 proxies:
 - alterId: 0
   cipher: auto
-  name: KR 🇰🇷 | @Raydikalx | 168118
-  network: tcp
-  port: 80
-  server: 217.142.138.61
-  tls: false
-  type: vmess
-  uuid: ac1b933d-afff-4487-93ef-f57130a55dff
-- alterId: 0
-  cipher: auto
-  name: '🇰🇷 韩国 | KOR #2'
+  name: 🇰🇷KR-161.118.136.62-0547
   network: ws
   port: 23620
   server: 161.118.136.62
+  servername: ''
   skip-cert-verify: true
   tls: false
   type: vmess
   uuid: 6843fee4-fb63-4e90-bda9-039e68aa0c43
   ws-opts:
     path: /
-- alterId: 64
-  cipher: auto
-  name: 🇰🇷KR-104.37.215.83-1393
-  network: ws
-  port: 30000
-  server: 104.37.215.83
-  servername: ''
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 418048af-a293-4b99-9b0c-98ca3580dd24
-  ws-opts:
-    headers:
-      Host: www.19289243.xyz
-    path: /path/191019072927
-- alterId: 0
-  cipher: auto
-  name: 🇰🇷KR韩国
-  network: ws
-  port: 16616
-  server: dp8yk.xiaoyan.io
-  servername: ''
-  tls: false
-  type: vmess
-  uuid: 904f0569-8695-466f-97cf-0de2face1b46
-  ws-opts:
-    headers:
-      Host: f9309cc88637c26f552a1a64fb311cae.mobgslb.tbcache.com
-    path: /
-- client-fingerprint: chrome
-  name: 🇰🇷 韩国 | KOR
-  network: ws
-  port: 443
-  server: 131.186.16.166
-  servername: 6t.us.ci
-  tls: true
-  type: vless
-  uuid: 9e6de9ae-8c01-403b-a4eb-0ce846d3734c
-  ws-opts:
-    headers:
-      Host: 6t.us.ci
-    path: /9e6de9ae-8c01-403b-a4eb-0ce846d3734c?ed=2048
 - name: '🇰🇷[www.v2nodes.com] vless-KR-1... #2'
   network: ws
   port: 25555
@@ -71,52 +21,44 @@ proxies:
   uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
   ws-opts:
     path: /
-- name: '🇰🇷 韩国 | KOR #1'
-  password: V_PzBLuAVI339iLj3pn7Opbd
-  port: 443
-  server: starlink-kr1.251313.xyz
-  skip-cert-verify: true
-  sni: www.cloudflare.com
+- name: 🇰🇷 KR韩国(mibei77.com 米贝节点分享)
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  port: 8443
+  server: 168.107.40.4
+  skip-cert-verify: false
+  sni: uuu-2-8uuu.ccc3cosmo.top
   type: trojan
-- name: '🇰🇷 韩国 | KOR #2 #1'
-  password: V_PzBLuAVI339iLj3pn7Opbd
+- name: '🇰🇷 KR韩国(mibei77.com 米贝节点分享) #1'
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
   port: 443
-  server: starlink-kr2.251313.xyz
-  skip-cert-verify: true
-  sni: www.cloudflare.com
+  server: 123.111.169.70
+  skip-cert-verify: false
+  sni: uuu-2-8uuu.ccc3cosmo.top
   type: trojan
-- name: '🇰🇷 韩国 | KOR #3'
-  password: xtEhO9PxYujukjjVhHgsPhc7
+- name: 🇰🇷KR-138.2.115.240-3457
+  password: 3a2c0c6c-9ee5-c05f-c951-fcd73831983e
   port: 443
-  server: starlink-kr2.251313.xyz
-  skip-cert-verify: true
-  sni: www.cloudflare.com
-  type: trojan
-- name: '🇰🇷 韩国 | KOR #4'
-  password: ya-5J_WiHKymL-bowVHNsEvs
-  port: 443
-  server: starlink-kr1.251313.xyz
-  skip-cert-verify: true
-  sni: www.cloudflare.com
+  server: 138.2.115.240
   type: trojan
 - auth: 7e68e32f-8015-4f37-9082-70e8b0b58043
-  fingerprint: 896186feb20cb7403187a45ff3bd5ddc8bfbdd419d779d55d786189d36731a69
-  name: '🇰🇷 韩国 | KOR #6'
+  fingerprint: 89:61:86:FE:B2:0C:B7:40:31:87:A4:5F:F3:BD:5D:DC:8B:FB:DD:41:9D:77:9D:55:D7:86:18:9D:36:73:1A:69
+  name: '🇰🇷 韩国 | KOR #4'
   password: 7e68e32f-8015-4f37-9082-70e8b0b58043
   port: 443
-  server: 43.201.35.76
+  server: 3.36.78.57
   skip-cert-verify: true
   sni: www.bing.com
   tls: false
   type: hysteria2
+- cipher: chacha20-ietf-poly1305
+  name: 🇰🇷[www.v2nodes.com] ss-KR-1126...
+  password: '!!str 12242'
+  port: 10099
+  server: 115.161.136.145
+  type: ss
 - cipher: aes-256-gcm
   name: '🇰🇷[www.v2nodes.com] ss-KR-1624... #1'
   password: qpowi_vip_tunnel_2026_secure
   port: 8388
   server: 211.233.33.228
   type: ss
-- name: 🇰🇷KR_1|1.3MB/s
-  port: 3128
-  server: 43.155.198.53
-  skip-cert-verify: true
-  type: http

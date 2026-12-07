@@ -10,39 +10,21 @@ proxies:
   tls: true
   type: vless
   uuid: fa68695f-0b9a-444b-9c7a-654cdc44203d
-- name: '🇨🇭 瑞士 | CHE #1'
-  password: V_PzBLuAVI339iLj3pn7Opbd
-  port: 443
-  server: starlink-ch.251313.xyz
-  skip-cert-verify: true
-  sni: www.cloudflare.com
-  tls: false
-  type: hysteria2
-- name: 🇨🇱 智利 | CHL
-  password: 224KGDpajJ8B4SYqxtC-lfh2
-  port: 443
-  server: starlink-cl.251313.xyz
-  skip-cert-verify: true
-  sni: www.cloudflare.com
-  tls: false
-  type: hysteria2
-- name: '🇨🇱 智利 | CHL #1'
-  password: V_PzBLuAVI339iLj3pn7Opbd
-  port: 443
-  server: starlink-cl.251313.xyz
-  skip-cert-verify: true
-  sni: www.cloudflare.com
-  tls: false
-  type: hysteria2
 - cipher: aes-256-gcm
   name: '🇨🇭[www.v2nodes.com] ss-CH-1615... #2'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 186.190.215.251
+  server: 79.127.184.104
   type: ss
 - cipher: aes-256-gcm
-  name: '🇨🇭[www.v2nodes.com] ss-CH-1615... #3'
+  name: '🇨🇭[www.v2nodes.com] ss-CH-1616... #1'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 79.127.184.104
+  server: 23.166.88.127
+  type: ss
+- cipher: aes-256-gcm
+  name: 🏳[www.v2nodes.com] ss-
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 186.190.215.251
   type: ss

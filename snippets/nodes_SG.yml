@@ -1,4 +1,63 @@
 proxies:
+- alterId: 2
+  cipher: auto
+  name: SG 🇸🇬 | @Raydikalx | 21C649
+  network: tcp
+  port: 30833
+  server: v33.hdacd.com
+  tls: false
+  type: vmess
+  uuid: cbb3f877-d1fb-344c-87a9-d153bffd5484
+- alterId: 0
+  cipher: auto
+  name: 'SG 🇸🇬 | @Raydikalx | 9DDCC3 #1'
+  network: ws
+  port: 443
+  server: 8.219.97.17
+  servername: wjofhsqteueywxeq.v.3dns.vip
+  tls: true
+  type: vmess
+  uuid: a9f4de8b-68f1-44b6-b6a2-1db60940503a
+  ws-opts:
+    headers:
+      Host: wjofhsqteueywxeq.v.3dns.vip
+    path: /ws-vmess
+- alterId: 0
+  cipher: auto
+  name: SG 🇸🇬 | @Raydikalx | E09534
+  network: ws
+  port: 52935
+  server: 52.74.177.147
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: c685dd34-b84e-484d-b3f5-efd0a27ad2d5
+  ws-opts:
+    headers:
+      Host: sg-transit-1.nebulacloud.win
+    path: /getData/fr
+- alterId: 0
+  cipher: auto
+  name: SG 🇸🇬 | @Raydikalx | E246D9
+  network: tcp
+  port: 53386
+  server: 213.35.103.177
+  tls: false
+  type: vmess
+  uuid: 32e75662-c1ed-4e8d-f78c-3dcc685cc795
+- alterId: 0
+  cipher: auto
+  name: 🇸🇬SG-129.150.44.64-3017
+  network: ws
+  port: 46075
+  server: 129.150.44.64
+  servername: ''
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  uuid: da257e73-f02b-45ab-9916-7baf154c47a3
+  ws-opts:
+    path: /jhndsmlanj11223
 - alterId: 0
   cipher: auto
   name: 🇸🇬SG-15.235.147.186-0104
@@ -12,26 +71,26 @@ proxies:
   uuid: 6fea1649-425b-4092-bf53-29792152c925
   ws-opts:
     path: /sshkit/Ertusg86/635014638c264/
-- name: '🇸🇬 新加坡 | SGP #11'
-  password: 224KGDpajJ8B4SYqxtC-lfh2
-  port: 14443
-  server: starlink-sg1.6send.com
-  skip-cert-verify: true
-  sni: www.cloudflare.com
-  type: trojan
-- name: '🇸🇬 新加坡 | SGP #5'
-  password: V_PzBLuAVI339iLj3pn7Opbd
-  port: 14443
-  server: starlink-sg1.6send.com
-  skip-cert-verify: true
-  sni: www.cloudflare.com
-  type: trojan
-- name: '🇸🇬 新加坡 | SGP #6'
-  password: V_PzBLuAVI339iLj3pn7Opbd
+- name: 🇸🇬 SG新加坡(mibei77.com 米贝节点分享)
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
   port: 443
-  server: starlink-sg8.6send.com
-  skip-cert-verify: true
-  sni: www.cloudflare.com
+  server: 178.128.20.158
+  skip-cert-verify: false
+  sni: uuu-2-8uuu.ccc3cosmo.top
+  type: trojan
+- name: '🇸🇬 SG新加坡(mibei77.com 米贝节点分享) #1'
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  port: 443
+  server: 209.97.161.7
+  skip-cert-verify: false
+  sni: 0o3vr2n5k2.bpuk2026.top
+  type: trojan
+- name: '🇸🇬 SG新加坡(mibei77.com 米贝节点分享) #2'
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  port: 443
+  server: 206.189.146.48
+  skip-cert-verify: false
+  sni: uuu-2-8uuu.ccc3cosmo.top
   type: trojan
 - name: '🇸🇬[www.v2nodes.com] trojan-SG #1'
   network: ws
@@ -45,6 +104,12 @@ proxies:
     headers:
       Host: jiangjc.pages.dev
     path: /
+- cipher: rc4-md5
+  name: shadowsocks-1827147315
+  password: 14fFPrbezE3HDZzsMOr6
+  port: 8080
+  server: 68.183.227.4
+  type: ss
 - cipher: aes-256-gcm
   name: shadowsocks-1959069402
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=

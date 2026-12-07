@@ -1,92 +1,26 @@
 proxies:
 - alterId: 0
   cipher: auto
-  name: FR 🇫🇷 | @Raydikalx | 20ADF1
-  network: ws
-  port: 80
-  server: 145.239.55.210
-  tls: false
-  type: vmess
-  uuid: c5443f55-d405-4990-ac36-8fd83ae2c17e
-  ws-opts:
-    headers:
-      Host: google.whatsapp.snapp.torob.basalam.fortresshost.ir.
-    path: /
-- alterId: 0
-  cipher: auto
-  name: FR 🇫🇷 | @Raydikalx | 24D78E
-  network: ws
-  port: 20287
-  server: 147.135.213.72
-  tls: false
-  type: vmess
-  uuid: dcbb251a-90f2-454d-bf54-fc5efa789dbd
-  ws-opts:
-    path: /bp-vmess
-- alterId: 0
-  cipher: auto
-  name: 🇫🇷FR-141.94.155.228-1370
-  network: ws
-  port: 443
-  server: 141.94.155.228
-  servername: ''
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
-  ws-opts:
-    headers:
-      Host: kampong.org
-    path: linkvws
-- alterId: 0
-  cipher: auto
-  name: 🇫🇷FR-91.134.8.102-1362
-  network: ws
-  port: 443
-  server: 91.134.8.102
-  servername: ''
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
-  ws-opts:
-    headers:
-      Host: serkat.org
-    path: linkvws
-- name: '🇫🇷 法国 | FRA #1'
-  password: V_PzBLuAVI339iLj3pn7Opbd
-  port: 443
-  server: starlink-fr2.251313.xyz
-  skip-cert-verify: true
-  sni: www.cloudflare.com
-  type: trojan
-- name: '🇫🇷 法国 | FRA #6'
-  password: IhxAvkqJjKQvKDeV3VRlGOwd
-  port: 443
-  server: starlink-fr1.251313.xyz
-  skip-cert-verify: true
-  sni: www.cloudflare.com
-  type: trojan
-- name: '🇫🇷 法国 | FRA #8'
-  password: 5GLNLmNZFM
-  port: 2083
-  server: 159.194.246.98
-  skip-cert-verify: true
-  sni: 159.194.246.98
-  type: trojan
-  udp: true
-- alpn:
-  - h2
-  client-fingerprint: chrome
-  name: 🇫🇷FR_2|1.6MB/s
+  name: FR 🇫🇷 | @Raydikalx | 12A854
   network: tcp
-  password: 5GLNLmNZFM
-  port: 8443
-  server: 159.194.246.98
-  skip-cert-verify: false
-  sni: 159.194.246.98
-  type: trojan
-  udp: true
+  port: 919
+  server: 212.47.250.77
+  servername: ''
+  tls: false
+  type: vmess
+  uuid: a3aabbed-7636-41a6-8263-c6aadd723d29
+- alterId: 0
+  cipher: auto
+  name: FR 🇫🇷 | @Raydikalx | E58B34
+  network: ws
+  port: 23388
+  server: 2001:bc8:32d7:1a9::2
+  servername: ''
+  tls: false
+  type: vmess
+  uuid: 3a966d20-7b9d-48cc-ba2c-8d38161b6d3a
+  ws-opts:
+    path: /github.com/Alvin9999-newpac/fanqiang
 - name: 🇫🇷FR法国丨yoyapai.com\r
   password: humanity
   port: 443
@@ -107,6 +41,14 @@ proxies:
   server: 104.18.152.77
   skip-cert-verify: true
   sni: www.ignitelimit.com
+  type: trojan
+- name: 🇫🇷[www.v2nodes.com] trojan-FR-...
+  network: tcp
+  password: 5GLNLmNZFM
+  port: 2083
+  server: 159.194.246.98
+  skip-cert-verify: false
+  sni: 159.194.246.98
   type: trojan
 - cipher: aes-256-gcm
   name: '🇫🇷[www.v2nodes.com] ss-FR-1615... #5'
@@ -137,4 +79,10 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 167.17.64.22
+  type: ss
+- cipher: aes-256-gcm
+  name: '🇫🇷[www.v2nodes.com] ss-FR-1616... #1'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 23.162.152.22
   type: ss

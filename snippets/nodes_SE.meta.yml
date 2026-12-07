@@ -1,54 +1,5 @@
 proxies:
-- client-fingerprint: firefox
-  name: '🇸🇪 瑞典 | SWE #1'
-  port: 443
-  server: 6d0d3ct.se5.h1clayd.shop
-  servername: 6d0d3ct.se5.h1clayd.shop
-  tls: true
-  type: vless
-  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
-- client-fingerprint: firefox
-  name: 🇸🇪SE_1|1.8MB/s
-  port: 443
-  server: 74bd2fx.se5.hopnode.icu
-  servername: 74bd2fx.se5.hopnode.icu
-  tls: true
-  type: vless
-  uuid: 2da4ad05-f029-43a1-927c-fa50b817f2b5
-- client-fingerprint: firefox
-  grpc-opts:
-    grpc-service-name: cc7ad600b3af
-  name: 🇸🇪SE_2|1021KB/s
-  network: grpc
-  port: 443
-  server: 45.86.158.103
-  servername: 0ec80ag.se-p1.hopnode.icu
-  tls: true
-  type: vless
-  uuid: 400a220c-4092-4a6c-96e5-55d63d88eb67
-- client-fingerprint: firefox
-  grpc-opts:
-    grpc-service-name: 5cf02f416c89
-  name: 🇸🇪SE_3|1.4MB/s
-  network: grpc
-  port: 443
-  server: f1a8d9g.se5.hopnode.icu
-  servername: f1a8d9g.se5.hopnode.icu
-  tls: true
-  type: vless
-  uuid: 2da4ad05-f029-43a1-927c-fa50b817f2b5
-- client-fingerprint: firefox
-  grpc-opts:
-    grpc-service-name: 138-124-86-230-sslip-io
-  name: '🇸🇪[www.v2nodes.com] vless-SE-1... #2'
-  network: grpc
-  port: 48115
-  server: 138.124.86.230
-  servername: 138-124-86-230.sslip.io
-  tls: true
-  type: vless
-  uuid: b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b
-- name: '🇸🇪[www.v2nodes.com] vless-SE-1... #3'
+- name: '🇸🇪[www.v2nodes.com] vless-SE-1... #2'
   network: ws
   port: 14430
   server: 5.178.109.174
@@ -59,11 +10,34 @@ proxies:
     headers:
       Host: 5.178.109.174
     path: /vless
-- name: '🇸🇪 瑞典 | SWE #3'
-  password: V_PzBLuAVI339iLj3pn7Opbd
+- client-fingerprint: firefox
+  grpc-opts:
+    grpc-service-name: 138-124-86-230-sslip-io
+  name: '🇸🇪[www.v2nodes.com] vless-SE-1... #4'
+  network: grpc
+  port: 48115
+  server: 138.124.86.230
+  servername: 138-124-86-230.sslip.io
+  tls: true
+  type: vless
+  uuid: b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b
+- name: 🇸🇪 SE瑞典(mibei77.com 米贝节点分享)
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
   port: 443
-  server: starlink-se.251313.xyz
-  skip-cert-verify: true
-  sni: www.cloudflare.com
-  tls: false
-  type: hysteria2
+  server: 89.22.233.52
+  skip-cert-verify: false
+  sni: uuu-2-8uuu.ccc3cosmo.top
+  type: trojan
+- name: 🇸🇪 瑞典 V2CROSS.COM
+  password: 5GLNLmNZFM
+  port: 2053
+  server: 159.194.246.98
+  skip-cert-verify: false
+  sni: 159.194.246.98
+  type: trojan
+- cipher: aes-256-gcm
+  name: '🏳[www.v2nodes.com] ss- #6'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 138.199.55.243
+  type: ss
