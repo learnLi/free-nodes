@@ -14,6 +14,16 @@ proxies:
       Host: or3.sfacg.uk
     path: /or3
 - alterId: 0
+  cipher: auto
+  name: CA 🇨🇦 | @Raydikalx | 27326A
+  network: tcp
+  port: 1270
+  server: 158.51.121.246
+  servername: ''
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
   cipher: none
   name: CA 🇨🇦 | @Raydikalx | 2FA67D
   network: ws
@@ -29,27 +39,55 @@ proxies:
     path: /vmess
 - alterId: 0
   cipher: auto
-  name: Global 🌐 | @Raydikalx | CA665C
-  network: tcp
-  port: 39998
-  server: tw-tb-b.zc20200426.club
+  name: CA 🇨🇦 | @Raydikalx | 577620
+  network: ws
+  port: 443
+  server: 158.51.121.63
+  servername: seribus.org
   tls: true
   type: vmess
-  uuid: 67c50f6a-816d-3555-89b4-19dd29608f8b
+  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+  ws-opts:
+    headers:
+      Host: seribus.org
+    path: linkvws
 - alterId: 0
   cipher: auto
-  name: Global 🌐 | @Raydikalx | EFCA8E
+  name: CA 🇨🇦 | @Raydikalx | 76F99C
   network: ws
-  port: 2052
-  server: cfcdn1.sanfencdn9.com
+  port: 8080
+  server: 23.227.38.22
+  tls: false
+  type: vmess
+  uuid: 9258153a-dc97-4e39-9037-009abfc4fed0
+  ws-opts:
+    headers:
+      Host: per-essex-patterns-bowling.trycloudflare.com
+    path: 9258153a-dc97-4e39-9037-009abfc4fed0-vm
+- alterId: 0
+  cipher: auto
+  name: CA 🇨🇦 | @Raydikalx | A69B88
+  network: ws
+  port: 443
+  server: rush-6it6b.teeopp.quest
   servername: ''
   tls: false
   type: vmess
-  uuid: ab1ee1ac-884c-44dc-ab65-d533d32e2b1a
+  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
   ws-opts:
     headers:
-      Host: tw1bQiWSE4x.fzbqfrse.xyz
-    path: /video/GQ2qE5Us9g
+      Host: rush-6it6b.teeopp.quest
+    path: /
+- alterId: 0
+  cipher: auto
+  name: CA 🇨🇦 | @Raydikalx | BEB4EF
+  network: httpupgrade
+  port: 80
+  server: bmi2.kolman.com.de
+  servername: ''
+  tls: false
+  type: vmess
+  uuid: 7c356ae5-3b11-4040-9e76-2d2b7b8ea2f4
 - name: 🇨🇦CA加拿大丨yoyapai.com\r
   password: humanity
   port: 443
@@ -64,8 +102,15 @@ proxies:
   skip-cert-verify: true
   sni: www.ignitelimit.com
   type: trojan
-- auth: V_PzBLuAVI339iLj3pn7Opbd
-  name: '🇨🇦 加拿大 | CAN #1'
+- name: 🇨🇦 加拿大 | CAN
+  password: Hy2
+  port: 443
+  server: 66.154.102.29
+  skip-cert-verify: true
+  sni: www.microsoft.com
+  tls: false
+  type: hysteria2
+- name: '🇨🇦 加拿大 | CAN #1'
   password: V_PzBLuAVI339iLj3pn7Opbd
   port: 443
   server: starlink-ca.251313.xyz
@@ -73,6 +118,22 @@ proxies:
   sni: www.cloudflare.com
   tls: false
   type: hysteria2
+- name: '🇨🇦 加拿大 | CAN #2'
+  password: a2iewLmdr9DyvEkdvTFpPNBP
+  port: 443
+  server: starlink-ca.251313.xyz
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  tls: false
+  type: hysteria2
+- name: '🇨🇦 加拿大 | CAN #3'
+  password: 760fee73-e5fa-49ee-8609-a931498e8c25
+  port: 443
+  server: im.lovehk.xyz
+  skip-cert-verify: true
+  sni: im.lovehk.xyz
+  type: anytls
+  udp: true
 - cipher: rc4-md5
   name: shadowsocks-1827147479
   password: 14fFPrbezE3HDZzsMOr6
@@ -80,10 +141,22 @@ proxies:
   server: 137.184.174.93
   type: ss
 - cipher: aes-256-gcm
-  name: 🇨🇦[www.v2nodes.com] ss-CA-1545...
+  name: 🇨🇦CA-51.222.200.165-0466
+  password: Y6R9pAtvxxzmGC
+  port: 5000
+  server: 51.222.200.165
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇨🇦CA-51.79.49.116-0260
   password: kDWvXYZoTBcGkC4
   port: 8882
   server: 51.79.49.116
+  type: ss
+- cipher: aes-256-gcm
+  name: '🇨🇦[www.v2nodes.com] ss-CA-1538... #1'
+  password: zDNVedRFPQexG9v
+  port: 445
+  server: 51.222.12.127
   type: ss
 - cipher: aes-256-gcm
   name: '🇨🇦[www.v2nodes.com] ss-CA-1546... #2'
@@ -98,18 +171,6 @@ proxies:
   server: 51.222.155.32
   type: ss
 - cipher: aes-256-gcm
-  name: '🇨🇦[www.v2nodes.com] ss-CA-1557... #1'
-  password: kDWvXYZoTBcGkC4
-  port: 8882
-  server: 51.222.136.236
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇨🇦[www.v2nodes.com] ss-CA-1558...
-  password: Y6R9pAtvxxzmGC
-  port: 5000
-  server: 51.222.200.165
-  type: ss
-- cipher: aes-256-gcm
   name: '🇨🇦[www.v2nodes.com] ss-CA-1559... #2'
   password: zDNVedRFPQexG9v
   port: 445
@@ -121,10 +182,3 @@ proxies:
   port: 8118
   server: 51.79.85.185
   type: ss
-- cipher: chacha20-ietf-poly1305
-  name: 🇳🇱NL_11|3.2MB/s
-  password: 6daLqV3AjUb3
-  port: 443
-  server: 108.181.124.226
-  type: ss
-  udp: true

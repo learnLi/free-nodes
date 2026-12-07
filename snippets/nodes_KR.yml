@@ -1,4 +1,25 @@
 proxies:
+- alterId: 0
+  cipher: auto
+  name: KR 🇰🇷 | @Raydikalx | 168118
+  network: tcp
+  port: 80
+  server: 217.142.138.61
+  tls: false
+  type: vmess
+  uuid: ac1b933d-afff-4487-93ef-f57130a55dff
+- alterId: 0
+  cipher: auto
+  name: '🇰🇷 韩国 | KOR #2'
+  network: ws
+  port: 23620
+  server: 161.118.136.62
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  uuid: 6843fee4-fb63-4e90-bda9-039e68aa0c43
+  ws-opts:
+    path: /
 - alterId: 64
   cipher: auto
   name: 🇰🇷KR-104.37.215.83-1393
@@ -16,18 +37,17 @@ proxies:
     path: /path/191019072927
 - alterId: 0
   cipher: auto
-  name: 🇰🇷KR-132.145.80.230-0215
+  name: 🇰🇷KR韩国
   network: ws
-  port: 80
-  server: 132.145.80.230
+  port: 16616
+  server: dp8yk.xiaoyan.io
   servername: ''
-  skip-cert-verify: true
   tls: false
   type: vmess
-  uuid: 5155860e-d07d-46c3-9128-3afbd84626c7
+  uuid: 904f0569-8695-466f-97cf-0de2face1b46
   ws-opts:
     headers:
-      Host: kr02.a0a.xyz
+      Host: f9309cc88637c26f552a1a64fb311cae.mobgslb.tbcache.com
     path: /
 - name: '🇰🇷 韩国 | KOR #1'
   password: V_PzBLuAVI339iLj3pn7Opbd
@@ -36,15 +56,27 @@ proxies:
   skip-cert-verify: true
   sni: www.cloudflare.com
   type: trojan
-  udp: true
-- name: '🇰🇷 韩国 | KOR #2'
+- name: '🇰🇷 韩国 | KOR #2 #1'
   password: V_PzBLuAVI339iLj3pn7Opbd
   port: 443
   server: starlink-kr2.251313.xyz
   skip-cert-verify: true
   sni: www.cloudflare.com
   type: trojan
-  udp: true
+- name: '🇰🇷 韩国 | KOR #3'
+  password: xtEhO9PxYujukjjVhHgsPhc7
+  port: 443
+  server: starlink-kr2.251313.xyz
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: trojan
+- name: '🇰🇷 韩国 | KOR #4'
+  password: ya-5J_WiHKymL-bowVHNsEvs
+  port: 443
+  server: starlink-kr1.251313.xyz
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: trojan
 - cipher: aes-256-gcm
   name: '🇰🇷[www.v2nodes.com] ss-KR-1624... #1'
   password: qpowi_vip_tunnel_2026_secure

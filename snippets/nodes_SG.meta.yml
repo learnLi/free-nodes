@@ -1,32 +1,4 @@
 proxies:
-- alterId: 2
-  cipher: auto
-  name: SG 🇸🇬 | @Raydikalx | 21C649
-  network: tcp
-  port: 30833
-  server: v33.hdacd.com
-  tls: false
-  type: vmess
-  uuid: cbb3f877-d1fb-344c-87a9-d153bffd5484
-- alterId: 2
-  cipher: auto
-  name: SG 🇸🇬 | @Raydikalx | CCB937
-  network: tcp
-  port: 30829
-  server: v29.hdacd.com
-  servername: v29.hdacd.com
-  tls: false
-  type: vmess
-  uuid: cbb3f877-d1fb-344c-87a9-d153bffd5484
-- alterId: 0
-  cipher: auto
-  name: SG 🇸🇬 | @Raydikalx | CF0750
-  network: tcp
-  port: 59121
-  server: 129.226.157.220
-  tls: false
-  type: vmess
-  uuid: d9865d63-d95c-454b-ba07-8e88b838a801
 - alterId: 0
   cipher: auto
   name: 🇸🇬SG-15.235.147.186-0104
@@ -40,22 +12,57 @@ proxies:
   uuid: 6fea1649-425b-4092-bf53-29792152c925
   ws-opts:
     path: /sshkit/Ertusg86/635014638c264/
+- client-fingerprint: chrome
+  name: ❓Other_1|2.5MB/s
+  network: ws
+  port: 443
+  server: 168.107.90.208
+  servername: 8t.de5.net
+  tls: true
+  type: vless
+  udp: true
+  uuid: 5e90a83d-4082-42c1-abcf-bd5f06dee084
+  ws-opts:
+    headers:
+      Host: 8t.de5.net
+    path: /5e90a83d-4082-42c1-abcf-bd5f06dee084?ed=2048
+- client-fingerprint: chrome
+  name: 🇸🇬 新加坡 | SGP
+  network: ws
+  port: 443
+  server: 165.22.99.110
+  servername: 6t.us.ci
+  tls: true
+  type: vless
+  uuid: 9e6de9ae-8c01-403b-a4eb-0ce846d3734c
+  ws-opts:
+    headers:
+      Host: 6t.us.ci
+    path: /9e6de9ae-8c01-403b-a4eb-0ce846d3734c?ed=2048
+- client-fingerprint: chrome
+  name: '🇸🇬 新加坡 | SGP #1'
+  network: ws
+  port: 443
+  server: 165.22.102.89
+  servername: 8t.de5.net
+  tls: true
+  type: vless
+  uuid: 5e90a83d-4082-42c1-abcf-bd5f06dee084
+  ws-opts:
+    headers:
+      Host: 8t.de5.net
+    path: /5e90a83d-4082-42c1-abcf-bd5f06dee084?ed=2048
 - alpn:
   - h2
   client-fingerprint: chrome
-  name: SG VLESS-08 | free-nodes
-  network: xhttp
+  name: '🇸🇬 新加坡 | SGP #1 #1'
   port: 443
   server: cdn-genshin-v4-sg.damaoooo.com
   servername: cdn-genshin-v4-sg.damaoooo.com
   tls: true
   type: vless
   uuid: bc473a68-a21a-407b-a0d3-35bb204bf26a
-  ws-opts:
-    headers:
-      Host: cdn-genshin-v4-sg.damaoooo.com
-    path: /14fa083f-771a-4b79-82af-e2bc21729dbd
-- name: '🇸🇬 新加坡 | SGP #2'
+- name: '🇸🇬 新加坡 | SGP #2 #2'
   network: ws
   port: 2087
   server: www.vmware.com
@@ -67,6 +74,51 @@ proxies:
     headers:
       Host: v7-e4v.pages.dev
     path: /fp=chrome
+- client-fingerprint: chrome
+  name: '🇸🇬 新加坡 | SGP #3'
+  network: ws
+  port: 443
+  server: 146.190.97.53
+  servername: 6t.us.ci
+  tls: true
+  type: vless
+  uuid: 9e6de9ae-8c01-403b-a4eb-0ce846d3734c
+  ws-opts:
+    headers:
+      Host: 6t.us.ci
+    path: /9e6de9ae-8c01-403b-a4eb-0ce846d3734c?ed=2048
+- client-fingerprint: chrome
+  name: 🇸🇬SG_1|3.1MB/s
+  network: ws
+  port: 443
+  server: 157.230.44.151
+  servername: 6t.us.ci
+  tls: true
+  type: vless
+  udp: true
+  uuid: 9e6de9ae-8c01-403b-a4eb-0ce846d3734c
+  ws-opts:
+    headers:
+      Host: 6t.us.ci
+    path: /9e6de9ae-8c01-403b-a4eb-0ce846d3734c?ed=2048
+- client-fingerprint: chrome
+  encryption: none
+  name: 🇸🇬SG_2|4.3MB/s
+  network: ws
+  port: 2083
+  server: 104.18.45.251
+  servername: duyl-vp.176192.xyz
+  tls: true
+  type: vless
+  udp: true
+  uuid: be0e2778-cf90-4b0f-8c62-455e7a4498e4
+  ws-opts:
+    headers:
+      Host: duyl-vp.176192.xyz
+      User-Agent: Mozilla/5.0 (Linux; Android 5.1.1; A37fw Build/LMY47V) AppleWebKit/537.36
+        (KHTML, like Gecko) Chrome/62.0.3202.84 Mobile Safari/537.36
+    path: /jump
+  xudp: true
 - client-fingerprint: chrome
   name: '🇸🇬[www.v2nodes.com] vless-SG #1'
   network: ws
@@ -105,7 +157,7 @@ proxies:
     headers:
       Host: cdn.plumstatic.com
     path: /ws
-- name: '🇸🇬[www.v2nodes.com] vless-SG-1... #9'
+- name: '🇸🇬[www.v2nodes.com] vless-SG-1... #7'
   network: ws
   port: 8080
   server: www.gov.se
@@ -117,18 +169,6 @@ proxies:
     headers:
       Host: sdf23g-billowing-moon-348e.mzm468gc.workers.dev
     path: /
-- name: '🇸🇬[www.v2nodes.com] vless-SG-2... #1'
-  network: ws
-  port: 2083
-  server: 172.67.74.177
-  servername: edge.yzkvm.top
-  tls: false
-  type: vless
-  uuid: bba95b1f-f48c-454b-897b-a6c6bc307df1
-  ws-opts:
-    headers:
-      Host: edge.yzkvm.top
-    path: /fp=chromesecurity=tls
 - name: '🇸🇬[www.v2nodes.com] vless-SG-2... #2'
   network: ws
   port: 8080
@@ -141,20 +181,9 @@ proxies:
     headers:
       Host: bdfba-cool-tree-b580.v8fz4kbv.workers.dev
     path: /
-- name: '🇸🇬[www.v2nodes.com] vless-SG-3... #1'
-  network: ws
-  port: 2052
-  server: 104.18.109.147
-  tls: false
-  type: vless
-  uuid: c29d39bd-92a4-45db-bb61-56013998617c
-  ws-opts:
-    headers:
-      Host: www.speedtest.net.www.1google.com.bing.com.visa.com.tls.xv98.ip-ddns.com
-    path: /Telegram-XV2ry2?ed=2048
 - client-fingerprint: chrome
   encryption: none
-  name: '🇸🇬[www.v2nodes.com] vless-SG-7... #1'
+  name: 🇸🇬[www.v2nodes.com] vless-SG-7...
   network: ws
   port: 443
   server: 162.159.152.4
@@ -167,6 +196,19 @@ proxies:
     headers:
       Host: rAyAn-007.mAxImA.DpDnS.OrG
     path: /
+- name: 🇸🇬[www.v2nodes.com] vless-SG-8...
+  network: ws
+  port: 443
+  server: 162.159.152.4
+  servername: rAyAn-007.mAxImA.DpDnS.OrG
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  uuid: f2a73750-3087-48ff-a763-1348c15dce68
+  ws-opts:
+    headers:
+      Host: rAyAn-007.mAxImA.DpDnS.OrG
+    path: /fp=chrome
 - name: 🇸🇬[www.v2nodes.com] vless-SG-9...
   network: ws
   port: 443
@@ -180,20 +222,18 @@ proxies:
     headers:
       Host: rAyAn-007.mAxImA.DpDnS.OrG
     path: /fp=chromesecurity=tls
-- name: '🇸🇬[www.v2nodes.com] vless-SG-9... #1'
+- name: '🏳[www.v2nodes.com] vless- #22'
   network: ws
-  port: 443
-  server: 162.159.152.4
-  servername: rAyAn-007.mAxImA.DpDnS.OrG
-  skip-cert-verify: false
-  tls: true
+  port: 2052
+  server: 104.18.109.147
+  tls: false
   type: vless
-  uuid: f2a73750-3087-48ff-a763-1348c15dce68
+  uuid: c29d39bd-92a4-45db-bb61-56013998617c
   ws-opts:
     headers:
-      Host: rAyAn-007.mAxImA.DpDnS.OrG
-    path: /fp=chrome
-- name: '🏳[www.v2nodes.com] vless- #6'
+      Host: www.speedtest.net.www.1google.com.bing.com.visa.com.tls.xv98.ip-ddns.com
+    path: /Telegram-XV2ry2?ed=2048
+- name: '🏳[www.v2nodes.com] vless- #4'
   network: ws
   port: 443
   server: kozel.cc.cd
@@ -205,80 +245,58 @@ proxies:
     headers:
       Host: kozel.cc.cd
     path: /118.151.222.66=17317fp=chromefp=chrome
-- name: SG TROJAN-06 | free-nodes
-  network: ws
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 2053
-  server: 62.171.141.237
+- name: '🇸🇬 新加坡 | SGP #11'
+  password: 224KGDpajJ8B4SYqxtC-lfh2
+  port: 14443
+  server: starlink-sg1.6send.com
   skip-cert-verify: true
-  sni: 44-ml-2.ccc4vortex.top
+  sni: www.cloudflare.com
   type: trojan
-  ws-opts:
-    headers:
-      Host: 44-ml-2.ccc4vortex.top
-    path: '%2Fimages'
-- name: SG TROJAN-07 | free-nodes
-  network: ws
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 443
-  server: 179.43.156.121
-  skip-cert-verify: true
-  sni: 44-ml-2.ccc4vortex.top
-  type: trojan
-  ws-opts:
-    headers:
-      Host: 44-ml-2.ccc4vortex.top
-    path: '%2Fimages'
-- name: SG TROJAN-24 | free-nodes
-  network: ws
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 443
-  server: 3456f1.cloudflare.182682.xyz
-  skip-cert-verify: true
-  sni: 44-ml-2.ccc4vortex.top
-  type: trojan
-  ws-opts:
-    headers:
-      Host: 44-ml-2.ccc4vortex.top
-    path: '%2Fimages'
-- name: '🇸🇬 新加坡 | SGP #6'
+- name: '🇸🇬 新加坡 | SGP #5'
   password: V_PzBLuAVI339iLj3pn7Opbd
   port: 14443
   server: starlink-sg1.6send.com
   skip-cert-verify: true
   sni: www.cloudflare.com
   type: trojan
-  udp: true
-- name: '🇸🇬 新加坡 | SGP #7'
+- name: '🇸🇬 新加坡 | SGP #6'
   password: V_PzBLuAVI339iLj3pn7Opbd
   port: 443
   server: starlink-sg8.6send.com
   skip-cert-verify: true
   sni: www.cloudflare.com
   type: trojan
-  udp: true
-- name: 🇸🇬 新加坡 | SGP 2
+- name: '🇸🇬[www.v2nodes.com] trojan-SG #1'
   network: ws
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 443
-  server: 206.189.151.133
+  password: ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f
+  port: 8443
+  server: www.wto.org
   skip-cert-verify: true
-  sni: hkk-2-8hhh.ccc3cosmo.top
+  sni: jiangjc.pages.dev
   type: trojan
   ws-opts:
     headers:
-      Host: hkk-2-8hhh.ccc3cosmo.top
-    path: /images
-- name: 新加坡2|@ripaojiedian
-  password: UTMHi2CdZDhmWKEeBcdL9r3q
+      Host: jiangjc.pages.dev
+    path: /
+- name: '🇸🇬 新加坡 | SGP #10'
+  password: n1COk2K1Imo1pf3rIGqxPl7R
   port: 443
-  server: 156.59.254.122
+  server: starlink-sg6.6send.com
   skip-cert-verify: true
-  sni: sg.zen.fastline0927.com
+  sni: www.cloudflare.com
   tls: false
   type: hysteria2
-- auth: V_PzBLuAVI339iLj3pn7Opbd
-  name: '🇸🇬 新加坡 | SGP #3'
+- auth: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  fingerprint: c1fd40941f919b5c7896244097f22d9d958e625cd958b75f34ccfa42181f50b2
+  name: '🇸🇬 新加坡 | SGP #13'
+  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  port: 443
+  server: 47.128.242.185
+  skip-cert-verify: true
+  sni: www.bing.com
+  tls: false
+  type: hysteria2
+- name: '🇸🇬 新加坡 | SGP #2 #1'
   password: V_PzBLuAVI339iLj3pn7Opbd
   port: 443
   server: starlink-sg6.6send.com
@@ -286,8 +304,7 @@ proxies:
   sni: www.cloudflare.com
   tls: false
   type: hysteria2
-- auth: V_PzBLuAVI339iLj3pn7Opbd
-  name: '🇸🇬 新加坡 | SGP #4'
+- name: '🇸🇬 新加坡 | SGP #3 #1'
   password: V_PzBLuAVI339iLj3pn7Opbd
   port: 443
   server: starlink-sg7.6send.com
@@ -295,11 +312,34 @@ proxies:
   sni: www.cloudflare.com
   tls: false
   type: hysteria2
-- auth: V_PzBLuAVI339iLj3pn7Opbd
-  name: '🇸🇬 新加坡 | SGP #5'
+- name: '🇸🇬 新加坡 | SGP #4 #1'
   password: V_PzBLuAVI339iLj3pn7Opbd
   port: 443
   server: starlink-sg3.6send.com
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  tls: false
+  type: hysteria2
+- name: '🇸🇬 新加坡 | SGP #7'
+  password: QUQ2FS7Cc-6JvEu8jaCaxJKe
+  port: 443
+  server: starlink-sg8.6send.com
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  tls: false
+  type: hysteria2
+- name: '🇸🇬 新加坡 | SGP #8'
+  password: eoVTZqnEizU6AT5poBZD2DHI
+  port: 443
+  server: starlink-sg7.6send.com
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  tls: false
+  type: hysteria2
+- name: '🇸🇬 新加坡 | SGP #9'
+  password: Mk6sj10DZqYyrZOLFJhXucSV
+  port: 443
+  server: starlink-sg2.6send.com
   skip-cert-verify: true
   sni: www.cloudflare.com
   tls: false
@@ -312,8 +352,16 @@ proxies:
   sni: www.bing.com
   tls: false
   type: hysteria2
+- name: 🇸🇬 新加坡|@ripaojiedian
+  password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
+  port: 443
+  server: sg001.fjolskylduoryggisverndar.com
+  skip-cert-verify: true
+  sni: sg001.fjolskylduoryggisverndar.com
+  type: anytls
+  udp: true
 - cipher: aes-256-gcm
-  name: 🇸🇬SG-149.88.106.73-0195
+  name: shadowsocks-1959069402
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 149.88.106.73
@@ -331,7 +379,7 @@ proxies:
   server: 149.88.107.74
   type: ss
 - cipher: aes-256-gcm
-  name: '🏳[www.v2nodes.com] ss- #18'
+  name: '🇸🇬[www.v2nodes.com] ss-SG-1615... #5'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 149.88.107.47
