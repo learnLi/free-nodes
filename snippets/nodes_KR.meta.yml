@@ -1,17 +1,15 @@
 proxies:
 - alterId: 0
   cipher: auto
-  name: 🇰🇷KR-161.118.136.62-0547
-  network: ws
-  port: 23620
-  server: 161.118.136.62
+  name: 🇰🇷KR-150.230.249.15-1641
+  network: http
+  port: 46842
+  server: 150.230.249.15
   servername: ''
   skip-cert-verify: true
   tls: false
   type: vmess
-  uuid: 6843fee4-fb63-4e90-bda9-039e68aa0c43
-  ws-opts:
-    path: /
+  uuid: 4530b5ee-ced4-4e64-9285-1867fc5df7f8
 - name: '🇰🇷[www.v2nodes.com] vless-KR-1... #2'
   network: ws
   port: 25555
@@ -21,41 +19,16 @@ proxies:
   uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
   ws-opts:
     path: /
-- name: 🇰🇷 KR韩国(mibei77.com 米贝节点分享)
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 8443
-  server: 168.107.40.4
-  skip-cert-verify: false
-  sni: uuu-2-8uuu.ccc3cosmo.top
-  type: trojan
-- name: '🇰🇷 KR韩国(mibei77.com 米贝节点分享) #1'
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 443
-  server: 123.111.169.70
-  skip-cert-verify: false
-  sni: uuu-2-8uuu.ccc3cosmo.top
-  type: trojan
-- name: 🇰🇷KR-138.2.115.240-3457
-  password: 3a2c0c6c-9ee5-c05f-c951-fcd73831983e
-  port: 443
-  server: 138.2.115.240
-  type: trojan
 - auth: 7e68e32f-8015-4f37-9082-70e8b0b58043
   fingerprint: 89:61:86:FE:B2:0C:B7:40:31:87:A4:5F:F3:BD:5D:DC:8B:FB:DD:41:9D:77:9D:55:D7:86:18:9D:36:73:1A:69
-  name: '🇰🇷 韩国 | KOR #4'
+  name: '🇰🇷 韩国 | KOR #1'
   password: 7e68e32f-8015-4f37-9082-70e8b0b58043
   port: 443
-  server: 3.36.78.57
+  server: 3.36.109.24
   skip-cert-verify: true
   sni: www.bing.com
   tls: false
   type: hysteria2
-- cipher: chacha20-ietf-poly1305
-  name: 🇰🇷[www.v2nodes.com] ss-KR-1126...
-  password: '!!str 12242'
-  port: 10099
-  server: 115.161.136.145
-  type: ss
 - cipher: aes-256-gcm
   name: '🇰🇷[www.v2nodes.com] ss-KR-1624... #1'
   password: qpowi_vip_tunnel_2026_secure

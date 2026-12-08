@@ -1,4 +1,33 @@
 proxies:
+- alterId: 0
+  cipher: auto
+  name: 🇷🇺RU-45.136.245.240-3001
+  network: ws
+  port: 12910
+  server: 45.136.245.240
+  servername: ''
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 8259cb1c-dd6c-4739-9c88-af550d977525
+  ws-opts:
+    path: /
+- alpn:
+  - h2
+  client-fingerprint: chrome
+  encryption: none
+  name: RU VLESS-26 | free-nodes
+  network: xhttp
+  port: 443
+  server: 48.102.213.255
+  servername: ru1.meowcat.me
+  tls: true
+  type: vless
+  uuid: 9a14a0b0-fe92-4d5e-aeb6-2367c8440207
+  ws-opts:
+    headers:
+      Host: ru1.meowcat.me
+    path: /3d1dff6cb6b2
 - alpn:
   - h2
   - http/1.1
@@ -16,27 +45,6 @@ proxies:
     headers:
       Host: 5k7bjl.edge-assets.ru
     path: /api/v1/4x3hls9l/sync/
-- alpn:
-  - h2
-  client-fingerprint: chrome
-  encryption: none
-  name: '🇺🇸 美国 | USA #11'
-  network: xhttp
-  port: 443
-  server: 48.102.213.255
-  servername: ru1.meowcat.me
-  tls: true
-  type: vless
-  udp: true
-  uuid: 9a14a0b0-fe92-4d5e-aeb6-2367c8440207
-  ws-opts:
-    headers:
-      Host: ru1.meowcat.me
-    path: /3d1dff6cb6b2
-  xhttp-opts:
-    host: ru1.meowcat.me
-    mode: auto
-    path: /3d1dff6cb6b2
 - cipher: chacha20-ietf-poly1305
   name: '🇷🇺[www.v2nodes.com] ss-RU-1163... #1'
   password: VVlAff77CnAU43Aoc5j15Y

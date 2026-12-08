@@ -1,98 +1,39 @@
 proxies:
-- alterId: 2
-  cipher: auto
-  name: SG 🇸🇬 | @Raydikalx | 21C649
-  network: tcp
-  port: 30833
-  server: v33.hdacd.com
-  tls: false
-  type: vmess
-  uuid: cbb3f877-d1fb-344c-87a9-d153bffd5484
 - alterId: 0
   cipher: auto
-  name: 'SG 🇸🇬 | @Raydikalx | 9DDCC3 #1'
+  name: SG 🇸🇬 | @Raydikalx | 4CC338
+  network: tcp
+  port: 10001
+  server: sy.australiacaregroup.site
+  servername: ''
+  tls: false
+  type: vmess
+  uuid: aec8e5e3-bb81-4b22-8802-0b88c54997b3
+- alterId: 0
+  cipher: auto
+  name: SG 🇸🇬 | @Raydikalx | 5C6FF1
   network: ws
   port: 443
-  server: 8.219.97.17
-  servername: wjofhsqteueywxeq.v.3dns.vip
+  server: K5DYRTmkNsLnAj8V.v.3dns.vip
+  skip-cert-verify: true
   tls: true
   type: vmess
-  uuid: a9f4de8b-68f1-44b6-b6a2-1db60940503a
+  uuid: b89b702b-31ef-4f6a-85df-c264795a987b
   ws-opts:
     headers:
-      Host: wjofhsqteueywxeq.v.3dns.vip
+      Host: K5DYRTmkNsLnAj8V.v.3dns.vip
     path: /ws-vmess
 - alterId: 0
   cipher: auto
-  name: SG 🇸🇬 | @Raydikalx | E09534
-  network: ws
-  port: 52935
-  server: 52.74.177.147
-  skip-cert-verify: true
+  name: SG 🇸🇬 | @Raydikalx | E1FFCC
+  network: tcp
+  port: 443
+  server: 172.104.173.134
+  servername: nsg1.anyco.vip
   tls: true
   type: vmess
-  uuid: c685dd34-b84e-484d-b3f5-efd0a27ad2d5
-  ws-opts:
-    headers:
-      Host: sg-transit-1.nebulacloud.win
-    path: /getData/fr
-- alterId: 0
-  cipher: auto
-  name: SG 🇸🇬 | @Raydikalx | E246D9
-  network: tcp
-  port: 53386
-  server: 213.35.103.177
-  tls: false
-  type: vmess
-  uuid: 32e75662-c1ed-4e8d-f78c-3dcc685cc795
-- alterId: 0
-  cipher: auto
-  name: 🇸🇬SG-129.150.44.64-3017
-  network: ws
-  port: 46075
-  server: 129.150.44.64
-  servername: ''
-  skip-cert-verify: true
-  tls: false
-  type: vmess
-  uuid: da257e73-f02b-45ab-9916-7baf154c47a3
-  ws-opts:
-    path: /jhndsmlanj11223
-- alterId: 0
-  cipher: auto
-  name: 🇸🇬SG-15.235.147.186-0104
-  network: ws
-  port: 80
-  server: 15.235.147.186
-  servername: ''
-  skip-cert-verify: true
-  tls: false
-  type: vmess
-  uuid: 6fea1649-425b-4092-bf53-29792152c925
-  ws-opts:
-    path: /sshkit/Ertusg86/635014638c264/
-- name: 🇸🇬 SG新加坡(mibei77.com 米贝节点分享)
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 443
-  server: 178.128.20.158
-  skip-cert-verify: false
-  sni: uuu-2-8uuu.ccc3cosmo.top
-  type: trojan
-- name: '🇸🇬 SG新加坡(mibei77.com 米贝节点分享) #1'
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 443
-  server: 209.97.161.7
-  skip-cert-verify: false
-  sni: 0o3vr2n5k2.bpuk2026.top
-  type: trojan
-- name: '🇸🇬 SG新加坡(mibei77.com 米贝节点分享) #2'
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 443
-  server: 206.189.146.48
-  skip-cert-verify: false
-  sni: uuu-2-8uuu.ccc3cosmo.top
-  type: trojan
-- name: '🇸🇬[www.v2nodes.com] trojan-SG #1'
+  uuid: 3811b24a-e41a-46ee-b477-a98209be07b1
+- name: 🇸🇬[www.v2nodes.com] trojan-SG-...
   network: ws
   password: ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f
   port: 8443

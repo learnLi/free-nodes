@@ -1,42 +1,15 @@
 proxies:
 - alterId: 0
   cipher: auto
-  name: 🇰🇷KR-161.118.136.62-0547
-  network: ws
-  port: 23620
-  server: 161.118.136.62
+  name: 🇰🇷KR-150.230.249.15-1641
+  network: http
+  port: 46842
+  server: 150.230.249.15
   servername: ''
   skip-cert-verify: true
   tls: false
   type: vmess
-  uuid: 6843fee4-fb63-4e90-bda9-039e68aa0c43
-  ws-opts:
-    path: /
-- name: 🇰🇷 KR韩国(mibei77.com 米贝节点分享)
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 8443
-  server: 168.107.40.4
-  skip-cert-verify: false
-  sni: uuu-2-8uuu.ccc3cosmo.top
-  type: trojan
-- name: '🇰🇷 KR韩国(mibei77.com 米贝节点分享) #1'
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 443
-  server: 123.111.169.70
-  skip-cert-verify: false
-  sni: uuu-2-8uuu.ccc3cosmo.top
-  type: trojan
-- name: 🇰🇷KR-138.2.115.240-3457
-  password: 3a2c0c6c-9ee5-c05f-c951-fcd73831983e
-  port: 443
-  server: 138.2.115.240
-  type: trojan
-- cipher: chacha20-ietf-poly1305
-  name: 🇰🇷[www.v2nodes.com] ss-KR-1126...
-  password: '!!str 12242'
-  port: 10099
-  server: 115.161.136.145
-  type: ss
+  uuid: 4530b5ee-ced4-4e64-9285-1867fc5df7f8
 - cipher: aes-256-gcm
   name: '🇰🇷[www.v2nodes.com] ss-KR-1624... #1'
   password: qpowi_vip_tunnel_2026_secure
