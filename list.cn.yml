@@ -36,16 +36,6 @@ proxies:
     path: /hls/cctv5phd.m3u8
 - alterId: 0
   cipher: auto
-  name: 'BR 🇧🇷 | @Raydikalx | AC00FD #1'
-  network: tcp
-  port: 1270
-  server: 103.14.27.207
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
   name: CA 🇨🇦 | @Raydikalx | 05F8F5
   network: tcp
   port: 2053
@@ -295,20 +285,6 @@ proxies:
     headers:
       Host: ip14.freegradely.xyz
     path: github.com/Alvin9999
-- alterId: 0
-  cipher: auto
-  name: US 🇺🇸 | @Raydikalx | 17FAD5
-  network: ws
-  port: 8443
-  server: v2ray1.dozapp.xyz
-  servername: v2ray1.dozapp.xyz
-  tls: true
-  type: vmess
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  ws-opts:
-    headers:
-      Host: v2ray1.dozapp.xyz
-    path: /lMnsZUN4/
 - alterId: 0
   cipher: auto
   name: US 🇺🇸 | @Raydikalx | 24AC44
@@ -685,6 +661,21 @@ proxies:
     path: github.com/Alvin9999
 - alterId: 0
   cipher: auto
+  name: 🏁RELAY-141.193.213.20-1746
+  network: ws
+  port: 8443
+  server: 141.193.213.20
+  servername: ''
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: bd67fcd2-ec34-40a6-aac6-67731f2d7011
+  ws-opts:
+    headers:
+      Host: matrix.phonicsindia.mobi
+    path: /
+- alterId: 0
+  cipher: auto
   name: 🏁RELAY-141.193.213.21-1770
   network: ws
   port: 8443
@@ -739,34 +730,6 @@ proxies:
     path: /hgcefomn
 - alterId: 0
   cipher: auto
-  name: '🏁RELAY-172.67.216.97-8152 #1'
-  network: ws
-  port: 2095
-  server: 172.67.216.97
-  servername: ''
-  skip-cert-verify: true
-  tls: false
-  type: vmess
-  uuid: 417d27fb-cb93-3bd8-9bf7-71cd91319821
-  ws-opts:
-    path: /hgcefomn
-- alterId: 0
-  cipher: auto
-  name: 🏁RELAY-172.67.75.172-1309
-  network: ws
-  port: 2086
-  server: ip.sb
-  servername: ''
-  skip-cert-verify: true
-  tls: false
-  type: vmess
-  uuid: e9e3cc13-db48-4cc1-8c24-7626439a5339
-  ws-opts:
-    headers:
-      Host: ip1.1789034.xyz
-    path: github.com/Alvin9999
-- alterId: 0
-  cipher: auto
   name: 🏁RELAY-23.227.38.38-0064
   network: ws
   port: 443
@@ -801,15 +764,6 @@ proxies:
   port: 2053
   server: official.tokyometropolis.kharkov.ua
   type: trojan
-- name: '⚡ b2n.ir/v2ray-configs | 478 #1'
-  network: ws
-  password: eeb6823c-b926-4ea2-866a-5542edd26e59
-  port: 443
-  server: 158.247.199.106
-  sni: hhcm.hhxaf.cc.cd
-  type: trojan
-  ws-opts:
-    path: /
 - name: ⚡ b2n.ir/v2ray-configs | 589
   network: ws
   password: afbcd89a-5a90-4a44-a42a-be08f444aa3f
@@ -819,42 +773,17 @@ proxies:
   type: trojan
   ws-opts:
     path: /br-orcl
-- name: '⚡ b2n.ir/v2ray-configs | 613 #1'
-  network: ws
-  password: humanity
-  port: 443
-  server: 104.16.174.46
-  sni: www.ignitelimit.com
-  type: trojan
-  ws-opts:
-    path: /assignment
 - name: ⚡ b2n.ir/v2ray-configs | 900
   password: 4863e1b2-ec2f-4c71-b862-ce533028e57e
   port: 443
   server: trus.moonfree.top
   type: trojan
-- name: ⚡ b2n.ir/v2ray-configs | 918
-  network: ws
-  password: humanity
-  port: 443
-  server: www.calmlunch.com
-  sni: www.calmlunch.com
-  type: trojan
-  ws-opts:
-    path: /assignment
 - name: ❓未知丨yoyapai.com\r
   password: humanity
   port: 443
   server: 104.18.152.108
   skip-cert-verify: true
   sni: www.ignitelimit.com
-  type: trojan
-- name: 🇦🇹 奥地利(mibei77.com 米贝节点分享)
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 443
-  server: 193.219.97.183
-  skip-cert-verify: false
-  sni: uuu-2-8uuu.ccc3cosmo.top
   type: trojan
 - name: 🇨🇦 CA加拿大(mibei77.com 米贝节点分享)
   password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
@@ -910,13 +839,6 @@ proxies:
   skip-cert-verify: false
   sni: hkk-2-8hhh.ccc3cosmo.top
   type: trojan
-- name: '🇩🇪 DE德国(mibei77.com 米贝节点分享) #5'
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 2053
-  server: 62.171.141.237
-  skip-cert-verify: false
-  sni: 44-ml-2.ccc4vortex.top
-  type: trojan
 - name: '🇩🇪 DE德国(mibei77.com 米贝节点分享) #6'
   password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
   port: 443
@@ -949,13 +871,6 @@ proxies:
   password: humanity
   port: 443
   server: 104.18.152.152
-  skip-cert-verify: true
-  sni: www.ignitelimit.com
-  type: trojan
-- name: 🇫🇷FR法國丨yoyapai.com\r
-  password: humanity
-  port: 443
-  server: 104.18.152.50
   skip-cert-verify: true
   sni: www.ignitelimit.com
   type: trojan
@@ -1013,18 +928,6 @@ proxies:
   skip-cert-verify: false
   sni: uuu-2-8uuu.ccc3cosmo.top
   type: trojan
-- name: '🇲🇾[www.v2nodes.com] trojan-MY-... #2'
-  network: ws
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 443
-  server: 85.237.207.141
-  skip-cert-verify: true
-  sni: 44-ml-2.ccc4vortex.top
-  type: trojan
-  ws-opts:
-    headers:
-      Host: 44-ml-2.ccc4vortex.top
-    path: /images
 - name: '🇲🇾[www.v2nodes.com] trojan-MY-... #3'
   password: 5931134d1cde66bf83a54acdfebe7ab2
   port: 443
@@ -1145,18 +1048,6 @@ proxies:
   server: 47.91.15.111
   type: ss
 - cipher: aes-256-gcm
-  name: shadowsocks-2072887489
-  password: '123456'
-  port: 5555
-  server: 47.245.54.15
-  type: ss
-- cipher: aes-256-gcm
-  name: shadowsocks-2072887499
-  password: '123456'
-  port: 5555
-  server: 8.216.15.30
-  type: ss
-- cipher: aes-256-gcm
   name: shadowsocks-2072887512
   password: '123456'
   port: 5555
@@ -1185,12 +1076,6 @@ proxies:
   password: '123456'
   port: 5555
   server: 8.209.222.150
-  type: ss
-- cipher: aes-256-cfb
-  name: shadowsocks-2113105131
-  password: amazonskr05
-  port: 443
-  server: 47.250.217.116
   type: ss
 - cipher: chacha20-ietf-poly1305
   name: shadowsocks-2119143651
@@ -1228,13 +1113,6 @@ proxies:
   port: 19999
   server: 202.50.253.18
   type: ss
-- cipher: chacha20-ietf-poly1305
-  name: '🇬🇧 英国 | GBR #5'
-  password: 2RXtncRmxOCPnNJvr9E2Ko
-  port: 443
-  server: 89.125.151.127
-  type: ss
-  udp: true
 - cipher: aes-256-gcm
   name: '🇮🇹 意大利 | ITA #1'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -1328,7 +1206,6 @@ proxy-groups:
   name: ♻ 自动选择
   proxies:
   - '@DeltaKroneckerGithub_3021_IPV...'
-  - 'BR 🇧🇷 | @Raydikalx | AC00FD #1'
   - CA 🇨🇦 | @Raydikalx | 05F8F5
   - 'CA 🇨🇦 | @Raydikalx | 39BCBB #1'
   - CA 🇨🇦 | @Raydikalx | 7E81C8
@@ -1349,7 +1226,6 @@ proxy-groups:
   - 'NL 🇳🇱 | @Raydikalx | BE84E2 #1'
   - 'SG 🇸🇬 | @Raydikalx | 9DDCC3 #1'
   - 'US 🇺🇸 | @Raydikalx | 04773F #1'
-  - US 🇺🇸 | @Raydikalx | 17FAD5
   - US 🇺🇸 | @Raydikalx | 24AC44
   - US 🇺🇸 | @Raydikalx | 344EB4
   - US 🇺🇸 | @Raydikalx | 4F4EDE
@@ -1377,23 +1253,18 @@ proxy-groups:
   - 🇺🇸_US_美国_IPV4 (6)
   - 🏁RELAY-104.21.80.204-1754
   - 🏁RELAY-104.26.9.156-1311
+  - 🏁RELAY-141.193.213.20-1746
   - 🏁RELAY-141.193.213.21-1770
   - '🏁RELAY-154.92.9.197-8315 #1'
   - '🏁RELAY-162.159.135.42-3176 #1'
   - '🏁RELAY-162.159.36.149-8247 #1'
-  - '🏁RELAY-172.67.216.97-8152 #1'
-  - 🏁RELAY-172.67.75.172-1309
   - 🏁RELAY-23.227.38.38-0064
   - SC塞舌尔(mibei77.com 米贝节点分享)
   - TW TROJAN-29 | free-nodes
   - ⚡ b2n.ir/v2ray-configs | 188
-  - '⚡ b2n.ir/v2ray-configs | 478 #1'
   - ⚡ b2n.ir/v2ray-configs | 589
-  - '⚡ b2n.ir/v2ray-configs | 613 #1'
   - ⚡ b2n.ir/v2ray-configs | 900
-  - ⚡ b2n.ir/v2ray-configs | 918
   - ❓未知丨yoyapai.com\r
-  - 🇦🇹 奥地利(mibei77.com 米贝节点分享)
   - 🇨🇦 CA加拿大(mibei77.com 米贝节点分享)
   - 🇨🇦 加拿大 | CAN
   - 🇨🇦CA加拿大丨yoyapai.com\r
@@ -1401,13 +1272,11 @@ proxy-groups:
   - '🇩🇪 DE德国(mibei77.com 米贝节点分享) #2'
   - '🇩🇪 DE德国(mibei77.com 米贝节点分享) #3'
   - '🇩🇪 DE德国(mibei77.com 米贝节点分享) #4'
-  - '🇩🇪 DE德国(mibei77.com 米贝节点分享) #5'
   - '🇩🇪 DE德国(mibei77.com 米贝节点分享) #6'
   - 🇪🇪 爱沙尼亚(mibei77.com 米贝节点分享)
   - '🇪🇪 爱沙尼亚(mibei77.com 米贝节点分享) #1'
   - '🇪🇪 爱沙尼亚(mibei77.com 米贝节点分享) #2'
   - 🇫🇷FR法国丨yoyapai.com\r
-  - 🇫🇷FR法國丨yoyapai.com\r
   - '🇫🇷FR法國丨yoyapai.com\r #1'
   - 🇮🇹 意大利(mibei77.com 米贝节点分享)
   - 🇯🇵 JP日本(mibei77.com 米贝节点分享)
@@ -1416,7 +1285,6 @@ proxy-groups:
   - 🇰🇷 KR韩国(mibei77.com 米贝节点分享)
   - 🇰🇷KR-138.2.115.240-3457
   - 🇲🇾 马来西亚(mibei77.com 米贝节点分享)
-  - '🇲🇾[www.v2nodes.com] trojan-MY-... #2'
   - '🇲🇾[www.v2nodes.com] trojan-MY-... #3'
   - 🇸🇪 SE瑞典(mibei77.com 米贝节点分享)
   - 🇸🇬 SG新加坡(mibei77.com 米贝节点分享)
@@ -1434,21 +1302,17 @@ proxy-groups:
   - shadowsocks-1827146229
   - shadowsocks-1827146567
   - shadowsocks-2072887488
-  - shadowsocks-2072887489
-  - shadowsocks-2072887499
   - shadowsocks-2072887512
   - shadowsocks-2072887515
   - shadowsocks-2072887525
   - shadowsocks-2072887527
   - shadowsocks-2072887540
-  - shadowsocks-2113105131
   - shadowsocks-2119143651
   - shadowsocks-2120168865
   - shadowsocks-2120168866
   - shadowsocks-2120168867
   - '⚡ b2n.ir/v2ray-configs | 453 #1'
   - 未知 SS-04 | free-nodes
-  - '🇬🇧 英国 | GBR #5'
   - '🇮🇹 意大利 | ITA #1'
   - '🇮🇹 意大利 | ITA #11'
   - '🇮🇹 意大利 | ITA #12'
@@ -1468,7 +1332,6 @@ proxy-groups:
   name: 🔰 延迟最低
   proxies:
   - '@DeltaKroneckerGithub_3021_IPV...'
-  - 'BR 🇧🇷 | @Raydikalx | AC00FD #1'
   - CA 🇨🇦 | @Raydikalx | 05F8F5
   - 'CA 🇨🇦 | @Raydikalx | 39BCBB #1'
   - CA 🇨🇦 | @Raydikalx | 7E81C8
@@ -1489,7 +1352,6 @@ proxy-groups:
   - 'NL 🇳🇱 | @Raydikalx | BE84E2 #1'
   - 'SG 🇸🇬 | @Raydikalx | 9DDCC3 #1'
   - 'US 🇺🇸 | @Raydikalx | 04773F #1'
-  - US 🇺🇸 | @Raydikalx | 17FAD5
   - US 🇺🇸 | @Raydikalx | 24AC44
   - US 🇺🇸 | @Raydikalx | 344EB4
   - US 🇺🇸 | @Raydikalx | 4F4EDE
@@ -1517,23 +1379,18 @@ proxy-groups:
   - 🇺🇸_US_美国_IPV4 (6)
   - 🏁RELAY-104.21.80.204-1754
   - 🏁RELAY-104.26.9.156-1311
+  - 🏁RELAY-141.193.213.20-1746
   - 🏁RELAY-141.193.213.21-1770
   - '🏁RELAY-154.92.9.197-8315 #1'
   - '🏁RELAY-162.159.135.42-3176 #1'
   - '🏁RELAY-162.159.36.149-8247 #1'
-  - '🏁RELAY-172.67.216.97-8152 #1'
-  - 🏁RELAY-172.67.75.172-1309
   - 🏁RELAY-23.227.38.38-0064
   - SC塞舌尔(mibei77.com 米贝节点分享)
   - TW TROJAN-29 | free-nodes
   - ⚡ b2n.ir/v2ray-configs | 188
-  - '⚡ b2n.ir/v2ray-configs | 478 #1'
   - ⚡ b2n.ir/v2ray-configs | 589
-  - '⚡ b2n.ir/v2ray-configs | 613 #1'
   - ⚡ b2n.ir/v2ray-configs | 900
-  - ⚡ b2n.ir/v2ray-configs | 918
   - ❓未知丨yoyapai.com\r
-  - 🇦🇹 奥地利(mibei77.com 米贝节点分享)
   - 🇨🇦 CA加拿大(mibei77.com 米贝节点分享)
   - 🇨🇦 加拿大 | CAN
   - 🇨🇦CA加拿大丨yoyapai.com\r
@@ -1541,13 +1398,11 @@ proxy-groups:
   - '🇩🇪 DE德国(mibei77.com 米贝节点分享) #2'
   - '🇩🇪 DE德国(mibei77.com 米贝节点分享) #3'
   - '🇩🇪 DE德国(mibei77.com 米贝节点分享) #4'
-  - '🇩🇪 DE德国(mibei77.com 米贝节点分享) #5'
   - '🇩🇪 DE德国(mibei77.com 米贝节点分享) #6'
   - 🇪🇪 爱沙尼亚(mibei77.com 米贝节点分享)
   - '🇪🇪 爱沙尼亚(mibei77.com 米贝节点分享) #1'
   - '🇪🇪 爱沙尼亚(mibei77.com 米贝节点分享) #2'
   - 🇫🇷FR法国丨yoyapai.com\r
-  - 🇫🇷FR法國丨yoyapai.com\r
   - '🇫🇷FR法國丨yoyapai.com\r #1'
   - 🇮🇹 意大利(mibei77.com 米贝节点分享)
   - 🇯🇵 JP日本(mibei77.com 米贝节点分享)
@@ -1556,7 +1411,6 @@ proxy-groups:
   - 🇰🇷 KR韩国(mibei77.com 米贝节点分享)
   - 🇰🇷KR-138.2.115.240-3457
   - 🇲🇾 马来西亚(mibei77.com 米贝节点分享)
-  - '🇲🇾[www.v2nodes.com] trojan-MY-... #2'
   - '🇲🇾[www.v2nodes.com] trojan-MY-... #3'
   - 🇸🇪 SE瑞典(mibei77.com 米贝节点分享)
   - 🇸🇬 SG新加坡(mibei77.com 米贝节点分享)
@@ -1574,21 +1428,17 @@ proxy-groups:
   - shadowsocks-1827146229
   - shadowsocks-1827146567
   - shadowsocks-2072887488
-  - shadowsocks-2072887489
-  - shadowsocks-2072887499
   - shadowsocks-2072887512
   - shadowsocks-2072887515
   - shadowsocks-2072887525
   - shadowsocks-2072887527
   - shadowsocks-2072887540
-  - shadowsocks-2113105131
   - shadowsocks-2119143651
   - shadowsocks-2120168865
   - shadowsocks-2120168866
   - shadowsocks-2120168867
   - '⚡ b2n.ir/v2ray-configs | 453 #1'
   - 未知 SS-04 | free-nodes
-  - '🇬🇧 英国 | GBR #5'
   - '🇮🇹 意大利 | ITA #1'
   - '🇮🇹 意大利 | ITA #11'
   - '🇮🇹 意大利 | ITA #12'
@@ -1608,7 +1458,6 @@ proxy-groups:
 - name: ✅ 手动选择
   proxies:
   - '@DeltaKroneckerGithub_3021_IPV...'
-  - 'BR 🇧🇷 | @Raydikalx | AC00FD #1'
   - CA 🇨🇦 | @Raydikalx | 05F8F5
   - 'CA 🇨🇦 | @Raydikalx | 39BCBB #1'
   - CA 🇨🇦 | @Raydikalx | 7E81C8
@@ -1629,7 +1478,6 @@ proxy-groups:
   - 'NL 🇳🇱 | @Raydikalx | BE84E2 #1'
   - 'SG 🇸🇬 | @Raydikalx | 9DDCC3 #1'
   - 'US 🇺🇸 | @Raydikalx | 04773F #1'
-  - US 🇺🇸 | @Raydikalx | 17FAD5
   - US 🇺🇸 | @Raydikalx | 24AC44
   - US 🇺🇸 | @Raydikalx | 344EB4
   - US 🇺🇸 | @Raydikalx | 4F4EDE
@@ -1657,23 +1505,18 @@ proxy-groups:
   - 🇺🇸_US_美国_IPV4 (6)
   - 🏁RELAY-104.21.80.204-1754
   - 🏁RELAY-104.26.9.156-1311
+  - 🏁RELAY-141.193.213.20-1746
   - 🏁RELAY-141.193.213.21-1770
   - '🏁RELAY-154.92.9.197-8315 #1'
   - '🏁RELAY-162.159.135.42-3176 #1'
   - '🏁RELAY-162.159.36.149-8247 #1'
-  - '🏁RELAY-172.67.216.97-8152 #1'
-  - 🏁RELAY-172.67.75.172-1309
   - 🏁RELAY-23.227.38.38-0064
   - SC塞舌尔(mibei77.com 米贝节点分享)
   - TW TROJAN-29 | free-nodes
   - ⚡ b2n.ir/v2ray-configs | 188
-  - '⚡ b2n.ir/v2ray-configs | 478 #1'
   - ⚡ b2n.ir/v2ray-configs | 589
-  - '⚡ b2n.ir/v2ray-configs | 613 #1'
   - ⚡ b2n.ir/v2ray-configs | 900
-  - ⚡ b2n.ir/v2ray-configs | 918
   - ❓未知丨yoyapai.com\r
-  - 🇦🇹 奥地利(mibei77.com 米贝节点分享)
   - 🇨🇦 CA加拿大(mibei77.com 米贝节点分享)
   - 🇨🇦 加拿大 | CAN
   - 🇨🇦CA加拿大丨yoyapai.com\r
@@ -1681,13 +1524,11 @@ proxy-groups:
   - '🇩🇪 DE德国(mibei77.com 米贝节点分享) #2'
   - '🇩🇪 DE德国(mibei77.com 米贝节点分享) #3'
   - '🇩🇪 DE德国(mibei77.com 米贝节点分享) #4'
-  - '🇩🇪 DE德国(mibei77.com 米贝节点分享) #5'
   - '🇩🇪 DE德国(mibei77.com 米贝节点分享) #6'
   - 🇪🇪 爱沙尼亚(mibei77.com 米贝节点分享)
   - '🇪🇪 爱沙尼亚(mibei77.com 米贝节点分享) #1'
   - '🇪🇪 爱沙尼亚(mibei77.com 米贝节点分享) #2'
   - 🇫🇷FR法国丨yoyapai.com\r
-  - 🇫🇷FR法國丨yoyapai.com\r
   - '🇫🇷FR法國丨yoyapai.com\r #1'
   - 🇮🇹 意大利(mibei77.com 米贝节点分享)
   - 🇯🇵 JP日本(mibei77.com 米贝节点分享)
@@ -1696,7 +1537,6 @@ proxy-groups:
   - 🇰🇷 KR韩国(mibei77.com 米贝节点分享)
   - 🇰🇷KR-138.2.115.240-3457
   - 🇲🇾 马来西亚(mibei77.com 米贝节点分享)
-  - '🇲🇾[www.v2nodes.com] trojan-MY-... #2'
   - '🇲🇾[www.v2nodes.com] trojan-MY-... #3'
   - 🇸🇪 SE瑞典(mibei77.com 米贝节点分享)
   - 🇸🇬 SG新加坡(mibei77.com 米贝节点分享)
@@ -1714,21 +1554,17 @@ proxy-groups:
   - shadowsocks-1827146229
   - shadowsocks-1827146567
   - shadowsocks-2072887488
-  - shadowsocks-2072887489
-  - shadowsocks-2072887499
   - shadowsocks-2072887512
   - shadowsocks-2072887515
   - shadowsocks-2072887525
   - shadowsocks-2072887527
   - shadowsocks-2072887540
-  - shadowsocks-2113105131
   - shadowsocks-2119143651
   - shadowsocks-2120168865
   - shadowsocks-2120168866
   - shadowsocks-2120168867
   - '⚡ b2n.ir/v2ray-configs | 453 #1'
   - 未知 SS-04 | free-nodes
-  - '🇬🇧 英国 | GBR #5'
   - '🇮🇹 意大利 | ITA #1'
   - '🇮🇹 意大利 | ITA #11'
   - '🇮🇹 意大利 | ITA #12'
@@ -1793,7 +1629,6 @@ proxy-groups:
 - name: 🇺🇸 美国
   proxies:
   - 'US 🇺🇸 | @Raydikalx | 04773F #1'
-  - US 🇺🇸 | @Raydikalx | 17FAD5
   - US 🇺🇸 | @Raydikalx | 24AC44
   - US 🇺🇸 | @Raydikalx | 344EB4
   - US 🇺🇸 | @Raydikalx | 4F4EDE
@@ -1846,7 +1681,6 @@ proxy-groups:
 - name: 🇫🇷 法国
   proxies:
   - 🇫🇷FR法国丨yoyapai.com\r
-  - 🇫🇷FR法國丨yoyapai.com\r
   - '🇫🇷FR法國丨yoyapai.com\r #1'
   type: select
 - name: 🇸🇬 新加坡
@@ -1860,7 +1694,7 @@ proxy-groups:
   type: select
 - name: 🇬🇧 英国
   proxies:
-  - '🇬🇧 英国 | GBR #5'
+  - DIRECT
   type: select
 - name: 🇰🇷 韩国
   proxies:
@@ -1888,7 +1722,6 @@ proxy-groups:
   - '🇩🇪 DE德国(mibei77.com 米贝节点分享) #2'
   - '🇩🇪 DE德国(mibei77.com 米贝节点分享) #3'
   - '🇩🇪 DE德国(mibei77.com 米贝节点分享) #4'
-  - '🇩🇪 DE德国(mibei77.com 米贝节点分享) #5'
   - '🇩🇪 DE德国(mibei77.com 米贝节点分享) #6'
   type: select
 rules:
