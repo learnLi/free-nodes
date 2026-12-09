@@ -1,52 +1,87 @@
 proxies:
 - alterId: 0
   cipher: auto
-  name: FR 🇫🇷 | @Raydikalx | 2A32AA
+  name: FR 🇫🇷 | @Raydikalx | 8477A2
   network: tcp
   port: 1270
-  server: 46.105.222.153
-  servername: xmfhlpy.com
+  server: 46.105.222.155
+  servername: ''
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: FR 🇫🇷 | @Raydikalx | 6752EC
-  network: ws
-  port: 23388
-  server: 62.210.127.120
-  tls: false
+  name: FR 🇫🇷 | @Raydikalx | FC3EC2
+  network: tcp
+  port: 2053
+  server: fr.connfull.org
+  servername: ''
+  tls: true
   type: vmess
-  uuid: 3a966d20-7b9d-48cc-ba2c-8d38161b6d3a
-  ws-opts:
-    path: /github.com/Alvin9999-newpac/fanqiang
+  uuid: 500e29aa-c40b-43e1-905c-e6e7ac4a5b83
 - alterId: 0
   cipher: auto
-  name: FR 🇫🇷 | @Raydikalx | B844A6
+  name: 🇫🇷FR-141.95.55.70-8458
   network: ws
-  port: 20327
-  server: 51.68.34.78
+  port: 80
+  server: 141.95.55.70
   servername: ''
+  skip-cert-verify: true
   tls: false
   type: vmess
-  uuid: 5485ddcf-562b-4638-b92e-5eabfe60ad86
+  uuid: 2496f711-f6c5-40ee-b9a3-972241fb09d4
   ws-opts:
-    path: /bp-vmess
-- name: 🇫🇷 法国 | FRA
-  password: fozIZtH5Plx3_baKO2REFvHq
+    path: /
+- alterId: 0
+  cipher: auto
+  name: 🇫🇷FR-152.228.191.232-7549
+  network: ws
   port: 443
-  server: starlink-fr1.251313.xyz
+  server: 152.228.191.232
+  servername: lg30.cfcdn3.xyz
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  uuid: 91646f9a-b4e9-4aca-bfe3-8892b3e58fe7
+  ws-opts:
+    path: /ray
+- alterId: 0
+  cipher: auto
+  name: 🇫🇷FR-54.37.131.126-1163
+  network: ws
+  port: 80
+  server: 54.37.131.126
+  servername: ''
   skip-cert-verify: true
-  sni: www.cloudflare.com
-  type: trojan
-- name: '🇫🇷 法国 | FRA #2'
+  tls: false
+  type: vmess
+  uuid: 059fda3e-5ca9-4fbd-dd89-01cc6d4bb5dd
+  ws-opts:
+    headers:
+      Host: google.whatsapp.snapp.torob.basalam.hesanid8.ir.
+    path: /
+- alterId: 0
+  cipher: auto
+  name: 🇫🇷FR-91.134.8.92-1410
+  network: ws
+  port: 443
+  server: 91.134.8.92
+  servername: ''
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+  ws-opts:
+    headers:
+      Host: yichueng.org
+    path: linkvws
+- name: '🇫🇷 法国 | FRA #1'
   password: jdKAsg6qEbypIQ7JZv6QAGXZ
   port: 443
   server: starlink-fr1.251313.xyz
   skip-cert-verify: true
   sni: www.cloudflare.com
   type: trojan
-  udp: true
 - name: 🇫🇷FR法国丨yoyapai.com\r
   password: humanity
   port: 443
@@ -57,14 +92,14 @@ proxies:
 - name: 🇫🇷FR法國丨yoyapai.com\r
   password: humanity
   port: 443
-  server: 104.18.152.77
+  server: 104.18.152.50
   skip-cert-verify: true
   sni: www.ignitelimit.com
   type: trojan
 - name: '🇫🇷FR法國丨yoyapai.com\r #1'
   password: humanity
   port: 443
-  server: 104.18.152.50
+  server: 104.18.152.77
   skip-cert-verify: true
   sni: www.ignitelimit.com
   type: trojan
@@ -72,22 +107,22 @@ proxies:
   name: '🇫🇷[www.v2nodes.com] ss-FR-1615... #5'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 38.109.228.110
+  server: 167.17.64.27
   type: ss
 - cipher: aes-256-gcm
-  name: '🇫🇷[www.v2nodes.com] ss-FR-1615... #7'
+  name: '🇫🇷[www.v2nodes.com] ss-FR-1615... #6'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 172.99.189.142
   type: ss
 - cipher: aes-256-gcm
-  name: '🇫🇷[www.v2nodes.com] ss-FR-1615... #8'
+  name: '🇫🇷[www.v2nodes.com] ss-FR-1615... #7'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 167.17.64.175
   type: ss
 - cipher: aes-256-gcm
-  name: '🇫🇷[www.v2nodes.com] ss-FR-1615... #9'
+  name: '🇫🇷[www.v2nodes.com] ss-FR-1615... #8'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 167.17.64.22
@@ -97,4 +132,10 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 23.162.152.22
+  type: ss
+- cipher: aes-256-gcm
+  name: '🏳[www.v2nodes.com] ss- #12'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 38.109.228.110
   type: ss

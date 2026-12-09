@@ -1,74 +1,34 @@
 proxies:
 - alterId: 0
   cipher: auto
-  name: KR 🇰🇷 | @Raydikalx | 5D260D
-  network: tcp
+  name: KR 🇰🇷 | @Raydikalx | 0752C6
+  network: ws
+  port: 443
+  server: chuncheon02.zgjok.com
+  servername: chuncheon02.zgjok.com
+  tls: true
+  type: vmess
+  uuid: d1a1cb91-0f1f-41eb-a307-631bba00f1bb
+  ws-opts:
+    headers:
+      Host: chuncheon02.zgjok.com
+    path: /
+- alterId: 0
+  cipher: auto
+  name: 🇰🇷KR-132.145.80.230-1049
+  network: ws
   port: 80
-  server: 43.155.199.22
+  server: 132.145.80.230
+  servername: ''
+  skip-cert-verify: true
   tls: false
   type: vmess
-  uuid: 3722ad16-f3e1-4406-b04a-929b529d8e0d
-- name: '🇰🇷 韩国 | KOR #1'
-  network: ws
-  port: 443
-  server: 141.164.34.193
-  servername: 6t.us.ci
-  tls: true
-  type: vless
-  uuid: 9e6de9ae-8c01-403b-a4eb-0ce846d3734c
+  uuid: 5155860e-d07d-46c3-9128-3afbd84626c7
   ws-opts:
     headers:
-      Host: 6t.us.ci
-    path: /9e6de9ae-8c01-403b-a4eb-0ce846d3734c?ed=2048fp=chrome
-- name: '🇰🇷 韩国 | KOR #2'
-  network: ws
-  port: 8443
-  server: 152.70.237.30
-  servername: 6t.us.ci
-  tls: true
-  type: vless
-  uuid: 9e6de9ae-8c01-403b-a4eb-0ce846d3734c
-  ws-opts:
-    headers:
-      Host: 6t.us.ci
-    path: /9e6de9ae-8c01-403b-a4eb-0ce846d3734c?ed=2048fp=chrome
-- name: '🇰🇷 韩国 | KOR #3'
-  network: ws
-  port: 443
-  server: 140.245.65.122
-  servername: 8t.de5.net
-  tls: true
-  type: vless
-  uuid: 5e90a83d-4082-42c1-abcf-bd5f06dee084
-  ws-opts:
-    headers:
-      Host: 8t.de5.net
-    path: /5e90a83d-4082-42c1-abcf-bd5f06dee084?ed=2048fp=chrome
-- name: '🇰🇷 韩国 | KOR #4'
-  network: ws
-  port: 443
-  server: 64.176.230.50
-  servername: 8t.de5.net
-  tls: true
-  type: vless
-  uuid: 5e90a83d-4082-42c1-abcf-bd5f06dee084
-  ws-opts:
-    headers:
-      Host: 8t.de5.net
-    path: /5e90a83d-4082-42c1-abcf-bd5f06dee084?ed=2048fp=chrome
-- name: '🇰🇷 韩国 | KOR #5'
-  network: ws
-  port: 443
-  server: 193.122.119.241
-  servername: 8t.de5.net
-  tls: true
-  type: vless
-  uuid: 5e90a83d-4082-42c1-abcf-bd5f06dee084
-  ws-opts:
-    headers:
-      Host: 8t.de5.net
-    path: /5e90a83d-4082-42c1-abcf-bd5f06dee084?ed=2048fp=chrome
-- name: '🇰🇷[www.v2nodes.com] vless-KR-1... #2'
+      Host: kr02.a0a.xyz
+    path: /cctv13.m3u8
+- name: '🏳[www.v2nodes.com] vless- #15'
   network: ws
   port: 25555
   server: 152.69.226.63
@@ -77,12 +37,16 @@ proxies:
   uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
   ws-opts:
     path: /
-- cipher: aes-256-gcm
-  name: 🇰🇷 KR韩国(mibei77.com 米贝节点分享)
-  password: NekoClaudeKorean2026!
-  port: 8388
-  server: 203.236.144.48
-  type: ss
+- auth: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  fingerprint: 89:61:86:FE:B2:0C:B7:40:31:87:A4:5F:F3:BD:5D:DC:8B:FB:DD:41:9D:77:9D:55:D7:86:18:9D:36:73:1A:69
+  name: '🇰🇷 韩国 | KOR #4'
+  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  port: 443
+  server: 54.180.248.86
+  skip-cert-verify: true
+  sni: www.bing.com
+  tls: false
+  type: hysteria2
 - cipher: chacha20-ietf-poly1305
   name: 🇰🇷[www.v2nodes.com] ss-KR-1126...
   password: '!!str 12242'
