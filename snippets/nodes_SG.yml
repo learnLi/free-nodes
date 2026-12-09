@@ -1,38 +1,45 @@
 proxies:
 - alterId: 0
   cipher: auto
-  name: SG 🇸🇬 | @Raydikalx | 4CC338
+  name: SG 🇸🇬 | @Raydikalx | 0335AF
   network: tcp
-  port: 10001
-  server: sy.australiacaregroup.site
+  port: 1270
+  server: 15.235.144.92
   servername: ''
-  tls: false
+  tls: true
   type: vmess
-  uuid: aec8e5e3-bb81-4b22-8802-0b88c54997b3
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: SG 🇸🇬 | @Raydikalx | 5C6FF1
+  name: SG 🇸🇬 | @Raydikalx | 0462D3
   network: ws
   port: 443
-  server: K5DYRTmkNsLnAj8V.v.3dns.vip
-  skip-cert-verify: true
+  server: wjofhsqteueywxeq.v.3dns.vip
+  servername: ''
   tls: true
   type: vmess
-  uuid: b89b702b-31ef-4f6a-85df-c264795a987b
+  uuid: a9f4de8b-68f1-44b6-b6a2-1db60940503a
   ws-opts:
-    headers:
-      Host: K5DYRTmkNsLnAj8V.v.3dns.vip
     path: /ws-vmess
+- alterId: 2
+  cipher: auto
+  name: SG 🇸🇬 | @Raydikalx | E1CFF1
+  network: tcp
+  port: 30829
+  server: v29.hdacd.com
+  tls: false
+  type: vmess
+  uuid: cbb3f877-d1fb-344c-87a9-d153bffd5484
 - alterId: 0
   cipher: auto
-  name: SG 🇸🇬 | @Raydikalx | E1FFCC
+  name: vmess-2074592910
   network: tcp
-  port: 443
-  server: 172.104.173.134
-  servername: nsg1.anyco.vip
+  port: 1270
+  server: 149.88.107.51
+  servername: xmfhlpy.com
   tls: true
   type: vmess
-  uuid: 3811b24a-e41a-46ee-b477-a98209be07b1
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - name: 🇸🇬[www.v2nodes.com] trojan-SG-...
   network: ws
   password: ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f

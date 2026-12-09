@@ -1,39 +1,19 @@
 proxies:
-- alterId: 0
-  cipher: auto
-  name: SE 🇸🇪 | @Raydikalx | 05B511
-  network: httpupgrade
+- alpn:
+  - h2
+  client-fingerprint: chrome
+  name: '🇸🇪 瑞典 | SWE #1'
   port: 443
-  server: defe.sync-bridge.ir
-  servername: defe.sync-bridge.ir
+  server: url.valuenethealth.ir
+  servername: sni.valuenethealth.ir
   tls: true
-  type: vmess
-  uuid: e9f12253-bc99-4ea6-8ad0-00e407abe269
-- alterId: 0
-  cipher: auto
-  name: SE 🇸🇪 | @Raydikalx | 94F21C
-  network: tcp
-  port: 1270
-  server: 138.199.55.230
-  servername: ''
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: SE 🇸🇪 | @Raydikalx | A4FE74
-  network: tcp
-  port: 1270
-  server: leviko-se4660.shopingggg.ir
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  type: vless
+  uuid: e2503076-9efb-dc26-58ab-015174650b25
 - alpn:
   - h2
   client-fingerprint: chrome
   encryption: mlkem768x25519plus.native.0rtt.JJ1WhvZSTgPblFIAsvp9dC1t0xUK7xY_x1-ipkU7dnI
-  name: '🇸🇪 瑞典 | SWE #2'
+  name: '🇸🇪 瑞典 | SWE #4'
   network: xhttp
   port: 443
   server: url.valuenethealth.ir
@@ -41,7 +21,7 @@ proxies:
   tls: true
   type: vless
   udp: true
-  uuid: e2503076-9efb-dc26-58ab-015174650b25
+  uuid: e1d26d48-1485-f0af-3289-c4b4eeead539
   xhttp-opts:
     host: zormqavel.global.ssl.fastly.net
     mode: auto
@@ -50,7 +30,7 @@ proxies:
 - client-fingerprint: firefox
   grpc-opts:
     grpc-service-name: 138-124-86-230-sslip-io
-  name: '🇸🇪[www.v2nodes.com] vless-SE-1... #3'
+  name: '🇸🇪[www.v2nodes.com] vless-SE-1... #5'
   network: grpc
   port: 48115
   server: 138.124.86.230
@@ -58,3 +38,9 @@ proxies:
   tls: true
   type: vless
   uuid: b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b
+- cipher: aes-256-gcm
+  name: '🇸🇪[www.v2nodes.com] ss-SE-1615... #1'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 138.199.55.243
+  type: ss

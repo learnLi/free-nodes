@@ -1,64 +1,72 @@
 proxies:
 - alterId: 0
   cipher: auto
-  name: CA 🇨🇦 | @Raydikalx | 226D01
+  name: CA 🇨🇦 | @Raydikalx | 85668D
   network: ws
-  port: 443
-  server: rush-6it6b.teeopp.quest
-  servername: rush-6it6b.teeopp.quest
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
-  ws-opts:
-    headers:
-      Host: rush-6it6b.teeopp.quest
-    path: /
-- alterId: 0
-  cipher: auto
-  name: CA 🇨🇦 | @Raydikalx | 329E83
-  network: httpupgrade
   port: 80
-  server: bmi.ir.kolman.com.de
+  server: 188.114.96.42
   servername: ''
   tls: false
   type: vmess
-  uuid: da59eb92-6077-4d9c-9cfc-2153e7c7c680
+  uuid: 43dcdce1-3cea-4193-bc8d-90b92071d779
+  ws-opts:
+    headers:
+      Host: tr1-smart.adelping.com
+    path: /?BIA_TELEGRAM@AZARBAYJAB1_AZARBAYJAB1_AZARBAYJAB1_AZARBAYJAB1
 - alterId: 0
   cipher: auto
-  name: CA 🇨🇦 | @Raydikalx | 41C324
+  name: CA 🇨🇦 | @Raydikalx | A961D5
   network: ws
   port: 443
-  server: 666.cf.cname.vvhan.com
-  servername: server7.9966338.xyz
+  server: mix2.998998.best
+  servername: server10.9966338.xyz
   tls: true
   type: vmess
   uuid: 5504eaa8-1395-402f-8e0e-75ecd762e627
   ws-opts:
     headers:
-      Host: server7.9966338.xyz
-    path: /sssssw
+      Host: server10.9966338.xyz
+    path: /rthiugoyretdsuigg?ed=2560
 - alterId: 0
   cipher: auto
-  name: CA 🇨🇦 | @Raydikalx | 6B4DC6
+  name: Global 🌐 | @Raydikalx | F9CAE0
   network: ws
-  port: 80
-  server: 51.79.103.76
+  port: 8080
+  server: cfd.ipa.monster
   servername: ''
-  skip-cert-verify: true
   tls: false
   type: vmess
-  uuid: 58fe1542-5290-40ad-815a-77707a81afe5
+  uuid: e608f1bb-e26d-4bc2-8f68-ac0e8a073c7f
   ws-opts:
     headers:
-      Host: wrmelmwxlf.gktevlrqznwqqozy.fabpfs66gizmnojhcvqxwl.kytrcfzqla87gvgvs6c7kjnrubuh.cc
-    path: /IOebhLMhl1CTbFHbL95myfRX2
+      Host: hkapper.a1t.top
+    path: /itdog?ed=2560
+- alterId: 0
+  cipher: aes-128-gcm
+  name: IR 🇮🇷 | @Raydikalx | 9CAF60
+  network: tcp
+  port: 1007
+  server: s1.connect.labex.pro
+  servername: ''
+  tls: false
+  type: vmess
+  uuid: d4c556a2-3d61-4b1d-9550-d6d010ff1d3f
 - alterId: 0
   cipher: auto
-  name: 🇨🇦CA-15.235.85.147-1367
+  name: vmess-1934952240
+  network: tcp
+  port: 18000
+  server: 23.162.200.198
+  servername: learn.healthcarejobshubenhancemedicalprofessionalskillstoday.com
+  tls: false
+  type: vmess
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+- alterId: 0
+  cipher: auto
+  name: 🇨🇦CA-134.195.198.92-0755
   network: ws
   port: 443
-  server: 15.235.85.147
+  server: 134.195.198.92
   servername: ''
   skip-cert-verify: true
   tls: true
@@ -66,8 +74,22 @@ proxies:
   uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
   ws-opts:
     headers:
-      Host: pelang.org
+      Host: 134.195.198.92
     path: linkvws
+- name: 🇨🇦CA加拿大丨yoyapai.com\r
+  password: humanity
+  port: 443
+  server: 104.18.152.133
+  skip-cert-verify: true
+  sni: www.ignitelimit.com
+  type: trojan
+- name: '🇨🇦CA加拿大丨yoyapai.com\r #1'
+  password: humanity
+  port: 443
+  server: 104.18.152.208
+  skip-cert-verify: true
+  sni: www.ignitelimit.com
+  type: trojan
 - cipher: rc4-md5
   name: shadowsocks-1827147479
   password: 14fFPrbezE3HDZzsMOr6
@@ -103,10 +125,4 @@ proxies:
   password: cdBIDV42DCwnfIN
   port: 8118
   server: 51.79.85.185
-  type: ss
-- cipher: aes-256-gcm
-  name: '🏳[www.v2nodes.com] ss- #4'
-  password: zDNVedRFPQexG9v
-  port: 445
-  server: 51.222.12.127
   type: ss

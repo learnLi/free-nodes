@@ -1,132 +1,275 @@
 proxies:
 - alterId: 0
   cipher: auto
-  name: SG 🇸🇬 | @Raydikalx | 4CC338
+  name: SG 🇸🇬 | @Raydikalx | 0335AF
   network: tcp
-  port: 10001
-  server: sy.australiacaregroup.site
+  port: 1270
+  server: 15.235.144.92
   servername: ''
-  tls: false
+  tls: true
   type: vmess
-  uuid: aec8e5e3-bb81-4b22-8802-0b88c54997b3
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: SG 🇸🇬 | @Raydikalx | 5C6FF1
+  name: SG 🇸🇬 | @Raydikalx | 0462D3
   network: ws
   port: 443
-  server: K5DYRTmkNsLnAj8V.v.3dns.vip
-  skip-cert-verify: true
+  server: wjofhsqteueywxeq.v.3dns.vip
+  servername: ''
   tls: true
   type: vmess
-  uuid: b89b702b-31ef-4f6a-85df-c264795a987b
+  uuid: a9f4de8b-68f1-44b6-b6a2-1db60940503a
   ws-opts:
-    headers:
-      Host: K5DYRTmkNsLnAj8V.v.3dns.vip
     path: /ws-vmess
+- alterId: 2
+  cipher: auto
+  name: SG 🇸🇬 | @Raydikalx | E1CFF1
+  network: tcp
+  port: 30829
+  server: v29.hdacd.com
+  tls: false
+  type: vmess
+  uuid: cbb3f877-d1fb-344c-87a9-d153bffd5484
 - alterId: 0
   cipher: auto
-  name: SG 🇸🇬 | @Raydikalx | E1FFCC
+  name: vmess-2074592910
   network: tcp
-  port: 443
-  server: 172.104.173.134
-  servername: nsg1.anyco.vip
+  port: 1270
+  server: 149.88.107.51
+  servername: xmfhlpy.com
   tls: true
   type: vmess
-  uuid: 3811b24a-e41a-46ee-b477-a98209be07b1
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- client-fingerprint: chrome
+  name: 🇸🇬 新加坡 | SGP
+  network: ws
+  port: 8443
+  server: 104.18.33.58
+  servername: iok.yunn.me
+  tls: true
+  type: vless
+  uuid: 1cb47241-7a0b-4c21-85b6-b4833772487c
+  ws-opts:
+    headers:
+      Host: iok.yunn.me
+    path: /show/proxyip=ProxyIP.US.CMLiussss.net?ed=2560
 - client-fingerprint: chrome
   name: '🇸🇬 新加坡 | SGP #1'
   network: ws
-  port: 2083
-  server: 172.64.159.211
-  servername: hhh-73a.pages.dev
+  port: 2087
+  server: 172.64.154.220
+  servername: iok.yunn.me
+  tls: true
+  type: vless
+  uuid: 1cb47241-7a0b-4c21-85b6-b4833772487c
+  ws-opts:
+    headers:
+      Host: iok.yunn.me
+    path: /doujin/proxyip=ProxyIP.US.CMLiussss.net?ed=2560
+- name: '🇸🇬 新加坡 | SGP #1 #1'
+  network: ws
+  port: 8443
+  server: 161.118.198.6
+  servername: 8t.de5.net
+  tls: true
+  type: vless
+  uuid: 5e90a83d-4082-42c1-abcf-bd5f06dee084
+  ws-opts:
+    headers:
+      Host: 8t.de5.net
+    path: /5e90a83d-4082-42c1-abcf-bd5f06dee084?ed=2048fp=chrome
+- client-fingerprint: chrome
+  name: '🇸🇬 新加坡 | SGP #10'
+  network: ws
+  port: 443
+  server: 47.84.59.83
+  servername: senflarelink-node-8f0f7s.pages.dev
+  tls: true
+  type: vless
+  uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
+  ws-opts:
+    headers:
+      Host: senflarelink-node-8f0f7s.pages.dev
+    path: /
+- name: '🇸🇬 新加坡 | SGP #10 #1'
+  network: ws
+  port: 443
+  server: cdns.doon.eu.org
+  servername: 6t.us.ci
+  tls: true
+  type: vless
+  uuid: 9e6de9ae-8c01-403b-a4eb-0ce846d3734c
+  ws-opts:
+    headers:
+      Host: 6t.us.ci
+    path: /9e6de9ae-8c01-403b-a4eb-0ce846d3734c?ed=2048fp=chrome
+- name: '🇸🇬 新加坡 | SGP #11'
+  network: ws
+  port: 443
+  server: 45.77.32.75
+  servername: 8t.de5.net
+  tls: true
+  type: vless
+  uuid: 5e90a83d-4082-42c1-abcf-bd5f06dee084
+  ws-opts:
+    headers:
+      Host: 8t.de5.net
+    path: /5e90a83d-4082-42c1-abcf-bd5f06dee084?ed=2048fp=chrome
+- name: '🇸🇬 新加坡 | SGP #12'
+  network: ws
+  port: 8443
+  server: 43.160.246.223
+  servername: 6t.us.ci
+  tls: true
+  type: vless
+  uuid: 9e6de9ae-8c01-403b-a4eb-0ce846d3734c
+  ws-opts:
+    headers:
+      Host: 6t.us.ci
+    path: /9e6de9ae-8c01-403b-a4eb-0ce846d3734c?ed=2048fp=chrome
+- client-fingerprint: chrome
+  name: '🇸🇬 新加坡 | SGP #15'
+  network: ws
+  packet-encoding: xudp
+  port: 443
+  server: 104.18.41.157
+  servername: jghj-4yv.pages.dev
   tls: true
   type: vless
   udp: true
   uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
   ws-opts:
     headers:
-      Host: hhh-73a.pages.dev
-    path: /sort/channel/tv/proxyip=ProxyIP.JP.CMLiussss.net?ed=2560
+      Host: jghj-4yv.pages.dev
+    path: /novels/stars/star/proxyip=ProxyIP.US.CMLiussss.net
 - client-fingerprint: chrome
-  name: '🇸🇬 新加坡 | SGP #2'
+  name: '🇸🇬 新加坡 | SGP #17'
+  network: ws
+  packet-encoding: xudp
+  port: 2096
+  server: 172.64.146.100
+  servername: jghj-4yv.pages.dev
+  tls: true
+  type: vless
+  udp: true
+  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
+  ws-opts:
+    headers:
+      Host: jghj-4yv.pages.dev
+    path: /res/downloads/image/proxyip=ProxyIP.US.CMLiussss.net
+- client-fingerprint: chrome
+  name: '🇸🇬 新加坡 | SGP #18'
   network: ws
   packet-encoding: xudp
   port: 443
-  server: 172.64.150.197
-  servername: senflarelink-node-6b9.pages.dev
+  server: 172.64.155.42
+  servername: senflarelink-node-l0zzug.pages.dev
   tls: true
   type: vless
   udp: true
   uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
   ws-opts:
     headers:
-      Host: senflarelink-node-6b9.pages.dev
+      Host: senflarelink-node-l0zzug.pages.dev
     path: /
+- client-fingerprint: chrome
+  name: '🇸🇬 新加坡 | SGP #2'
+  network: ws
+  port: 8443
+  server: 104.18.35.152
+  servername: iok.yunn.me
+  tls: true
+  type: vless
+  uuid: 1cb47241-7a0b-4c21-85b6-b4833772487c
+  ws-opts:
+    headers:
+      Host: iok.yunn.me
+    path: /site/archive/proxyip=ProxyIP.US.CMLiussss.net?ed=2560
+- name: '🇸🇬 新加坡 | SGP #2 #1'
+  network: ws
+  port: 443
+  server: 139.162.33.165
+  servername: 6t.us.ci
+  tls: true
+  type: vless
+  uuid: 9e6de9ae-8c01-403b-a4eb-0ce846d3734c
+  ws-opts:
+    headers:
+      Host: 6t.us.ci
+    path: /9e6de9ae-8c01-403b-a4eb-0ce846d3734c?ed=2048fp=chrome
 - name: '🇸🇬 新加坡 | SGP #3'
   network: ws
   port: 443
-  server: 165.22.99.110
-  servername: proxytunnel-3uq.pages.dev
+  server: 152.42.235.119
+  servername: 6t.us.ci
   tls: true
   type: vless
-  uuid: 2ff4039e-7c80-4cbf-97ac-2a1da573199a
+  uuid: 9e6de9ae-8c01-403b-a4eb-0ce846d3734c
   ws-opts:
     headers:
-      Host: proxytunnel-3uq.pages.dev
-    path: /fp=chrome
-- name: '🇸🇬 新加坡 | SGP #4'
-  network: ws
-  port: 443
-  server: 167.71.203.125
-  servername: proxytunnel-3uq.pages.dev
-  tls: true
-  type: vless
-  uuid: 2ff4039e-7c80-4cbf-97ac-2a1da573199a
-  ws-opts:
-    headers:
-      Host: proxytunnel-3uq.pages.dev
-    path: /fp=chrome
+      Host: 6t.us.ci
+    path: /9e6de9ae-8c01-403b-a4eb-0ce846d3734c?ed=2048fp=chrome
 - name: '🇸🇬 新加坡 | SGP #5'
   network: ws
   port: 443
-  server: 178.128.125.110
-  servername: proxytunnel-3uq.pages.dev
+  server: 160.191.77.24
+  servername: 8t.de5.net
   tls: true
   type: vless
-  uuid: 2ff4039e-7c80-4cbf-97ac-2a1da573199a
+  uuid: 5e90a83d-4082-42c1-abcf-bd5f06dee084
   ws-opts:
     headers:
-      Host: proxytunnel-3uq.pages.dev
-    path: /fp=chrome
-- client-fingerprint: chrome
-  name: '🇸🇬 新加坡 | SGP #7'
+      Host: 8t.de5.net
+    path: /5e90a83d-4082-42c1-abcf-bd5f06dee084?ed=2048fp=chrome
+- name: '🇸🇬 新加坡 | SGP #6'
   network: ws
-  port: 2087
-  server: 188.164.248.178
-  servername: hhh-73a.pages.dev
+  port: 443
+  server: 104.248.152.221
+  servername: 6t.us.ci
   tls: true
   type: vless
-  udp: true
-  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
+  uuid: 9e6de9ae-8c01-403b-a4eb-0ce846d3734c
   ws-opts:
     headers:
-      Host: hhh-73a.pages.dev
-    path: /contact/blogs/detail/proxyip=ProxyIP.JP.CMLiussss.net?ed=2560
-- client-fingerprint: chrome
-  name: '🇸🇬 新加坡 | SGP #8'
+      Host: 6t.us.ci
+    path: /9e6de9ae-8c01-403b-a4eb-0ce846d3734c?ed=2048fp=chrome
+- name: '🇸🇬 新加坡 | SGP #7'
   network: ws
-  port: 8443
-  server: 172.64.146.232
-  servername: hhh-73a.pages.dev
+  port: 443
+  server: 207.148.73.18
+  servername: 8t.de5.net
   tls: true
   type: vless
-  udp: true
-  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
+  uuid: 5e90a83d-4082-42c1-abcf-bd5f06dee084
   ws-opts:
     headers:
-      Host: hhh-73a.pages.dev
-    path: /help/proxyip=ProxyIP.JP.CMLiussss.net?ed=2560
-- name: '🇸🇬[www.v2nodes.com] vless-SG-1... #3'
+      Host: 8t.de5.net
+    path: /5e90a83d-4082-42c1-abcf-bd5f06dee084?ed=2048fp=chrome
+- name: '🇸🇬 新加坡 | SGP #8'
+  network: ws
+  port: 443
+  server: 141.11.43.55
+  servername: 8t.de5.net
+  tls: true
+  type: vless
+  uuid: 5e90a83d-4082-42c1-abcf-bd5f06dee084
+  ws-opts:
+    headers:
+      Host: 8t.de5.net
+    path: /5e90a83d-4082-42c1-abcf-bd5f06dee084?ed=2048fp=chrome
+- name: '🇸🇬 新加坡 | SGP #9'
+  network: ws
+  port: 443
+  server: 167.71.217.55
+  servername: 8t.de5.net
+  tls: true
+  type: vless
+  uuid: 5e90a83d-4082-42c1-abcf-bd5f06dee084
+  ws-opts:
+    headers:
+      Host: 8t.de5.net
+    path: /5e90a83d-4082-42c1-abcf-bd5f06dee084?ed=2048fp=chrome
+- name: '🇸🇬[www.v2nodes.com] vless-SG-1... #4'
   network: ws
   port: 443
   server: cdn.plumstatic.com
@@ -139,7 +282,7 @@ proxies:
       Host: cdn.plumstatic.com
     path: /wsfp=chrome
 - client-fingerprint: chrome
-  name: '🇸🇬[www.v2nodes.com] vless-SG-1... #4'
+  name: '🇸🇬[www.v2nodes.com] vless-SG-1... #5'
   network: ws
   port: 443
   server: cdn.plumstatic.com
@@ -151,7 +294,7 @@ proxies:
     headers:
       Host: cdn.plumstatic.com
     path: /ws
-- name: '🇸🇬[www.v2nodes.com] vless-SG-1... #7'
+- name: '🇸🇬[www.v2nodes.com] vless-SG-1... #9'
   network: ws
   port: 2052
   server: 104.18.109.147
@@ -212,7 +355,7 @@ proxies:
     headers:
       Host: rAyAn-007.mAxImA.DpDnS.OrG
     path: /fp=chrome
-- name: '🇸🇬[www.v2nodes.com] vless-SG-9... #1'
+- name: '🏳[www.v2nodes.com] vless- #12'
   network: ws
   port: 8080
   server: www.gov.se
@@ -224,7 +367,7 @@ proxies:
     headers:
       Host: sdf23g-billowing-moon-348e.mzm468gc.workers.dev
     path: /
-- name: '🏳[www.v2nodes.com] vless- #10'
+- name: '🏳[www.v2nodes.com] vless- #5'
   network: ws
   port: 443
   server: kozel.cc.cd
@@ -248,6 +391,16 @@ proxies:
     headers:
       Host: jiangjc.pages.dev
     path: /
+- auth: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  fingerprint: C1:FD:40:94:1F:91:9B:5C:78:96:24:40:97:F2:2D:9D:95:8E:62:5C:D9:58:B7:5F:34:CC:FA:42:18:1F:50:B2
+  name: '🇸🇬 新加坡 | SGP #19'
+  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  port: 443
+  server: 175.41.153.236
+  skip-cert-verify: true
+  sni: www.bing.com
+  tls: false
+  type: hysteria2
 - cipher: rc4-md5
   name: shadowsocks-1827147315
   password: 14fFPrbezE3HDZzsMOr6
