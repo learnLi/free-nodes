@@ -319,16 +319,6 @@ proxies:
     path: /api/v1/gpu-stream/socket
 - alterId: 0
   cipher: auto
-  name: TR 🇹🇷 | @Raydikalx | 99F742
-  network: tcp
-  port: 8080
-  server: 206.1.101.206
-  servername: ''
-  tls: false
-  type: vmess
-  uuid: 10c52723-edea-40a8-905a-ca79dc41d026
-- alterId: 0
-  cipher: auto
   name: US 🇺🇸 | @Raydikalx | 0B7B7C
   network: ws
   port: 80
@@ -406,6 +396,20 @@ proxies:
     headers:
       Host: a.prapt1.ir
     path: /?ed=2048&Telegram🇨🇳
+- alterId: 0
+  cipher: auto
+  name: US 🇺🇸 | @Raydikalx | 2D3759
+  network: ws
+  port: 443
+  server: 104.17.159.212
+  servername: wonbill.1565995.xyz
+  tls: true
+  type: vmess
+  uuid: c08d2444-cc3c-43ad-9a41-f5ea60f99293
+  ws-opts:
+    headers:
+      Host: wonbill.1565995.xyz
+    path: /wonbill
 - alterId: 0
   cipher: auto
   name: US 🇺🇸 | @Raydikalx | 2DA71D
@@ -635,20 +639,6 @@ proxies:
     path: /api/QjsknC
 - alterId: 0
   cipher: auto
-  name: US 🇺🇸 | @Raydikalx | C08473
-  network: ws
-  port: 8443
-  server: chatgpt.com
-  servername: ''
-  tls: true
-  type: vmess
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  ws-opts:
-    headers:
-      Host: v2ray1.dozapp.xyz
-    path: /lMnsZUN4/
-- alterId: 0
-  cipher: auto
   name: US 🇺🇸 | @Raydikalx | CB3882
   network: ws
   port: 443
@@ -703,16 +693,6 @@ proxies:
     headers:
       Host: guanwang.awsno.com
     path: /hls/cctv5phd.m3u8
-- alterId: 0
-  cipher: auto
-  name: vmess-1958678635
-  network: tcp
-  port: 1270
-  server: 149.7.16.228
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
   name: vmess-1961366605
@@ -782,21 +762,6 @@ proxies:
     headers:
       Host: google.whatsapp.snapp.torob.basalam.hesanid8.ir.
     path: /
-- alterId: 64
-  cipher: auto
-  name: 🇮🇪IE-185.108.128.57-1456
-  network: ws
-  port: 30000
-  server: 185.108.128.57
-  servername: ''
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 5aab3936-16d7-4377-8c33-0d77f2d295ee
-  ws-opts:
-    headers:
-      Host: www.14601176.xyz
-    path: /path/191019072927
 - alterId: 0
   cipher: auto
   name: 🇮🇳IN-155.248.241.52-1884
@@ -1078,6 +1043,19 @@ proxies:
     headers:
       Host: icu4.mac2win.top
     path: /
+- alterId: 0
+  cipher: auto
+  name: 🏁RELAY-172.67.211.43-8213
+  network: ws
+  port: 2095
+  server: 172.67.211.43
+  servername: ''
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  uuid: 417d27fb-cb93-3bd8-9bf7-71cd91319821
+  ws-opts:
+    path: /hgcefomn
 - alterId: 0
   cipher: auto
   name: 🏁RELAY-172.67.237.176-8222
@@ -1392,12 +1370,6 @@ proxies:
   server: 82.38.31.185
   type: ss
 - cipher: rc4-md5
-  name: shadowsocks-1827963919
-  password: 14fFPrbezE3HDZzsMOr6
-  port: 8080
-  server: 146.70.61.18
-  type: ss
-- cipher: rc4-md5
   name: shadowsocks-1827964140
   password: 14fFPrbezE3HDZzsMOr6
   port: 8080
@@ -1415,18 +1387,6 @@ proxies:
   port: 9002
   server: 91.201.65.122
   type: ss
-- cipher: rc4-md5
-  name: shadowsocks-1870576356
-  password: 14fFPrbezE3HDZzsMOr6
-  port: 8080
-  server: 146.70.20.147
-  type: ss
-- cipher: aes-256-gcm
-  name: shadowsocks-1959050517
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 23.166.88.189
-  type: ss
 - cipher: chacha20-ietf-poly1305
   name: shadowsocks-1991252791
   password: Xd4G9xn7AgT88msCYC9MZfavMUqd3dWFNAvswi6KfaD9YcexptMbPn4cSECEMzDgvAMomAWJHyweqJer99ssMVYGH6TK8k4c
@@ -1434,34 +1394,10 @@ proxies:
   server: 216.172.144.199
   type: ss
 - cipher: aes-256-gcm
-  name: shadowsocks-2072887487
-  password: '123456'
-  port: 5555
-  server: 8.216.14.14
-  type: ss
-- cipher: aes-256-gcm
-  name: shadowsocks-2072887500
-  password: '123456'
-  port: 5555
-  server: 8.216.10.204
-  type: ss
-- cipher: aes-256-gcm
-  name: shadowsocks-2072887506
-  password: '123456'
-  port: 5555
-  server: 8.216.4.158
-  type: ss
-- cipher: aes-256-gcm
   name: shadowsocks-2072887524
   password: '123456'
   port: 5555
   server: 47.74.49.154
-  type: ss
-- cipher: aes-256-gcm
-  name: shadowsocks-2072966356
-  password: '123456'
-  port: 5555
-  server: 8.211.130.59
   type: ss
 - cipher: chacha20-ietf-poly1305
   name: shadowsocks-2129156305
@@ -1474,12 +1410,6 @@ proxies:
   password: pKEW8JPByTVTLtM
   port: 443
   server: 142.202.48.74
-  type: ss
-- cipher: aes-256-gcm
-  name: ⚡ b2n.ir/v2ray-configs | 649
-  password: KixLvKzwjekG00rm
-  port: 8080
-  server: 167.88.62.62
   type: ss
 - cipher: aes-256-cfb
   name: 🇪🇸ES-5.188.181.201-5149
@@ -1561,18 +1491,6 @@ proxies:
   port: 19999
   server: 202.50.253.45
   type: ss
-- cipher: chacha20-ietf-poly1305
-  name: 🇳🇱NL-108.181.124.226-5143
-  password: 6daLqV3AjUb3
-  port: 443
-  server: 108.181.124.226
-  type: ss
-- cipher: chacha20-ietf-poly1305
-  name: 🇳🇱[www.v2nodes.com] ss-NL-1625...
-  password: h4DvY5AJqopnzop4dSuyaegyGqOKNkNz
-  port: 1080
-  server: 213.176.16.147
-  type: ss
 - cipher: aes-256-gcm
   name: 🇸🇬 SG新加坡(mibei77.com 米贝节点分享)
   password: '123456'
@@ -1615,13 +1533,13 @@ proxy-groups:
   - NL 🇳🇱 | @Raydikalx | 4C87F9
   - NL 🇳🇱 | @Raydikalx | 6343C8
   - RU 🇷🇺 | @Raydikalx | 47F6B6
-  - TR 🇹🇷 | @Raydikalx | 99F742
   - US 🇺🇸 | @Raydikalx | 0B7B7C
   - US 🇺🇸 | @Raydikalx | 108E11
   - US 🇺🇸 | @Raydikalx | 12D92A
   - US 🇺🇸 | @Raydikalx | 157084
   - US 🇺🇸 | @Raydikalx | 253945
   - US 🇺🇸 | @Raydikalx | 2C0839
+  - US 🇺🇸 | @Raydikalx | 2D3759
   - US 🇺🇸 | @Raydikalx | 2DA71D
   - US 🇺🇸 | @Raydikalx | 2F785C
   - US 🇺🇸 | @Raydikalx | 30FA14
@@ -1639,19 +1557,16 @@ proxy-groups:
   - US 🇺🇸 | @Raydikalx | A9ECEA
   - US 🇺🇸 | @Raydikalx | AA7783
   - US 🇺🇸 | @Raydikalx | B7CE38
-  - US 🇺🇸 | @Raydikalx | C08473
   - US 🇺🇸 | @Raydikalx | CB3882
   - US 🇺🇸 | @Raydikalx | E3A31D
   - US 🇺🇸 | @Raydikalx | EC3B51
   - vmess-1952779552
-  - vmess-1958678635
   - vmess-1961366605
   - vmess-1994734443
   - vmess-2008043704
   - vmess-2133761622
   - vmess-2133761630
   - 🇫🇷FR-54.37.131.126-1163
-  - 🇮🇪IE-185.108.128.57-1456
   - 🇮🇳IN-155.248.241.52-1884
   - 🇮🇷IR-185.143.233.114-5489
   - 🇵🇭PH-120.28.10.46-1241
@@ -1672,6 +1587,7 @@ proxy-groups:
   - 🏁RELAY-162.159.243.143-8314
   - 🏁RELAY-172.67.116.151-8266
   - 🏁RELAY-172.67.190.141-1306
+  - 🏁RELAY-172.67.211.43-8213
   - 🏁RELAY-172.67.237.176-8222
   - 🏁RELAY-172.67.93.207-8200
   - 🏁RELAY-188.114.99.10-0072
@@ -1709,21 +1625,13 @@ proxy-groups:
   - shadowsocks-1827146067
   - shadowsocks-1827146441
   - shadowsocks-1827146557
-  - shadowsocks-1827963919
   - shadowsocks-1827964140
   - shadowsocks-1827968870
   - shadowsocks-1828227962
-  - shadowsocks-1870576356
-  - shadowsocks-1959050517
   - shadowsocks-1991252791
-  - shadowsocks-2072887487
-  - shadowsocks-2072887500
-  - shadowsocks-2072887506
   - shadowsocks-2072887524
-  - shadowsocks-2072966356
   - shadowsocks-2129156305
   - ⚡ b2n.ir/v2ray-configs | 161
-  - ⚡ b2n.ir/v2ray-configs | 649
   - 🇪🇸ES-5.188.181.201-5149
   - '🇭🇰 香港 | HKG #4'
   - '🇮🇹 意大利 | ITA #1'
@@ -1736,8 +1644,6 @@ proxy-groups:
   - 🇮🇹[www.v2nodes.com] ss-IT-1602...
   - '🇮🇹[www.v2nodes.com] ss-IT-1619... #7'
   - '🇮🇹[www.v2nodes.com] ss-IT-1619... #8'
-  - 🇳🇱NL-108.181.124.226-5143
-  - 🇳🇱[www.v2nodes.com] ss-NL-1625...
   - 🇸🇬 SG新加坡(mibei77.com 米贝节点分享)
   timeout: 5000
   type: fallback
@@ -1770,13 +1676,13 @@ proxy-groups:
   - NL 🇳🇱 | @Raydikalx | 4C87F9
   - NL 🇳🇱 | @Raydikalx | 6343C8
   - RU 🇷🇺 | @Raydikalx | 47F6B6
-  - TR 🇹🇷 | @Raydikalx | 99F742
   - US 🇺🇸 | @Raydikalx | 0B7B7C
   - US 🇺🇸 | @Raydikalx | 108E11
   - US 🇺🇸 | @Raydikalx | 12D92A
   - US 🇺🇸 | @Raydikalx | 157084
   - US 🇺🇸 | @Raydikalx | 253945
   - US 🇺🇸 | @Raydikalx | 2C0839
+  - US 🇺🇸 | @Raydikalx | 2D3759
   - US 🇺🇸 | @Raydikalx | 2DA71D
   - US 🇺🇸 | @Raydikalx | 2F785C
   - US 🇺🇸 | @Raydikalx | 30FA14
@@ -1794,19 +1700,16 @@ proxy-groups:
   - US 🇺🇸 | @Raydikalx | A9ECEA
   - US 🇺🇸 | @Raydikalx | AA7783
   - US 🇺🇸 | @Raydikalx | B7CE38
-  - US 🇺🇸 | @Raydikalx | C08473
   - US 🇺🇸 | @Raydikalx | CB3882
   - US 🇺🇸 | @Raydikalx | E3A31D
   - US 🇺🇸 | @Raydikalx | EC3B51
   - vmess-1952779552
-  - vmess-1958678635
   - vmess-1961366605
   - vmess-1994734443
   - vmess-2008043704
   - vmess-2133761622
   - vmess-2133761630
   - 🇫🇷FR-54.37.131.126-1163
-  - 🇮🇪IE-185.108.128.57-1456
   - 🇮🇳IN-155.248.241.52-1884
   - 🇮🇷IR-185.143.233.114-5489
   - 🇵🇭PH-120.28.10.46-1241
@@ -1827,6 +1730,7 @@ proxy-groups:
   - 🏁RELAY-162.159.243.143-8314
   - 🏁RELAY-172.67.116.151-8266
   - 🏁RELAY-172.67.190.141-1306
+  - 🏁RELAY-172.67.211.43-8213
   - 🏁RELAY-172.67.237.176-8222
   - 🏁RELAY-172.67.93.207-8200
   - 🏁RELAY-188.114.99.10-0072
@@ -1864,21 +1768,13 @@ proxy-groups:
   - shadowsocks-1827146067
   - shadowsocks-1827146441
   - shadowsocks-1827146557
-  - shadowsocks-1827963919
   - shadowsocks-1827964140
   - shadowsocks-1827968870
   - shadowsocks-1828227962
-  - shadowsocks-1870576356
-  - shadowsocks-1959050517
   - shadowsocks-1991252791
-  - shadowsocks-2072887487
-  - shadowsocks-2072887500
-  - shadowsocks-2072887506
   - shadowsocks-2072887524
-  - shadowsocks-2072966356
   - shadowsocks-2129156305
   - ⚡ b2n.ir/v2ray-configs | 161
-  - ⚡ b2n.ir/v2ray-configs | 649
   - 🇪🇸ES-5.188.181.201-5149
   - '🇭🇰 香港 | HKG #4'
   - '🇮🇹 意大利 | ITA #1'
@@ -1891,8 +1787,6 @@ proxy-groups:
   - 🇮🇹[www.v2nodes.com] ss-IT-1602...
   - '🇮🇹[www.v2nodes.com] ss-IT-1619... #7'
   - '🇮🇹[www.v2nodes.com] ss-IT-1619... #8'
-  - 🇳🇱NL-108.181.124.226-5143
-  - 🇳🇱[www.v2nodes.com] ss-NL-1625...
   - 🇸🇬 SG新加坡(mibei77.com 米贝节点分享)
   timeout: 5000
   tolerance: 20
@@ -1925,13 +1819,13 @@ proxy-groups:
   - NL 🇳🇱 | @Raydikalx | 4C87F9
   - NL 🇳🇱 | @Raydikalx | 6343C8
   - RU 🇷🇺 | @Raydikalx | 47F6B6
-  - TR 🇹🇷 | @Raydikalx | 99F742
   - US 🇺🇸 | @Raydikalx | 0B7B7C
   - US 🇺🇸 | @Raydikalx | 108E11
   - US 🇺🇸 | @Raydikalx | 12D92A
   - US 🇺🇸 | @Raydikalx | 157084
   - US 🇺🇸 | @Raydikalx | 253945
   - US 🇺🇸 | @Raydikalx | 2C0839
+  - US 🇺🇸 | @Raydikalx | 2D3759
   - US 🇺🇸 | @Raydikalx | 2DA71D
   - US 🇺🇸 | @Raydikalx | 2F785C
   - US 🇺🇸 | @Raydikalx | 30FA14
@@ -1949,19 +1843,16 @@ proxy-groups:
   - US 🇺🇸 | @Raydikalx | A9ECEA
   - US 🇺🇸 | @Raydikalx | AA7783
   - US 🇺🇸 | @Raydikalx | B7CE38
-  - US 🇺🇸 | @Raydikalx | C08473
   - US 🇺🇸 | @Raydikalx | CB3882
   - US 🇺🇸 | @Raydikalx | E3A31D
   - US 🇺🇸 | @Raydikalx | EC3B51
   - vmess-1952779552
-  - vmess-1958678635
   - vmess-1961366605
   - vmess-1994734443
   - vmess-2008043704
   - vmess-2133761622
   - vmess-2133761630
   - 🇫🇷FR-54.37.131.126-1163
-  - 🇮🇪IE-185.108.128.57-1456
   - 🇮🇳IN-155.248.241.52-1884
   - 🇮🇷IR-185.143.233.114-5489
   - 🇵🇭PH-120.28.10.46-1241
@@ -1982,6 +1873,7 @@ proxy-groups:
   - 🏁RELAY-162.159.243.143-8314
   - 🏁RELAY-172.67.116.151-8266
   - 🏁RELAY-172.67.190.141-1306
+  - 🏁RELAY-172.67.211.43-8213
   - 🏁RELAY-172.67.237.176-8222
   - 🏁RELAY-172.67.93.207-8200
   - 🏁RELAY-188.114.99.10-0072
@@ -2019,21 +1911,13 @@ proxy-groups:
   - shadowsocks-1827146067
   - shadowsocks-1827146441
   - shadowsocks-1827146557
-  - shadowsocks-1827963919
   - shadowsocks-1827964140
   - shadowsocks-1827968870
   - shadowsocks-1828227962
-  - shadowsocks-1870576356
-  - shadowsocks-1959050517
   - shadowsocks-1991252791
-  - shadowsocks-2072887487
-  - shadowsocks-2072887500
-  - shadowsocks-2072887506
   - shadowsocks-2072887524
-  - shadowsocks-2072966356
   - shadowsocks-2129156305
   - ⚡ b2n.ir/v2ray-configs | 161
-  - ⚡ b2n.ir/v2ray-configs | 649
   - 🇪🇸ES-5.188.181.201-5149
   - '🇭🇰 香港 | HKG #4'
   - '🇮🇹 意大利 | ITA #1'
@@ -2046,8 +1930,6 @@ proxy-groups:
   - 🇮🇹[www.v2nodes.com] ss-IT-1602...
   - '🇮🇹[www.v2nodes.com] ss-IT-1619... #7'
   - '🇮🇹[www.v2nodes.com] ss-IT-1619... #8'
-  - 🇳🇱NL-108.181.124.226-5143
-  - 🇳🇱[www.v2nodes.com] ss-NL-1625...
   - 🇸🇬 SG新加坡(mibei77.com 米贝节点分享)
   type: select
 - name: 🌐 突破锁区
@@ -2106,6 +1988,7 @@ proxy-groups:
   - US 🇺🇸 | @Raydikalx | 157084
   - US 🇺🇸 | @Raydikalx | 253945
   - US 🇺🇸 | @Raydikalx | 2C0839
+  - US 🇺🇸 | @Raydikalx | 2D3759
   - US 🇺🇸 | @Raydikalx | 2DA71D
   - US 🇺🇸 | @Raydikalx | 2F785C
   - US 🇺🇸 | @Raydikalx | 30FA14
@@ -2123,7 +2006,6 @@ proxy-groups:
   - US 🇺🇸 | @Raydikalx | A9ECEA
   - US 🇺🇸 | @Raydikalx | AA7783
   - US 🇺🇸 | @Raydikalx | B7CE38
-  - US 🇺🇸 | @Raydikalx | C08473
   - US 🇺🇸 | @Raydikalx | CB3882
   - US 🇺🇸 | @Raydikalx | E3A31D
   - US 🇺🇸 | @Raydikalx | EC3B51
@@ -2178,7 +2060,7 @@ proxy-groups:
   type: select
 - name: 🇬🇧 英国
   proxies:
-  - vmess-1958678635
+  - DIRECT
   type: select
 - name: 🇰🇷 韩国
   proxies:
