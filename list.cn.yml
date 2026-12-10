@@ -62,20 +62,6 @@ proxies:
     path: d9c5ec6a-a8d8-4732-8447-56fbd2f93e96-vm
 - alterId: 0
   cipher: auto
-  name: CA 🇨🇦 | @Raydikalx | C266D9
-  network: ws
-  port: 443
-  server: 66.154.113.180
-  servername: ''
-  tls: true
-  type: vmess
-  uuid: 235e318a-8bcb-4480-b256-7b65cc5d0b0a
-  ws-opts:
-    headers:
-      Host: my.lovehk.xyz
-    path: /KualaLumpur1
-- alterId: 0
-  cipher: auto
   name: CA 🇨🇦 | @Raydikalx | C33D91
   network: ws
   port: 443
@@ -160,15 +146,6 @@ proxies:
     path: /
 - alterId: 0
   cipher: auto
-  name: DE 🇩🇪 | @Raydikalx | D9E7C7
-  network: raw
-  port: 2110
-  server: 178.105.168.171
-  tls: false
-  type: vmess
-  uuid: 06d4d001-4168-4876-9416-7caecf578f40
-- alterId: 0
-  cipher: auto
   name: DE 🇩🇪 | @Raydikalx | F2DCA6
   network: ws
   port: 46277
@@ -181,16 +158,6 @@ proxies:
     headers:
       Host: 136.243.83.105
     path: /Telegram=@Net2ray
-- alterId: 0
-  cipher: auto
-  name: FR 🇫🇷 | @Raydikalx | 8477A2
-  network: tcp
-  port: 1270
-  server: 46.105.222.155
-  servername: ''
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
   name: HK 🇭🇰 | @Raydikalx | 92E135
@@ -240,26 +207,6 @@ proxies:
   uuid: 8ba17b4b-600f-34d1-b082-548a7bc05d1e
 - alterId: 0
   cipher: auto
-  name: KZ 🇰🇿 | @Raydikalx | 064060
-  network: ws
-  port: 80
-  server: 38.107.234.57
-  tls: false
-  type: vmess
-  uuid: 567f4be5-12ab-42e1-b8d9-db6fd1fdd31c
-  ws-opts:
-    path: /vmess/
-- alterId: 0
-  cipher: auto
-  name: MY 🇲🇾 | @Raydikalx | AD8E37
-  network: tcp
-  port: 10000
-  server: 47.250.135.244
-  tls: false
-  type: vmess
-  uuid: aedc66b8-99d7-4a21-8310-61870e7f870d
-- alterId: 0
-  cipher: auto
   name: NL 🇳🇱 | @Raydikalx | 2665FD
   network: ws
   port: 443
@@ -272,16 +219,6 @@ proxies:
     headers:
       Host: renderer-stream-2-62.mirra.now
     path: /api/v1/gpu-stream/socket
-- alterId: 0
-  cipher: auto
-  name: NL 🇳🇱 | @Raydikalx | 4C87F9
-  network: tcp
-  port: 1270
-  server: 151.241.19.44
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
   name: NL 🇳🇱 | @Raydikalx | CFD618
@@ -415,20 +352,6 @@ proxies:
     path: /hls/cctv5phd.m3u8?TELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM
 - alterId: 0
   cipher: auto
-  name: US 🇺🇸 | @Raydikalx | 342B93
-  network: ws
-  port: 443
-  server: hadipowerplus.up.railway.app
-  servername: hadipowerplus.up.railway.app
-  tls: true
-  type: vmess
-  uuid: 242dc91e-061b-478d-9911-d81ea8672c10
-  ws-opts:
-    headers:
-      Host: hadipowerplus.up.railway.app
-    path: /cdn/2bd0b13f-2193-465d-8118-9d9de868261b/m?ed=2560
-- alterId: 0
-  cipher: auto
   name: US 🇺🇸 | @Raydikalx | 38D131
   network: ws
   port: 443
@@ -482,18 +405,6 @@ proxies:
     headers:
       Host: ip1.1457230.xyz
     path: github.com/Alvin9999
-- alterId: 0
-  cipher: auto
-  name: US 🇺🇸 | @Raydikalx | 4DE529
-  network: ws
-  port: 8443
-  server: 172.64.80.1
-  servername: v2ray1.dozapp.xyz
-  tls: true
-  type: vmess
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  ws-opts:
-    path: /lMnsZUN4/
 - alterId: 0
   cipher: auto
   name: US 🇺🇸 | @Raydikalx | 6F7C4B
@@ -665,16 +576,6 @@ proxies:
   uuid: 27848739-7e62-4138-9fd3-938a63964b6b
 - alterId: 0
   cipher: auto
-  name: vmess-2134131041
-  network: tcp
-  port: 10470
-  server: 64.81.35.177
-  servername: ''
-  tls: false
-  type: vmess
-  uuid: 59593319-fa95-426a-de90-ecede7896332
-- alterId: 0
-  cipher: auto
   name: vmess-2135960711
   network: ws
   port: 54327
@@ -687,16 +588,6 @@ proxies:
     headers:
       Host: 8.222.172.146
     path: /pages
-- alterId: 0
-  cipher: auto
-  name: 未知122
-  network: tcp
-  port: 2083
-  server: xgr.goldnshop.com
-  servername: ''
-  tls: false
-  type: vmess
-  uuid: beadd688-6285-4f0e-bb5e-d984570567a4
 - alterId: 0
   cipher: auto
   name: 未知138
@@ -735,21 +626,6 @@ proxies:
   tls: false
   type: vmess
   uuid: 672cdade-bb05-4c86-b578-e5d09b79524a
-- alterId: 0
-  cipher: auto
-  name: 🇫🇷FR-54.37.131.126-1163
-  network: ws
-  port: 80
-  server: 54.37.131.126
-  servername: ''
-  skip-cert-verify: true
-  tls: false
-  type: vmess
-  uuid: 059fda3e-5ca9-4fbd-dd89-01cc6d4bb5dd
-  ws-opts:
-    headers:
-      Host: google.whatsapp.snapp.torob.basalam.hesanid8.ir.
-    path: /
 - alterId: 0
   cipher: auto
   name: 🇮🇳IN-155.248.241.52-1884
@@ -877,21 +753,6 @@ proxies:
   tls: false
   type: vmess
   uuid: 94b804fa-f7f0-4105-9544-ec667c876bee
-- alterId: 0
-  cipher: auto
-  name: 🇺🇸US-204.12.225.226-0209
-  network: ws
-  port: 443
-  server: 204.12.225.226
-  servername: avgobeat.org
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  uuid: ee716238-0808-4db5-a6be-145dab475114
-  ws-opts:
-    headers:
-      Host: avgobeat.org
-    path: /
 - alterId: 0
   cipher: auto
   name: 🇺🇸US-47.254.89.211-7878
@@ -1177,13 +1038,6 @@ proxies:
   type: trojan
   ws-opts:
     path: '%2Fimages'
-- name: trojan-2116361870
-  network: tcp
-  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
-  port: 20003
-  server: 157.254.38.210
-  sni: hk.catxstar.com
-  type: trojan
 - name: ⚡ b2n.ir/v2ray-configs | 146
   password: 96983eb4-c8f1-316e-ab00-500014ed3d8b
   port: 8443
@@ -1257,24 +1111,17 @@ proxies:
   skip-cert-verify: true
   sni: www.ignitelimit.com
   type: trojan
-- alpn:
-  - h2
-  client-fingerprint: firefox
-  grpc-opts:
-    grpc-service-name: ajv
-  name: 🇪🇪EE_1|2.2MB/s
-  network: grpc
-  password: N4Z737vvXJ-KqoLKc9pDgRcpSFTy8z4K
-  port: 443
-  server: 31.77.138.59
-  skip-cert-verify: false
-  sni: fl.global-cdn.org
-  type: trojan
-  udp: true
 - name: 🇫🇷FR法国丨yoyapai.com\r
   password: humanity
   port: 443
   server: 104.18.152.152
+  skip-cert-verify: true
+  sni: www.ignitelimit.com
+  type: trojan
+- name: 🇫🇷FR法國丨yoyapai.com\r
+  password: humanity
+  port: 443
+  server: 104.18.152.50
   skip-cert-verify: true
   sni: www.ignitelimit.com
   type: trojan
@@ -1310,35 +1157,11 @@ proxies:
   port: 8080
   server: 82.38.31.204
   type: ss
-- cipher: chacha20-ietf-poly1305
-  name: shadowsocks-1827146067
-  password: oZIoA69Q8yhcQV8ka3Pa3A
-  port: 8080
-  server: 82.38.31.157
-  type: ss
 - cipher: aes-256-gcm
   name: shadowsocks-1827146070
   password: Y6R9pAtvxxzmGC
   port: 8888
   server: 15.204.246.107
-  type: ss
-- cipher: chacha20-ietf-poly1305
-  name: shadowsocks-1827146277
-  password: oZIoA69Q8yhcQV8ka3Pa3A
-  port: 443
-  server: 193.29.139.235
-  type: ss
-- cipher: chacha20-ietf-poly1305
-  name: shadowsocks-1827146441
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  port: 8080
-  server: 82.38.31.195
-  type: ss
-- cipher: rc4-md5
-  name: shadowsocks-1827964140
-  password: 14fFPrbezE3HDZzsMOr6
-  port: 8080
-  server: 138.197.141.58
   type: ss
 - cipher: aes-256-gcm
   name: shadowsocks-1957196916
@@ -1347,40 +1170,16 @@ proxies:
   server: 79.127.184.75
   type: ss
 - cipher: aes-256-gcm
-  name: shadowsocks-1959050522
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 169.197.140.247
-  type: ss
-- cipher: chacha20-ietf-poly1305
-  name: shadowsocks-1991252791
-  password: Xd4G9xn7AgT88msCYC9MZfavMUqd3dWFNAvswi6KfaD9YcexptMbPn4cSECEMzDgvAMomAWJHyweqJer99ssMVYGH6TK8k4c
-  port: 40643
-  server: 216.172.144.199
-  type: ss
-- cipher: aes-256-gcm
   name: shadowsocks-2049963430
   password: itzvpn@321
   port: 8388
   server: 135.148.42.13
   type: ss
 - cipher: aes-256-gcm
-  name: shadowsocks-2049963431
-  password: itzvpn@321
-  port: 8388
-  server: 192.99.151.230
-  type: ss
-- cipher: aes-256-gcm
   name: shadowsocks-2072381795
   password: '123456'
   port: 6666
   server: 8.216.7.10
-  type: ss
-- cipher: aes-256-gcm
-  name: shadowsocks-2072887490
-  password: '123456'
-  port: 5555
-  server: 8.211.174.191
   type: ss
 - cipher: aes-256-gcm
   name: shadowsocks-2072887491
@@ -1401,22 +1200,10 @@ proxies:
   server: 8.216.9.142
   type: ss
 - cipher: aes-256-gcm
-  name: shadowsocks-2072887512
-  password: '123456'
-  port: 5555
-  server: 8.216.3.83
-  type: ss
-- cipher: aes-256-gcm
   name: shadowsocks-2072887526
   password: '123456'
   port: 5555
   server: 8.216.6.223
-  type: ss
-- cipher: aes-256-gcm
-  name: shadowsocks-2072887543
-  password: '123456'
-  port: 5555
-  server: 8.211.174.60
   type: ss
 - cipher: aes-256-gcm
   name: shadowsocks-2072887546
@@ -1425,36 +1212,12 @@ proxies:
   server: 47.91.29.60
   type: ss
 - cipher: aes-256-gcm
-  name: shadowsocks-2072887565
-  password: '123456'
-  port: 5555
-  server: 8.216.19.169
-  type: ss
-- cipher: aes-256-gcm
-  name: shadowsocks-2074022416
-  password: '123456'
-  port: 5555
-  server: 8.216.7.248
-  type: ss
-- cipher: aes-256-gcm
   name: '日本2|@ripaojiedian #2'
   password: '123456'
   port: 5555
   server: 8.216.8.135
   type: ss
   udp: true
-- cipher: aes-256-cfb
-  name: 🇪🇸ES-5.188.181.201-5149
-  password: p9z5BVADH2YFs3MN
-  port: 9040
-  server: 5.188.181.201
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇭🇰[www.v2nodes.com] ss-HK-1625...
-  password: DdJqjGAQ8QZzgSOn4rU/KG3zsNm+SVrDE3wMWxVlHt8=
-  port: 10612
-  server: 47.242.116.137
-  type: ss
 - cipher: aes-256-gcm
   name: '🇮🇹 意大利 | ITA #1'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -1534,24 +1297,18 @@ proxy-groups:
   - CA 🇨🇦 | @Raydikalx | 201F88
   - CA 🇨🇦 | @Raydikalx | 4EFD4E
   - CA 🇨🇦 | @Raydikalx | 59CBE7
-  - CA 🇨🇦 | @Raydikalx | C266D9
   - CA 🇨🇦 | @Raydikalx | C33D91
   - CZ 🇨🇿 | @Raydikalx | 82EB35
   - DE 🇩🇪 | @Raydikalx | 3C9097
   - DE 🇩🇪 | @Raydikalx | 738AF4
   - DE 🇩🇪 | @Raydikalx | 7E81AD
   - DE 🇩🇪 | @Raydikalx | B85EC4
-  - DE 🇩🇪 | @Raydikalx | D9E7C7
   - DE 🇩🇪 | @Raydikalx | F2DCA6
-  - FR 🇫🇷 | @Raydikalx | 8477A2
   - HK 🇭🇰 | @Raydikalx | 92E135
   - HK 🇭🇰 | @Raydikalx | B3A799
   - IR 🇮🇷 | @Raydikalx | 1E3401
   - JP 🇯🇵 | @Raydikalx | 4EF764
-  - KZ 🇰🇿 | @Raydikalx | 064060
-  - MY 🇲🇾 | @Raydikalx | AD8E37
   - NL 🇳🇱 | @Raydikalx | 2665FD
-  - NL 🇳🇱 | @Raydikalx | 4C87F9
   - NL 🇳🇱 | @Raydikalx | CFD618
   - RU 🇷🇺 | @Raydikalx | 47F6B6
   - US 🇺🇸 | @Raydikalx | 04773F
@@ -1562,12 +1319,10 @@ proxy-groups:
   - US 🇺🇸 | @Raydikalx | 253945
   - US 🇺🇸 | @Raydikalx | 26C06F
   - US 🇺🇸 | @Raydikalx | 2DA71D
-  - US 🇺🇸 | @Raydikalx | 342B93
   - US 🇺🇸 | @Raydikalx | 38D131
   - US 🇺🇸 | @Raydikalx | 3A41AD
   - US 🇺🇸 | @Raydikalx | 3F4E6C
   - US 🇺🇸 | @Raydikalx | 45F8F0
-  - US 🇺🇸 | @Raydikalx | 4DE529
   - US 🇺🇸 | @Raydikalx | 6F7C4B
   - US 🇺🇸 | @Raydikalx | 8A633E
   - US 🇺🇸 | @Raydikalx | 8F8FD1
@@ -1581,13 +1336,10 @@ proxy-groups:
   - vmess-1853493044
   - vmess-2097473493
   - vmess-2128481447
-  - vmess-2134131041
   - vmess-2135960711
-  - 未知122
   - 未知138
   - 未知95
   - 🇩🇪DE德国
-  - 🇫🇷FR-54.37.131.126-1163
   - 🇮🇳IN-155.248.241.52-1884
   - 🇰🇷KR-104.37.215.83-1341
   - 🇰🇷KR-132.145.80.230-1049
@@ -1597,7 +1349,6 @@ proxy-groups:
   - 🇹🇭TH-119.59.98.39-1332
   - '🇺🇸 美国 | USA #22'
   - '🇺🇸 美国 | USA #3'
-  - 🇺🇸US-204.12.225.226-0209
   - 🇺🇸US-47.254.89.211-7878
   - 🏁RELAY-104.17.103.249-3130
   - 🏁RELAY-104.18.62.179-0111
@@ -1619,7 +1370,6 @@ proxy-groups:
   - 🏁RELAY-23.227.38.33-0605
   - 🏁RELAY-23.227.38.38-0084
   - TW TROJAN-29 | free-nodes
-  - trojan-2116361870
   - ⚡ b2n.ir/v2ray-configs | 146
   - ⚡ b2n.ir/v2ray-configs | 362
   - ⚡ b2n.ir/v2ray-configs | 463
@@ -1630,37 +1380,23 @@ proxy-groups:
   - '台湾1|@ripaojiedian #1'
   - 🇨🇦CA加拿大丨yoyapai.com\r
   - '🇨🇦CA加拿大丨yoyapai.com\r #1'
-  - 🇪🇪EE_1|2.2MB/s
   - 🇫🇷FR法国丨yoyapai.com\r
+  - 🇫🇷FR法國丨yoyapai.com\r
   - '🇫🇷FR法國丨yoyapai.com\r #1'
   - '🇲🇾[www.v2nodes.com] trojan-MY-... #1'
   - 🇺🇸US美国丨yoyapai.com\r
   - 🇺🇸US美國丨yoyapai.com\r
   - shadowsocks-1827145990
-  - shadowsocks-1827146067
   - shadowsocks-1827146070
-  - shadowsocks-1827146277
-  - shadowsocks-1827146441
-  - shadowsocks-1827964140
   - shadowsocks-1957196916
-  - shadowsocks-1959050522
-  - shadowsocks-1991252791
   - shadowsocks-2049963430
-  - shadowsocks-2049963431
   - shadowsocks-2072381795
-  - shadowsocks-2072887490
   - shadowsocks-2072887491
   - shadowsocks-2072887498
   - shadowsocks-2072887508
-  - shadowsocks-2072887512
   - shadowsocks-2072887526
-  - shadowsocks-2072887543
   - shadowsocks-2072887546
-  - shadowsocks-2072887565
-  - shadowsocks-2074022416
   - '日本2|@ripaojiedian #2'
-  - 🇪🇸ES-5.188.181.201-5149
-  - 🇭🇰[www.v2nodes.com] ss-HK-1625...
   - '🇮🇹 意大利 | ITA #1'
   - '🇮🇹 意大利 | ITA #4'
   - '🇮🇹 意大利 | ITA #5'
@@ -1680,24 +1416,18 @@ proxy-groups:
   - CA 🇨🇦 | @Raydikalx | 201F88
   - CA 🇨🇦 | @Raydikalx | 4EFD4E
   - CA 🇨🇦 | @Raydikalx | 59CBE7
-  - CA 🇨🇦 | @Raydikalx | C266D9
   - CA 🇨🇦 | @Raydikalx | C33D91
   - CZ 🇨🇿 | @Raydikalx | 82EB35
   - DE 🇩🇪 | @Raydikalx | 3C9097
   - DE 🇩🇪 | @Raydikalx | 738AF4
   - DE 🇩🇪 | @Raydikalx | 7E81AD
   - DE 🇩🇪 | @Raydikalx | B85EC4
-  - DE 🇩🇪 | @Raydikalx | D9E7C7
   - DE 🇩🇪 | @Raydikalx | F2DCA6
-  - FR 🇫🇷 | @Raydikalx | 8477A2
   - HK 🇭🇰 | @Raydikalx | 92E135
   - HK 🇭🇰 | @Raydikalx | B3A799
   - IR 🇮🇷 | @Raydikalx | 1E3401
   - JP 🇯🇵 | @Raydikalx | 4EF764
-  - KZ 🇰🇿 | @Raydikalx | 064060
-  - MY 🇲🇾 | @Raydikalx | AD8E37
   - NL 🇳🇱 | @Raydikalx | 2665FD
-  - NL 🇳🇱 | @Raydikalx | 4C87F9
   - NL 🇳🇱 | @Raydikalx | CFD618
   - RU 🇷🇺 | @Raydikalx | 47F6B6
   - US 🇺🇸 | @Raydikalx | 04773F
@@ -1708,12 +1438,10 @@ proxy-groups:
   - US 🇺🇸 | @Raydikalx | 253945
   - US 🇺🇸 | @Raydikalx | 26C06F
   - US 🇺🇸 | @Raydikalx | 2DA71D
-  - US 🇺🇸 | @Raydikalx | 342B93
   - US 🇺🇸 | @Raydikalx | 38D131
   - US 🇺🇸 | @Raydikalx | 3A41AD
   - US 🇺🇸 | @Raydikalx | 3F4E6C
   - US 🇺🇸 | @Raydikalx | 45F8F0
-  - US 🇺🇸 | @Raydikalx | 4DE529
   - US 🇺🇸 | @Raydikalx | 6F7C4B
   - US 🇺🇸 | @Raydikalx | 8A633E
   - US 🇺🇸 | @Raydikalx | 8F8FD1
@@ -1727,13 +1455,10 @@ proxy-groups:
   - vmess-1853493044
   - vmess-2097473493
   - vmess-2128481447
-  - vmess-2134131041
   - vmess-2135960711
-  - 未知122
   - 未知138
   - 未知95
   - 🇩🇪DE德国
-  - 🇫🇷FR-54.37.131.126-1163
   - 🇮🇳IN-155.248.241.52-1884
   - 🇰🇷KR-104.37.215.83-1341
   - 🇰🇷KR-132.145.80.230-1049
@@ -1743,7 +1468,6 @@ proxy-groups:
   - 🇹🇭TH-119.59.98.39-1332
   - '🇺🇸 美国 | USA #22'
   - '🇺🇸 美国 | USA #3'
-  - 🇺🇸US-204.12.225.226-0209
   - 🇺🇸US-47.254.89.211-7878
   - 🏁RELAY-104.17.103.249-3130
   - 🏁RELAY-104.18.62.179-0111
@@ -1765,7 +1489,6 @@ proxy-groups:
   - 🏁RELAY-23.227.38.33-0605
   - 🏁RELAY-23.227.38.38-0084
   - TW TROJAN-29 | free-nodes
-  - trojan-2116361870
   - ⚡ b2n.ir/v2ray-configs | 146
   - ⚡ b2n.ir/v2ray-configs | 362
   - ⚡ b2n.ir/v2ray-configs | 463
@@ -1776,37 +1499,23 @@ proxy-groups:
   - '台湾1|@ripaojiedian #1'
   - 🇨🇦CA加拿大丨yoyapai.com\r
   - '🇨🇦CA加拿大丨yoyapai.com\r #1'
-  - 🇪🇪EE_1|2.2MB/s
   - 🇫🇷FR法国丨yoyapai.com\r
+  - 🇫🇷FR法國丨yoyapai.com\r
   - '🇫🇷FR法國丨yoyapai.com\r #1'
   - '🇲🇾[www.v2nodes.com] trojan-MY-... #1'
   - 🇺🇸US美国丨yoyapai.com\r
   - 🇺🇸US美國丨yoyapai.com\r
   - shadowsocks-1827145990
-  - shadowsocks-1827146067
   - shadowsocks-1827146070
-  - shadowsocks-1827146277
-  - shadowsocks-1827146441
-  - shadowsocks-1827964140
   - shadowsocks-1957196916
-  - shadowsocks-1959050522
-  - shadowsocks-1991252791
   - shadowsocks-2049963430
-  - shadowsocks-2049963431
   - shadowsocks-2072381795
-  - shadowsocks-2072887490
   - shadowsocks-2072887491
   - shadowsocks-2072887498
   - shadowsocks-2072887508
-  - shadowsocks-2072887512
   - shadowsocks-2072887526
-  - shadowsocks-2072887543
   - shadowsocks-2072887546
-  - shadowsocks-2072887565
-  - shadowsocks-2074022416
   - '日本2|@ripaojiedian #2'
-  - 🇪🇸ES-5.188.181.201-5149
-  - 🇭🇰[www.v2nodes.com] ss-HK-1625...
   - '🇮🇹 意大利 | ITA #1'
   - '🇮🇹 意大利 | ITA #4'
   - '🇮🇹 意大利 | ITA #5'
@@ -1826,24 +1535,18 @@ proxy-groups:
   - CA 🇨🇦 | @Raydikalx | 201F88
   - CA 🇨🇦 | @Raydikalx | 4EFD4E
   - CA 🇨🇦 | @Raydikalx | 59CBE7
-  - CA 🇨🇦 | @Raydikalx | C266D9
   - CA 🇨🇦 | @Raydikalx | C33D91
   - CZ 🇨🇿 | @Raydikalx | 82EB35
   - DE 🇩🇪 | @Raydikalx | 3C9097
   - DE 🇩🇪 | @Raydikalx | 738AF4
   - DE 🇩🇪 | @Raydikalx | 7E81AD
   - DE 🇩🇪 | @Raydikalx | B85EC4
-  - DE 🇩🇪 | @Raydikalx | D9E7C7
   - DE 🇩🇪 | @Raydikalx | F2DCA6
-  - FR 🇫🇷 | @Raydikalx | 8477A2
   - HK 🇭🇰 | @Raydikalx | 92E135
   - HK 🇭🇰 | @Raydikalx | B3A799
   - IR 🇮🇷 | @Raydikalx | 1E3401
   - JP 🇯🇵 | @Raydikalx | 4EF764
-  - KZ 🇰🇿 | @Raydikalx | 064060
-  - MY 🇲🇾 | @Raydikalx | AD8E37
   - NL 🇳🇱 | @Raydikalx | 2665FD
-  - NL 🇳🇱 | @Raydikalx | 4C87F9
   - NL 🇳🇱 | @Raydikalx | CFD618
   - RU 🇷🇺 | @Raydikalx | 47F6B6
   - US 🇺🇸 | @Raydikalx | 04773F
@@ -1854,12 +1557,10 @@ proxy-groups:
   - US 🇺🇸 | @Raydikalx | 253945
   - US 🇺🇸 | @Raydikalx | 26C06F
   - US 🇺🇸 | @Raydikalx | 2DA71D
-  - US 🇺🇸 | @Raydikalx | 342B93
   - US 🇺🇸 | @Raydikalx | 38D131
   - US 🇺🇸 | @Raydikalx | 3A41AD
   - US 🇺🇸 | @Raydikalx | 3F4E6C
   - US 🇺🇸 | @Raydikalx | 45F8F0
-  - US 🇺🇸 | @Raydikalx | 4DE529
   - US 🇺🇸 | @Raydikalx | 6F7C4B
   - US 🇺🇸 | @Raydikalx | 8A633E
   - US 🇺🇸 | @Raydikalx | 8F8FD1
@@ -1873,13 +1574,10 @@ proxy-groups:
   - vmess-1853493044
   - vmess-2097473493
   - vmess-2128481447
-  - vmess-2134131041
   - vmess-2135960711
-  - 未知122
   - 未知138
   - 未知95
   - 🇩🇪DE德国
-  - 🇫🇷FR-54.37.131.126-1163
   - 🇮🇳IN-155.248.241.52-1884
   - 🇰🇷KR-104.37.215.83-1341
   - 🇰🇷KR-132.145.80.230-1049
@@ -1889,7 +1587,6 @@ proxy-groups:
   - 🇹🇭TH-119.59.98.39-1332
   - '🇺🇸 美国 | USA #22'
   - '🇺🇸 美国 | USA #3'
-  - 🇺🇸US-204.12.225.226-0209
   - 🇺🇸US-47.254.89.211-7878
   - 🏁RELAY-104.17.103.249-3130
   - 🏁RELAY-104.18.62.179-0111
@@ -1911,7 +1608,6 @@ proxy-groups:
   - 🏁RELAY-23.227.38.33-0605
   - 🏁RELAY-23.227.38.38-0084
   - TW TROJAN-29 | free-nodes
-  - trojan-2116361870
   - ⚡ b2n.ir/v2ray-configs | 146
   - ⚡ b2n.ir/v2ray-configs | 362
   - ⚡ b2n.ir/v2ray-configs | 463
@@ -1922,37 +1618,23 @@ proxy-groups:
   - '台湾1|@ripaojiedian #1'
   - 🇨🇦CA加拿大丨yoyapai.com\r
   - '🇨🇦CA加拿大丨yoyapai.com\r #1'
-  - 🇪🇪EE_1|2.2MB/s
   - 🇫🇷FR法国丨yoyapai.com\r
+  - 🇫🇷FR法國丨yoyapai.com\r
   - '🇫🇷FR法國丨yoyapai.com\r #1'
   - '🇲🇾[www.v2nodes.com] trojan-MY-... #1'
   - 🇺🇸US美国丨yoyapai.com\r
   - 🇺🇸US美國丨yoyapai.com\r
   - shadowsocks-1827145990
-  - shadowsocks-1827146067
   - shadowsocks-1827146070
-  - shadowsocks-1827146277
-  - shadowsocks-1827146441
-  - shadowsocks-1827964140
   - shadowsocks-1957196916
-  - shadowsocks-1959050522
-  - shadowsocks-1991252791
   - shadowsocks-2049963430
-  - shadowsocks-2049963431
   - shadowsocks-2072381795
-  - shadowsocks-2072887490
   - shadowsocks-2072887491
   - shadowsocks-2072887498
   - shadowsocks-2072887508
-  - shadowsocks-2072887512
   - shadowsocks-2072887526
-  - shadowsocks-2072887543
   - shadowsocks-2072887546
-  - shadowsocks-2072887565
-  - shadowsocks-2074022416
   - '日本2|@ripaojiedian #2'
-  - 🇪🇸ES-5.188.181.201-5149
-  - 🇭🇰[www.v2nodes.com] ss-HK-1625...
   - '🇮🇹 意大利 | ITA #1'
   - '🇮🇹 意大利 | ITA #4'
   - '🇮🇹 意大利 | ITA #5'
@@ -2021,12 +1703,10 @@ proxy-groups:
   - US 🇺🇸 | @Raydikalx | 253945
   - US 🇺🇸 | @Raydikalx | 26C06F
   - US 🇺🇸 | @Raydikalx | 2DA71D
-  - US 🇺🇸 | @Raydikalx | 342B93
   - US 🇺🇸 | @Raydikalx | 38D131
   - US 🇺🇸 | @Raydikalx | 3A41AD
   - US 🇺🇸 | @Raydikalx | 3F4E6C
   - US 🇺🇸 | @Raydikalx | 45F8F0
-  - US 🇺🇸 | @Raydikalx | 4DE529
   - US 🇺🇸 | @Raydikalx | 6F7C4B
   - US 🇺🇸 | @Raydikalx | 8A633E
   - US 🇺🇸 | @Raydikalx | 8F8FD1
@@ -2038,7 +1718,6 @@ proxy-groups:
   - US 🇺🇸 | @Raydikalx | F60DB5
   - '🇺🇸 美国 | USA #22'
   - '🇺🇸 美国 | USA #3'
-  - 🇺🇸US-204.12.225.226-0209
   - 🇺🇸US-47.254.89.211-7878
   - 🇺🇸US美国丨yoyapai.com\r
   - 🇺🇸US美國丨yoyapai.com\r
@@ -2057,23 +1736,20 @@ proxy-groups:
   proxies:
   - HK 🇭🇰 | @Raydikalx | 92E135
   - HK 🇭🇰 | @Raydikalx | B3A799
-  - 🇭🇰[www.v2nodes.com] ss-HK-1625...
   type: select
 - name: 🇨🇦 加拿大
   proxies:
   - CA 🇨🇦 | @Raydikalx | 201F88
   - CA 🇨🇦 | @Raydikalx | 4EFD4E
   - CA 🇨🇦 | @Raydikalx | 59CBE7
-  - CA 🇨🇦 | @Raydikalx | C266D9
   - CA 🇨🇦 | @Raydikalx | C33D91
   - 🇨🇦CA加拿大丨yoyapai.com\r
   - '🇨🇦CA加拿大丨yoyapai.com\r #1'
   type: select
 - name: 🇫🇷 法国
   proxies:
-  - FR 🇫🇷 | @Raydikalx | 8477A2
-  - 🇫🇷FR-54.37.131.126-1163
   - 🇫🇷FR法国丨yoyapai.com\r
+  - 🇫🇷FR法國丨yoyapai.com\r
   - '🇫🇷FR法國丨yoyapai.com\r #1'
   type: select
 - name: 🇸🇬 新加坡
@@ -2100,7 +1776,6 @@ proxy-groups:
   - DE 🇩🇪 | @Raydikalx | 738AF4
   - DE 🇩🇪 | @Raydikalx | 7E81AD
   - DE 🇩🇪 | @Raydikalx | B85EC4
-  - DE 🇩🇪 | @Raydikalx | D9E7C7
   - 🇩🇪DE德国
   type: select
 rules:
