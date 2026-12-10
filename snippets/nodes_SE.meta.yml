@@ -24,30 +24,3 @@ proxies:
   tls: true
   type: vless
   uuid: 6bdb99f8-ff57-48de-bc83-f81339e95337
-- alpn:
-  - h2
-  client-fingerprint: chrome
-  name: '🇸🇪 瑞典 | SWE #2'
-  port: 443
-  server: url.valuenethealth.ir
-  servername: sni.valuenethealth.ir
-  tls: true
-  type: vless
-  uuid: e1d26d48-1485-f0af-3289-c4b4eeead539
-- client-fingerprint: firefox
-  grpc-opts:
-    grpc-service-name: 138-124-86-230-sslip-io
-  name: '🏳[www.v2nodes.com] vless- #20'
-  network: grpc
-  port: 48115
-  server: 138.124.86.230
-  servername: 138-124-86-230.sslip.io
-  tls: true
-  type: vless
-  uuid: b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b
-- cipher: aes-256-gcm
-  name: '🏳[www.v2nodes.com] ss- #19'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 138.199.55.243
-  type: ss

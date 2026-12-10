@@ -1,24 +1,30 @@
 proxies:
 - alterId: 0
   cipher: auto
-  name: TW 🇹🇼 | @Raydikalx | 224E00
-  network: tcp
-  port: 794
-  server: 2.27.174.110
+  name: TW 🇹🇼 | @Raydikalx | 6AA117
+  network: ws
+  port: 53437
+  server: az-1.linkaa.xyz
   servername: ''
   tls: false
   type: vmess
-  uuid: fd2c3c77-1984-4f7c-befe-efba034e1f3c
+  uuid: 6E571484-4166-4699-8F58-B34A1823691F
+  ws-opts:
+    path: /game/resources
 - alterId: 0
   cipher: auto
-  name: TW 🇹🇼 | @Raydikalx | 826527
-  network: tcp
-  port: 35034
-  server: 165.154.195.38
-  servername: ''
-  tls: false
+  name: TW 🇹🇼 | @Raydikalx | DEB5C0
+  network: ws
+  port: 443
+  server: terutrrj.ghmkdty.top
+  servername: terutrrj.ghmkdty.top
+  tls: true
   type: vmess
-  uuid: 959a8caf-4cea-43d0-a548-3628e7ddfafc
+  uuid: 42a7cb20-e771-442c-b04e-70bb079d780e
+  ws-opts:
+    headers:
+      Host: terutrrj.ghmkdty.top
+    path: /
 - name: TW TROJAN-29 | free-nodes
   network: ws
   password: 2c366360-0333-4738-9423-6d5b378e3594

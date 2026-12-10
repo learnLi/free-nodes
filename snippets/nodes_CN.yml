@@ -1,11 +1,25 @@
 proxies:
 - alterId: 0
   cipher: auto
-  name: CN 🇨🇳 | @Raydikalx | CE5A05
-  network: tcp
-  port: 50011
-  server: 36.134.35.36
+  name: CN 🇨🇳 | @Raydikalx | A792A6
+  network: ws
+  port: 16928
+  server: 120.232.240.56
   servername: ''
   tls: false
   type: vmess
-  uuid: e1be6941-0667-469c-9224-6f34adb549ba
+  uuid: 5f6b3c3f-b0a8-33f5-95c6-371f8c6af973
+  ws-opts:
+    headers:
+      Host: '%7B%22Host%22:%22193.25.215.160%22%7D'
+    path: /v2ray
+- alterId: 0
+  cipher: auto
+  name: CN 🇨🇳 | @Raydikalx | DFBBF8
+  network: tcp
+  port: 50011
+  server: 36.133.78.37
+  servername: ''
+  tls: false
+  type: vmess
+  uuid: 1b30f413-2865-4d40-9146-4207778718cd
