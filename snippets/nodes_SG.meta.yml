@@ -1,28 +1,47 @@
 proxies:
 - alterId: 0
   cipher: auto
-  name: SG 🇸🇬 | @Raydikalx | DA0612
+  name: SG 🇸🇬 | @Raydikalx | 58899B
+  network: tcp
+  port: 53386
+  server: 129.150.61.136
+  tls: false
+  type: vmess
+  uuid: 32e75662-c1ed-4e8d-f78c-3dcc685cc795
+- alterId: 0
+  cipher: auto
+  name: SG 🇸🇬 | @Raydikalx | 738D4E
+  network: tcp
+  port: 1270
+  server: 149.88.107.51
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 2
+  cipher: auto
+  name: SG 🇸🇬 | @Raydikalx | 771433
+  network: tcp
+  port: 30836
+  server: v36.hdacd.com
+  tls: false
+  type: vmess
+  uuid: cbb3f877-d1fb-344c-87a9-d153bffd5484
+- alterId: 64
+  cipher: auto
+  name: 🇸🇬SG-134.122.184.88-1327
   network: ws
-  port: 443
-  server: Aim7HqTuvNOofcsx.v.3dns.vip
+  port: 48885
+  server: 134.122.184.88
+  servername: ''
   skip-cert-verify: true
   tls: true
   type: vmess
-  uuid: 88888888-8888-8888-8888-888888888888
+  uuid: 418048af-a293-4b99-9b0c-98ca3580dd24
   ws-opts:
     headers:
-      Host: Aim7HqTuvNOofcsx.v.3dns.vip
-    path: /ws-vmess
-- alterId: 0
-  cipher: auto
-  name: SG 🇸🇬 | @Raydikalx | FF69D9
-  network: raw
-  port: 18000
-  server: 149.88.23.207
-  servername: ''
-  tls: false
-  type: vmess
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+      Host: www.13146165.xyz
+    path: /path/191019072927
 - alterId: 0
   cipher: auto
   name: 🇸🇬SG-15.235.147.186-0040
@@ -38,19 +57,6 @@ proxies:
     headers:
       Host: 15.235.147.186
     path: /sshkit/Ertusg86/635014638c264/
-- alterId: 64
-  cipher: auto
-  name: 🇸🇬SG-159.223.94.156-5131
-  network: ws
-  port: 80
-  server: 159.223.94.156
-  servername: ''
-  skip-cert-verify: true
-  tls: false
-  type: vmess
-  uuid: 533724ad-58ef-4147-88dc-9da523c15fc4
-  ws-opts:
-    path: /anti13.zingfast.vn
 - alterId: 0
   cipher: auto
   name: 🇸🇬SG-180.215.130.123-4962
@@ -78,6 +84,30 @@ proxies:
     path: /fp=chrome
 - name: '🇸🇬[www.v2nodes.com] vless-SG #... #1'
   network: ws
+  port: 2053
+  server: 104.17.149.242
+  servername: 1-5l3.pages.dev
+  tls: true
+  type: vless
+  uuid: ef413bb6-c1f1-4eb9-8b1e-d112ac195a1d
+  ws-opts:
+    headers:
+      Host: 1-5l3.pages.dev
+    path: /fp=chrome
+- name: '🇸🇬[www.v2nodes.com] vless-SG #... #2'
+  network: ws
+  port: 443
+  server: 104.17.115.244
+  servername: senflarelink-node-l6kpt0.pages.dev
+  tls: true
+  type: vless
+  uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
+  ws-opts:
+    headers:
+      Host: senflarelink-node-l6kpt0.pages.dev
+    path: /fp=chrome
+- name: '🇸🇬[www.v2nodes.com] vless-SG #... #3'
+  network: ws
   port: 443
   server: 162.159.129.239
   servername: senflarelink-node-71i.pages.dev
@@ -88,7 +118,7 @@ proxies:
     headers:
       Host: senflarelink-node-71i.pages.dev
     path: /fp=chromesecurity=tls
-- name: '🇸🇬[www.v2nodes.com] vless-SG #... #2'
+- name: '🇸🇬[www.v2nodes.com] vless-SG #... #4'
   network: ws
   port: 2053
   server: 162.159.236.234
@@ -100,19 +130,7 @@ proxies:
     headers:
       Host: jghj-4yv.pages.dev
     path: /favs/proxyip=ProxyIP.US.CMLiussss.netfp=chromesecurity=tls
-- name: '🇸🇬[www.v2nodes.com] vless-SG #... #3'
-  network: ws
-  port: 2053
-  server: 104.17.149.242
-  servername: 1-5l3.pages.dev
-  tls: true
-  type: vless
-  uuid: ef413bb6-c1f1-4eb9-8b1e-d112ac195a1d
-  ws-opts:
-    headers:
-      Host: 1-5l3.pages.dev
-    path: /fp=chrome
-- name: '🇸🇬[www.v2nodes.com] vless-SG #... #4'
+- name: '🇸🇬[www.v2nodes.com] vless-SG #... #5'
   network: ws
   port: 2083
   server: 104.19.57.221
@@ -123,18 +141,6 @@ proxies:
   ws-opts:
     headers:
       Host: 1-5l3.pages.dev
-    path: /fp=chrome
-- name: '🇸🇬[www.v2nodes.com] vless-SG #... #6'
-  network: ws
-  port: 443
-  server: 104.17.115.244
-  servername: senflarelink-node-l6kpt0.pages.dev
-  tls: true
-  type: vless
-  uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
-  ws-opts:
-    headers:
-      Host: senflarelink-node-l6kpt0.pages.dev
     path: /fp=chrome
 - alpn:
   - http/1.1
@@ -213,18 +219,6 @@ proxies:
   ws-opts:
     headers:
       Host: 1-5l3.pages.dev
-    path: /
-- name: '🇸🇬[www.v2nodes.com] vless-SG #7'
-  network: ws
-  port: 8080
-  server: 104.26.13.31
-  servername: ip.sb
-  tls: false
-  type: vless
-  uuid: 3e06b1db-2efb-446e-ba2d-68850dfd2f9d
-  ws-opts:
-    headers:
-      Host: bdfba-cool-tree-b580.v8fz4kbv.workers.dev
     path: /
 - name: '🇸🇬[www.v2nodes.com] vless-SG #8'
   network: ws
@@ -313,31 +307,7 @@ proxies:
     headers:
       Host: www.speedtest.net.www.1google.com.bing.com.visa.com.tls.xv98.ip-ddns.com
     path: /Telegram-XV2ry2?ed=2048
-- name: '🇸🇬[www.v2nodes.com] vless-SG-1... #9'
-  network: ws
-  port: 8080
-  server: www.gov.se
-  servername: www.gov.se
-  tls: false
-  type: vless
-  uuid: 989d58b8-d2ea-4d28-b5ff-0f3cd078f2cf
-  ws-opts:
-    headers:
-      Host: sdf23g-billowing-moon-348e.mzm468gc.workers.dev
-    path: /
 - name: 🇸🇬[www.v2nodes.com] vless-SG-2...
-  network: ws
-  port: 2053
-  server: 104.16.244.34
-  servername: cffq.pages.dev
-  tls: false
-  type: vless
-  uuid: 97514cec-cf70-42b1-9743-3f89122adc8e
-  ws-opts:
-    headers:
-      Host: cffq.pages.dev
-    path: /?ed=2560fp=chromesecurity=tls
-- name: '🇸🇬[www.v2nodes.com] vless-SG-2... #1'
   network: ws
   port: 2096
   server: 104.26.14.111
@@ -349,6 +319,18 @@ proxies:
     headers:
       Host: sayna-marazazian-try3324xyzcvbsfdg.pages.dev
     path: /novels/torrent/teacher/pasargadcofp=firefoxsecurity=tls
+- name: '🇸🇬[www.v2nodes.com] vless-SG-2... #1'
+  network: ws
+  port: 8080
+  server: 104.26.13.31
+  servername: ip.sb
+  tls: false
+  type: vless
+  uuid: 3e06b1db-2efb-446e-ba2d-68850dfd2f9d
+  ws-opts:
+    headers:
+      Host: bdfba-cool-tree-b580.v8fz4kbv.workers.dev
+    path: /
 - name: '🇸🇬[www.v2nodes.com] vless-SG-2... #2'
   network: ws
   port: 2096
@@ -412,18 +394,6 @@ proxies:
     path: /?edfp=chrome
 - name: 🇸🇬[www.v2nodes.com] vless-SG-7...
   network: ws
-  port: 443
-  server: 104.19.202.211
-  servername: senflarelink-node-i1pg99.pages.dev
-  tls: true
-  type: vless
-  uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
-  ws-opts:
-    headers:
-      Host: senflarelink-node-i1pg99.pages.dev
-    path: /fp=chrome
-- name: '🇸🇬[www.v2nodes.com] vless-SG-7... #1'
-  network: ws
   port: 2083
   server: 162.159.158.225
   servername: jghj-4yv.pages.dev
@@ -434,6 +404,18 @@ proxies:
     headers:
       Host: jghj-4yv.pages.dev
     path: /season/game/proxyip=ProxyIP.US.CMLiussss.netfp=chrome
+- name: '🇸🇬[www.v2nodes.com] vless-SG-7... #1'
+  network: ws
+  port: 443
+  server: 104.19.202.211
+  servername: senflarelink-node-i1pg99.pages.dev
+  tls: true
+  type: vless
+  uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
+  ws-opts:
+    headers:
+      Host: senflarelink-node-i1pg99.pages.dev
+    path: /fp=chrome
 - client-fingerprint: chrome
   name: '🇸🇬[www.v2nodes.com] vless-SG-7... #2'
   network: ws
@@ -460,6 +442,18 @@ proxies:
     headers:
       Host: senflarelink-node-i1pg99.pages.dev
     path: /
+- name: '🏳[www.v2nodes.com] vless- #10'
+  network: ws
+  port: 8080
+  server: www.gov.se
+  servername: www.gov.se
+  tls: false
+  type: vless
+  uuid: 989d58b8-d2ea-4d28-b5ff-0f3cd078f2cf
+  ws-opts:
+    headers:
+      Host: sdf23g-billowing-moon-348e.mzm468gc.workers.dev
+    path: /
 - name: '🇸🇬[www.v2nodes.com] trojan-SG #1'
   network: ws
   password: '!!str 123456'
@@ -485,7 +479,7 @@ proxies:
       Host: jiangjc.pages.dev
     path: /
 - auth: WYkP20f6ry2XbFsvQV1T4PPR
-  name: '🇸🇬 新加坡 | SGP #2'
+  name: 新加坡2|@ripaojiedian
   password: WYkP20f6ry2XbFsvQV1T4PPR
   port: 50000
   server: 13.214.136.57
@@ -496,27 +490,14 @@ proxies:
   udp: true
 - auth: 7e68e32f-8015-4f37-9082-70e8b0b58043
   fingerprint: C1:FD:40:94:1F:91:9B:5C:78:96:24:40:97:F2:2D:9D:95:8E:62:5C:D9:58:B7:5F:34:CC:FA:42:18:1F:50:B2
-  name: '🇸🇬 新加坡 | SGP #6'
+  name: '🇸🇬 新加坡 | SGP #1'
   password: 7e68e32f-8015-4f37-9082-70e8b0b58043
   port: 443
-  server: 56.10.178.56
+  server: 13.212.142.20
   skip-cert-verify: true
   sni: www.bing.com
   tls: false
   type: hysteria2
-- alpn:
-  - h3
-  auth: WYkP20f6ry2XbFsvQV1T4PPR
-  down: 200
-  name: 🇸🇬 新加坡 | SGP 2
-  password: WYkP20f6ry2XbFsvQV1T4PPR
-  port: 50000
-  server: 13.214.136.57
-  skip-cert-verify: true
-  sni: sg-transit-2.nebulacloud.win
-  type: hysteria2
-  udp: true
-  up: 100
 - name: 🇸🇬SG-🚀@VPNine1
   password: 7e68e32f-8015-4f37-9082-70e8b0b58043
   port: 443
@@ -525,17 +506,17 @@ proxies:
   sni: www.bing.com
   tls: false
   type: hysteria2
-- cipher: rc4-md5
-  name: shadowsocks-1827147315
-  password: 14fFPrbezE3HDZzsMOr6
-  port: 8080
-  server: 68.183.227.4
-  type: ss
 - cipher: aes-256-gcm
-  name: shadowsocks-1959069402
+  name: 🇸🇬SG-149.88.106.73-0187
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 149.88.106.73
+  type: ss
+- cipher: rc4-md5
+  name: 🇸🇬SG-68.183.227.4-0191
+  password: 14fFPrbezE3HDZzsMOr6
+  port: 8080
+  server: 68.183.227.4
   type: ss
 - cipher: aes-256-gcm
   name: '🇸🇬[www.v2nodes.com] ss-SG-1615... #3'

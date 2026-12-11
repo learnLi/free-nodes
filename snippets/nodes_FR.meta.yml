@@ -1,15 +1,26 @@
 proxies:
 - alterId: 0
   cipher: auto
-  name: FR 🇫🇷 | @Raydikalx | D56E69
-  network: ws
-  port: 52620
-  server: 38.60.176.80
+  name: FR 🇫🇷 | @Raydikalx | 12A854
+  network: tcp
+  port: 919
+  server: 212.47.250.77
+  servername: ''
   tls: false
   type: vmess
-  uuid: d60c7a89-40d9-4f09-e8f8-591932ce79ef
-  ws-opts:
-    path: /8704a4ad
+  uuid: a3aabbed-7636-41a6-8263-c6aadd723d29
+- alterId: 0
+  cipher: auto
+  grpc-opts:
+    grpc-service-name: france.paydar.site
+  name: FR 🇫🇷 | @Raydikalx | 22152B
+  network: grpc
+  port: 443
+  server: france.paydar.site
+  servername: ''
+  tls: true
+  type: vmess
+  uuid: 1233c26d-95d1-459f-a1bb-7ca12bd5a124
 - alterId: 0
   cipher: auto
   name: FR 🇫🇷 | @Raydikalx | E109AA
@@ -22,18 +33,52 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: 🇫🇷FR-51.77.158.169-4295
+  name: vmess-1974628394
+  network: tcp
+  port: 1270
+  server: 162.19.82.57
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇫🇷FR-172.232.44.160-7789
   network: ws
-  port: 2096
-  server: 51.77.158.169
+  port: 443
+  server: 172.232.44.160
+  servername: ''
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: cae7fe63-6ff7-4443-b532-019fee32a119
+  ws-opts:
+    path: /vmess
+- alterId: 0
+  cipher: auto
+  name: 🇫🇷FR-51.159.2.152-3079
+  network: ws
+  port: 8880
+  server: 51.159.2.152
   servername: ''
   skip-cert-verify: true
   tls: false
   type: vmess
-  uuid: c92fd902-b5d3-4208-bb48-630b1c7babea
+  uuid: a2ecce43-c6fb-4978-8b1d-8018ddd9faf4
   ws-opts:
     path: /
-- name: '🇫🇷[www.v2nodes.com] vless-FR-1... #2'
+- client-fingerprint: firefox
+  grpc-opts:
+    grpc-service-name: ''
+  name: 🇫🇷 法国 | FRA
+  network: grpc
+  port: 443
+  server: 222.167.237.236
+  servername: tansy-crest.cdn.cachefleet.com
+  tls: true
+  type: vless
+  uuid: 6a5c4777-1341-47ac-acc2-edd4473df18d
+- name: '🇫🇷[www.v2nodes.com] vless-FR-1... #1'
   network: ws
   port: 80
   server: ov-france1.09vpn.com
@@ -45,6 +90,12 @@ proxies:
     headers:
       Host: ov-france1.09vpn.com
     path: /vless/
+- name: '🇫🇷[www.v2nodes.com] vless-FR-1... #2'
+  port: 23576
+  server: 62.210.91.2
+  tls: false
+  type: vless
+  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
 - name: 🇫🇷FR法国丨yoyapai.com\r
   password: humanity
   port: 443
@@ -67,16 +118,10 @@ proxies:
   sni: www.ignitelimit.com
   type: trojan
 - cipher: aes-256-gcm
-  name: '🇫🇷[www.v2nodes.com] ss-FR-1615... #4'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.109.228.110
-  type: ss
-- cipher: aes-256-gcm
   name: '🇫🇷[www.v2nodes.com] ss-FR-1615... #5'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 167.17.64.27
+  server: 38.109.228.110
   type: ss
 - cipher: aes-256-gcm
   name: '🇫🇷[www.v2nodes.com] ss-FR-1615... #6'
@@ -85,16 +130,22 @@ proxies:
   server: 172.99.189.142
   type: ss
 - cipher: aes-256-gcm
+  name: '🇫🇷[www.v2nodes.com] ss-FR-1615... #7'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 167.17.64.175
+  type: ss
+- cipher: aes-256-gcm
   name: '🇫🇷[www.v2nodes.com] ss-FR-1615... #8'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 167.17.64.22
   type: ss
 - cipher: aes-256-gcm
-  name: '🇫🇷[www.v2nodes.com] ss-FR-1616... #1'
+  name: '🏳[www.v2nodes.com] ss- #4'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 23.162.152.22
+  server: 167.17.64.27
   type: ss
 - name: FR_speednode_0007
   port: 6103

@@ -1,38 +1,47 @@
 proxies:
 - alterId: 0
   cipher: auto
-  name: KR 🇰🇷 | @Raydikalx | 1B1B31
-  network: tcp
-  port: 443
-  server: 140.238.2.250
-  servername: avgobeat.org
-  tls: false
-  type: vmess
-  uuid: 41a7089a-040b-4538-8b8d-010902405bde
-- alterId: 0
-  cipher: auto
-  name: KR 🇰🇷 | @Raydikalx | 7D08EA
-  network: http
-  port: 80
-  server: 43.155.199.22
-  tls: false
-  type: vmess
-  uuid: 3722ad16-f3e1-4406-b04a-929b529d8e0d
-- alterId: 64
-  cipher: auto
-  name: 🇰🇷KR-104.37.215.83-1341
+  name: KR 🇰🇷 | @Raydikalx | 86E5FC
   network: ws
-  port: 30000
-  server: 104.37.215.83
-  servername: ''
-  skip-cert-verify: true
+  port: 443
+  server: ISroIsuAGFSTPkPJ.v.3dns.vip
+  servername: ISroIsuAGFSTPkPJ.v.3dns.vip
   tls: true
   type: vmess
-  uuid: 418048af-a293-4b99-9b0c-98ca3580dd24
+  uuid: a263bd66-828f-45ee-9197-ffc801ab019c
   ws-opts:
     headers:
-      Host: www.19289243.xyz
-    path: /path/191019072927
+      Host: ISroIsuAGFSTPkPJ.v.3dns.vip
+    path: /ws-vmess
+- alterId: 0
+  cipher: auto
+  name: KR 🇰🇷 | @Raydikalx | E9BB1E
+  network: ws
+  port: 16648
+  server: afzuv.xiaoyan.io
+  servername: ''
+  tls: false
+  type: vmess
+  uuid: 904f0569-8695-466f-97cf-0de2face1b46
+  ws-opts:
+    headers:
+      Host: f9309cc88637c26f552a1a64fb311cae.mobgslb.tbcache.com
+    path: /
+- alterId: 0
+  cipher: auto
+  name: 🇰🇷KR-132.145.80.230-0219
+  network: ws
+  port: 80
+  server: 132.145.80.230
+  servername: ''
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  uuid: 5155860e-d07d-46c3-9128-3afbd84626c7
+  ws-opts:
+    headers:
+      Host: kr02.a0a.xyz
+    path: /
 - cipher: chacha20-ietf-poly1305
   name: 🇰🇷[www.v2nodes.com] ss-KR-1126...
   password: '!!str 12242'
