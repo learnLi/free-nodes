@@ -1,26 +1,12 @@
 proxies:
-- alterId: 0
-  cipher: auto
-  name: SE 🇸🇪 | @Raydikalx | 8CF965
-  network: ws
-  port: 443
-  server: 185.146.173.59
-  servername: hms02.fxiaomi.sbs
-  tls: true
-  type: vmess
-  uuid: 6c168fcc-2231-4f3b-8c1e-f6391692df4a
-  ws-opts:
-    headers:
-      Host: hms02.fxiaomi.sbs
-    path: /link
 - client-fingerprint: firefox
   grpc-opts:
-    grpc-service-name: api.v1.StreamService
-  name: 🇸🇪 瑞典 | SWE
+    grpc-service-name: 138-124-86-230-sslip-io
+  name: '🇸🇪[www.v2nodes.com] vless-SE-1... #6'
   network: grpc
-  port: 443
-  server: 88.216.130.52
-  servername: cloud.on3ok.com
+  port: 48115
+  server: 138.124.86.230
+  servername: 138-124-86-230.sslip.io
   tls: true
   type: vless
-  uuid: 6bdb99f8-ff57-48de-bc83-f81339e95337
+  uuid: b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b

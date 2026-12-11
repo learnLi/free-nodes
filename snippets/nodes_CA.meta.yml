@@ -1,55 +1,17 @@
 proxies:
 - alterId: 0
   cipher: auto
-  name: CA 🇨🇦 | @Raydikalx | 05150E
-  network: tcp
-  port: 18000
-  server: 134.195.196.211
-  servername: courses.explorecreativejobsandenhanceyourcareerportfolio.com
+  name: CA 🇨🇦 | @Raydikalx | 557D07
+  network: ws
+  port: 80
+  server: 151.101.193.242
   tls: false
   type: vmess
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-- alterId: 0
-  cipher: auto
-  name: CA 🇨🇦 | @Raydikalx | 201F88
-  network: ws
-  port: 2083
-  server: 162.159.130.234
-  servername: or3.sfacg.uk
-  tls: true
-  type: vmess
-  uuid: ac251237-576f-40c8-a543-554960c958b1
+  uuid: bbea3e86-bd3a-4d77-8479-89eaedd65234
   ws-opts:
     headers:
-      Host: or3.sfacg.uk
-    path: /or3
-- alterId: 0
-  cipher: auto
-  name: CA 🇨🇦 | @Raydikalx | 3B4C92
-  network: ws
-  port: 443
-  server: 158.51.121.123
-  servername: null
-  tls: true
-  type: vmess
-  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
-  ws-opts:
-    headers:
-      Host: mygptagent.org
-    path: /linkvws
-- alterId: 0
-  cipher: auto
-  name: CA 🇨🇦 | @Raydikalx | 4EFD4E
-  network: ws
-  port: 2086
-  server: 23.227.38.6
-  tls: false
-  type: vmess
-  uuid: 29eebb60-b27b-4a9d-bba5-947763d9205e
-  ws-opts:
-    headers:
-      Host: ip005.dtku47.xyz
-    path: github.com/Alvin9999
+      Host: techsonic.site
+    path: /techsonic.site
 - alterId: 0
   cipher: auto
   name: CA 🇨🇦 | @Raydikalx | 59CBE7
@@ -65,18 +27,32 @@ proxies:
     path: d9c5ec6a-a8d8-4732-8447-56fbd2f93e96-vm
 - alterId: 0
   cipher: auto
-  name: CA 🇨🇦 | @Raydikalx | C266D9
+  name: CA 🇨🇦 | @Raydikalx | 7B64A0
   network: ws
   port: 443
-  server: 66.154.113.180
-  servername: ''
+  server: speaks-our-uni-twist.trycloudflare.com
+  servername: speaks-our-uni-twist.trycloudflare.com
   tls: true
   type: vmess
-  uuid: 235e318a-8bcb-4480-b256-7b65cc5d0b0a
+  uuid: 2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea
   ws-opts:
     headers:
-      Host: my.lovehk.xyz
-    path: /KualaLumpur1
+      Host: speaks-our-uni-twist.trycloudflare.com
+    path: /2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea-vm
+- alterId: 0
+  cipher: auto
+  name: CA 🇨🇦 | @Raydikalx | A69B88
+  network: ws
+  port: 443
+  server: rush-6it6b.teeopp.quest
+  servername: ''
+  tls: false
+  type: vmess
+  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+  ws-opts:
+    headers:
+      Host: rush-6it6b.teeopp.quest
+    path: /
 - alterId: 0
   cipher: auto
   name: CA 🇨🇦 | @Raydikalx | C33D91
@@ -91,6 +67,20 @@ proxies:
     headers:
       Host: www.windowsmsidownloads.com
     path: /truth
+- alterId: 0
+  cipher: none
+  name: CA 🇨🇦 | @Raydikalx | D3CDDD
+  network: ws
+  port: 80
+  server: 188.114.97.3
+  servername: ''
+  tls: false
+  type: vmess
+  uuid: b79a6959-6feb-43ba-b3c7-f1afae9ea32c
+  ws-opts:
+    headers:
+      Host: Uk2.vmess.site.
+    path: /vmess
 - name: 🇨🇦CA加拿大丨yoyapai.com\r
   password: humanity
   port: 443
@@ -106,10 +96,22 @@ proxies:
   sni: www.ignitelimit.com
   type: trojan
 - cipher: rc4-md5
-  name: shadowsocks-1827147479
+  name: 🇨🇦CA-137.184.174.93-0179
   password: 14fFPrbezE3HDZzsMOr6
   port: 8080
   server: 137.184.174.93
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇨🇦CA-51.79.85.185-0243
+  password: cdBIDV42DCwnfIN
+  port: 8118
+  server: 51.79.85.185
+  type: ss
+- cipher: aes-256-gcm
+  name: '🇨🇦[www.v2nodes.com] ss-CA-1538... #1'
+  password: zDNVedRFPQexG9v
+  port: 445
+  server: 51.222.12.127
   type: ss
 - cipher: aes-256-gcm
   name: '🇨🇦[www.v2nodes.com] ss-CA-1546... #2'
@@ -130,8 +132,8 @@ proxies:
   server: 51.222.136.236
   type: ss
 - cipher: aes-256-gcm
-  name: 🇨🇦[www.v2nodes.com] ss-CA-1559...
-  password: cdBIDV42DCwnfIN
-  port: 8118
-  server: 51.79.85.185
+  name: '🇨🇦[www.v2nodes.com] ss-CA-1559... #1'
+  password: zDNVedRFPQexG9v
+  port: 445
+  server: 51.222.141.125
   type: ss

@@ -1,4 +1,23 @@
 proxies:
+- alterId: 0
+  cipher: auto
+  name: KR 🇰🇷 | @Raydikalx | 1B1B31
+  network: tcp
+  port: 443
+  server: 140.238.2.250
+  servername: avgobeat.org
+  tls: false
+  type: vmess
+  uuid: 41a7089a-040b-4538-8b8d-010902405bde
+- alterId: 0
+  cipher: auto
+  name: KR 🇰🇷 | @Raydikalx | 7D08EA
+  network: http
+  port: 80
+  server: 43.155.199.22
+  tls: false
+  type: vmess
+  uuid: 3722ad16-f3e1-4406-b04a-929b529d8e0d
 - alterId: 64
   cipher: auto
   name: 🇰🇷KR-104.37.215.83-1341
@@ -14,51 +33,6 @@ proxies:
     headers:
       Host: www.19289243.xyz
     path: /path/191019072927
-- alterId: 0
-  cipher: auto
-  name: 🇰🇷KR-132.145.80.230-1049
-  network: ws
-  port: 80
-  server: 132.145.80.230
-  servername: ''
-  skip-cert-verify: true
-  tls: false
-  type: vmess
-  uuid: 5155860e-d07d-46c3-9128-3afbd84626c7
-  ws-opts:
-    headers:
-      Host: kr02.a0a.xyz
-    path: /cctv13.m3u8
-- alterId: 0
-  cipher: auto
-  name: 🇰🇷KR-193.122.110.139-0113
-  network: ws
-  port: 80
-  server: 193.122.110.139
-  servername: ''
-  skip-cert-verify: true
-  tls: false
-  type: vmess
-  uuid: 0f1f1cca-56dc-4feb-8b4b-50ab074f4467
-  ws-opts:
-    headers:
-      Host: w1.800876.xyz
-    path: /?ed=2048
-- alterId: 0
-  cipher: auto
-  name: 🇰🇷KR-52.79.182.230-0289
-  network: ws
-  port: 42517
-  server: 52.79.182.230
-  servername: ''
-  skip-cert-verify: true
-  tls: false
-  type: vmess
-  uuid: b5b5209f-bcbd-4bac-b044-0d179698c62d
-  ws-opts:
-    headers:
-      Host: 52.79.182.230
-    path: /
 - cipher: chacha20-ietf-poly1305
   name: 🇰🇷[www.v2nodes.com] ss-KR-1126...
   password: '!!str 12242'
