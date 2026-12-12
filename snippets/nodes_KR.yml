@@ -1,47 +1,25 @@
 proxies:
 - alterId: 0
   cipher: auto
-  name: KR 🇰🇷 | @Raydikalx | 86E5FC
+  name: 🇰🇷KR-131.186.24.103-2624
   network: ws
   port: 443
-  server: ISroIsuAGFSTPkPJ.v.3dns.vip
-  servername: ISroIsuAGFSTPkPJ.v.3dns.vip
-  tls: true
-  type: vmess
-  uuid: a263bd66-828f-45ee-9197-ffc801ab019c
-  ws-opts:
-    headers:
-      Host: ISroIsuAGFSTPkPJ.v.3dns.vip
-    path: /ws-vmess
-- alterId: 0
-  cipher: auto
-  name: KR 🇰🇷 | @Raydikalx | E9BB1E
-  network: ws
-  port: 16648
-  server: afzuv.xiaoyan.io
-  servername: ''
-  tls: false
-  type: vmess
-  uuid: 904f0569-8695-466f-97cf-0de2face1b46
-  ws-opts:
-    headers:
-      Host: f9309cc88637c26f552a1a64fb311cae.mobgslb.tbcache.com
-    path: /
-- alterId: 0
-  cipher: auto
-  name: 🇰🇷KR-132.145.80.230-0219
-  network: ws
-  port: 80
-  server: 132.145.80.230
+  server: 131.186.24.103
   servername: ''
   skip-cert-verify: true
-  tls: false
+  tls: true
   type: vmess
-  uuid: 5155860e-d07d-46c3-9128-3afbd84626c7
+  uuid: 6093eefb-7ab6-41df-aba0-d5fa58147e10
   ws-opts:
-    headers:
-      Host: kr02.a0a.xyz
-    path: /
+    path: /reffs7y26g0ua
+- name: '🇰🇷 韩国 | KOR #3'
+  password: 13ad57a3-0db2-417d-9da3-85c6842c2534
+  port: 27190
+  server: f01.fzvip1.com
+  skip-cert-verify: true
+  sni: www.biliimg.com
+  type: trojan
+  udp: true
 - cipher: chacha20-ietf-poly1305
   name: 🇰🇷[www.v2nodes.com] ss-KR-1126...
   password: '!!str 12242'

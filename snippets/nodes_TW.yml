@@ -8,11 +8,20 @@ proxies:
   type: trojan
   ws-opts:
     path: '%2Fimages'
-- name: '🇹🇼 🇨🇳 台湾 | TWN #1'
-  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
-  port: 25476
-  server: ddrr2.tube-cat.com
+- name: '台湾1|@ripaojiedian #1'
+  network: tcp
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  port: 443
+  server: zhilegelian444.bpca2026.top
   skip-cert-verify: true
-  sni: r.KR3.cat.bilibili.com
+  sni: zhilegelian444.bpca2026.top
+  type: trojan
+  udp: true
+- name: '🇹🇼 🇨🇳 台湾 | TWN #1'
+  password: 13ad57a3-0db2-417d-9da3-85c6842c2534
+  port: 27150
+  server: f01.fzvip1.com
+  skip-cert-verify: true
+  sni: www.biliimg.com
   type: trojan
   udp: true

@@ -1,72 +1,46 @@
 proxies:
 - alterId: 0
   cipher: auto
-  name: CA 🇨🇦 | @Raydikalx | 557D07
+  name: 'CA 🇨🇦 | @Raydikalx | 5CD3EB #1'
   network: ws
-  port: 80
-  server: 151.101.193.242
-  tls: false
+  port: 8443
+  server: 162.159.140.245
+  servername: v2ray1.dozapp.xyz
+  tls: true
   type: vmess
-  uuid: bbea3e86-bd3a-4d77-8479-89eaedd65234
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
   ws-opts:
     headers:
-      Host: techsonic.site
-    path: /techsonic.site
+      Host: v2ray1.dozapp.xyz
+    path: /lMnsZUN4/
 - alterId: 0
   cipher: auto
-  name: CA 🇨🇦 | @Raydikalx | 88867B
+  name: CA 🇨🇦 | @Raydikalx | B481A3
   network: httpupgrade
   port: 80
   server: bmi.ir.kolman.com.de
-  servername: ''
+  servername: pdscwWrWqbLv.6.server.marandcity.com.de.
   tls: false
   type: vmess
-  uuid: cfe7a80d-34c6-46df-909d-2daa14f98136
+  uuid: fbdb6334-3f17-484f-8c78-1218423727d5
 - alterId: 0
   cipher: auto
-  name: CA 🇨🇦 | @Raydikalx | C5361A
+  name: 🇨🇦CA-134.195.198.92-0733
   network: ws
-  port: 80
-  server: 108.162.192.188
+  port: 443
+  server: 134.195.198.92
   servername: ''
-  tls: false
+  skip-cert-verify: true
+  tls: true
   type: vmess
-  uuid: 2ac4e269-1576-4f41-8c0d-6242e3c5fd8c
+  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
   ws-opts:
     headers:
-      Host: 1270.0.1.dl3.烏克爾拯救聖誕老人電影.yркельпасаетcанту.фильм.urkel.烏克爾救援.wonkacapitano.buzz.
-    path: /vmess
-- alterId: 0
-  cipher: none
-  name: CA 🇨🇦 | @Raydikalx | D3CDDD
-  network: ws
-  port: 80
-  server: 188.114.97.3
-  servername: ''
-  tls: false
-  type: vmess
-  uuid: b79a6959-6feb-43ba-b3c7-f1afae9ea32c
-  ws-opts:
-    headers:
-      Host: Uk2.vmess.site.
-    path: /vmess
-- alterId: 0
-  cipher: none
-  name: CA 🇨🇦 | @Raydikalx | E1C3C4
-  network: ws
-  port: 80
-  server: 188.114.97.2
-  servername: ''
-  tls: false
-  type: vmess
-  uuid: c53b8706-7a23-486c-89c5-4dac1209ef11
-  ws-opts:
-    headers:
-      Host: Be2.vmess.site.
-    path: /vmess
+      Host: 134.195.198.92
+    path: linkvws
 - alterId: 0
   cipher: auto
-  name: 🇨🇦CA-158.51.123.34-1757
+  name: 🇨🇦CA-158.51.123.34-1108
   network: ws
   port: 443
   server: 158.51.123.34
@@ -79,69 +53,22 @@ proxies:
     headers:
       Host: avgobeat.org
     path: /linkvws
-- alterId: 0
-  cipher: auto
-  name: 🇨🇦CA-165.22.229.248-0110
-  network: ws
-  port: 80
-  server: 165.22.229.248
-  servername: ''
-  skip-cert-verify: true
-  tls: false
-  type: vmess
-  uuid: 6b7261aa-1dea-4ab4-8e96-fa726b5a9feb
-  ws-opts:
-    path: /vmess
-- client-fingerprint: chrome
-  name: '🇨🇦 加拿大 | CAN #1'
-  network: xhttp
-  port: 443
-  server: icook.hk
-  servername: assets.lvregina.top
-  tls: true
-  type: vless
-  udp: true
-  uuid: a0aaa8cc-2245-4d35-bd40-89496774779d
-  xhttp-opts:
-    host: assets.lvregina.top
-    mode: packet-up
-    path: /static/c2d9821bac0bfc60
 - client-fingerprint: chrome
   name: '🇨🇦 加拿大 | CAN #2'
-  network: xhttp
   port: 443
   server: assets.lvregina.top
   servername: assets.lvregina.top
   tls: true
   type: vless
-  udp: true
   uuid: a0aaa8cc-2245-4d35-bd40-89496774779d
-  xhttp-opts:
-    host: assets.lvregina.top
-    mode: packet-up
-    path: /static/c2d9821bac0bfc60
-- client-fingerprint: chrome
-  name: '🇨🇦 加拿大 | CAN #3'
-  network: xhttp
-  port: 443
-  server: cf.090227.xyz
-  servername: assets.lvregina.top
-  tls: true
-  type: vless
+- name: '🇨🇦 加拿大 | CAN #1'
+  password: 13ad57a3-0db2-417d-9da3-85c6842c2534
+  port: 27300
+  server: f01.fzvip1.com
+  skip-cert-verify: true
+  sni: www.biliimg.com
+  type: trojan
   udp: true
-  uuid: a0aaa8cc-2245-4d35-bd40-89496774779d
-  xhttp-opts:
-    host: assets.lvregina.top
-    mode: packet-up
-    path: /static/c2d9821bac0bfc60
-- client-fingerprint: firefox
-  name: 🇨🇦[www.v2nodes.com] vless-CA-1...
-  port: 2053
-  server: 66.70.179.198
-  servername: www.google.com
-  tls: true
-  type: vless
-  uuid: 54e63e71-e69e-4955-ad51-20b8dcb23587
 - name: 🇨🇦CA加拿大丨yoyapai.com\r
   password: humanity
   port: 443
@@ -156,26 +83,11 @@ proxies:
   skip-cert-verify: true
   sni: www.ignitelimit.com
   type: trojan
-- auth: ZdckBHkteo9SFxcbcz7dVPw1
-  name: 🇨🇦 加拿大 | CAN
-  password: ZdckBHkteo9SFxcbcz7dVPw1
-  port: 34433
-  ports: 20000-50000
-  server: sync.lvregina.top
-  skip-cert-verify: true
-  sni: sync.lvregina.top
-  type: hysteria2
 - cipher: rc4-md5
-  name: 🇨🇦CA-137.184.174.93-0182
+  name: shadowsocks-1827147479
   password: 14fFPrbezE3HDZzsMOr6
   port: 8080
   server: 137.184.174.93
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇨🇦CA-51.79.85.185-0225
-  password: cdBIDV42DCwnfIN
-  port: 8118
-  server: 51.79.85.185
   type: ss
 - cipher: aes-256-gcm
   name: '🇨🇦[www.v2nodes.com] ss-CA-1538... #1'
@@ -184,7 +96,7 @@ proxies:
   server: 51.222.12.127
   type: ss
 - cipher: aes-256-gcm
-  name: '🇨🇦[www.v2nodes.com] ss-CA-1546... #2'
+  name: 🇨🇦[www.v2nodes.com] ss-CA-1546...
   password: g5MeD6Ft3CWlJId
   port: 5003
   server: 51.222.155.32
@@ -196,14 +108,8 @@ proxies:
   server: 51.222.136.236
   type: ss
 - cipher: aes-256-gcm
-  name: '🇨🇦[www.v2nodes.com] ss-CA-1559... #1'
+  name: '🏳[www.v2nodes.com] ss- #8'
   password: zDNVedRFPQexG9v
   port: 445
   server: 51.222.141.125
-  type: ss
-- cipher: aes-256-gcm
-  name: 🏳[www.v2nodes.com] ss-
-  password: Y6R9pAtvxxzmGC
-  port: 5601
-  server: 51.222.155.113
   type: ss

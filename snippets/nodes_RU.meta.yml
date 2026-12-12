@@ -1,10 +1,10 @@
 proxies:
 - alterId: 0
   cipher: auto
-  name: RU 🇷🇺 | @Raydikalx | D784E0
+  name: 'RU 🇷🇺 | @Raydikalx | 47F6B6 #1'
   network: ws
   port: 443
-  server: 194.226.142.120
+  server: 2.27.54.132
   servername: renderer-stream-2-62.mirra.now
   tls: true
   type: vmess
@@ -29,8 +29,25 @@ proxies:
     headers:
       Host: ru1.meowcat.me
     path: /3d1dff6cb6b2
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: chrome
+  encryption: none
+  name: RU VLESS-45 | free-nodes
+  network: xhttp
+  port: 443
+  server: 5k7bjl.edge-assets.ru
+  servername: 5k7bjl.edge-assets.ru
+  tls: true
+  type: vless
+  uuid: 9f0831c9-913f-42b4-aa6b-fe0cd728a152
+  ws-opts:
+    headers:
+      Host: 5k7bjl.edge-assets.ru
+    path: /api/v1/4x3hls9l/sync/
 - auth: 41edb44c8e
-  name: '🇷🇺 俄罗斯 | RUS #2'
+  name: '🇷🇺 俄罗斯 | RUS #1'
   password: 41edb44c8e
   port: 11592
   server: 103.88.243.142
@@ -38,8 +55,15 @@ proxies:
   sni: srv-17e124.21freedom.net
   tls: false
   type: hysteria2
+- name: 🇷🇺242326 | ⚡️Telegram = t.me/S...
+  password: BAB6yev8LDJAh6sRhyjSsAT5eXMt_bfsZ6CAM_bHTxPhLXnZRIYIGaq3RLHA9yOceCA
+  port: 25443
+  server: hy2.u-xo.ru
+  sni: hy2.u-xo.ru
+  tls: false
+  type: hysteria2
 - cipher: chacha20-ietf-poly1305
-  name: '🇷🇺[www.v2nodes.com] ss-RU-1163... #1'
+  name: 🇷🇺[www.v2nodes.com] ss-RU-1163...
   password: VVlAff77CnAU43Aoc5j15Y
   port: 5112
   server: 90.156.203.62
