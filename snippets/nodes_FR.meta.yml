@@ -1,7 +1,7 @@
 proxies:
 - alterId: 0
   cipher: auto
-  name: 'FR 🇫🇷 | @Raydikalx | 367911 #1'
+  name: FR 🇫🇷 | @Raydikalx | 367911
   network: tcp
   port: 1270
   server: 162.19.82.57
@@ -11,7 +11,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: 'FR 🇫🇷 | @Raydikalx | 779CB4 #1'
+  name: FR 🇫🇷 | @Raydikalx | 779CB4
   network: tcp
   port: 1270
   server: 172.99.189.239
@@ -21,21 +21,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: FR 🇫🇷 | @Raydikalx | 964E22
-  network: ws
-  port: 80
-  server: 2606:4700:9c66::3c6d:65
-  servername: vmess.lbw666.dpdns.org
-  tls: false
-  type: vmess
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  ws-opts:
-    headers:
-      Host: vmess.lbw666.dpdns.org
-    path: /ws
-- alterId: 0
-  cipher: auto
-  name: '🇫🇷FR-185.16.110.212-1356 #1'
+  name: 🇫🇷FR-185.16.110.212-1356
   network: ws
   port: 8880
   server: 185.16.110.212
@@ -48,21 +34,6 @@ proxies:
     headers:
       Host: TG.WangCai2.s4.db-link02.top
     path: /dabai
-- alterId: 0
-  cipher: auto
-  name: 🇫🇷FR-91.134.8.102-1390
-  network: ws
-  port: 443
-  server: 91.134.8.102
-  servername: ''
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
-  ws-opts:
-    headers:
-      Host: serkat.org
-    path: linkvws
 - alpn:
   - h2
   client-fingerprint: chrome
@@ -76,7 +47,13 @@ proxies:
   tls: true
   type: vless
   uuid: ec1df061-d747-4624-9bc6-439ddc5fa945
-- name: '🇫🇷[www.v2nodes.com] vless-FR-1... #4'
+- name: '🇫🇷[www.v2nodes.com] vless-FR-1... #1'
+  port: 23576
+  server: 62.210.91.2
+  tls: false
+  type: vless
+  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
+- name: '🇫🇷[www.v2nodes.com] vless-FR-1... #5'
   network: ws
   port: 80
   server: ov-france1.09vpn.com
@@ -123,6 +100,14 @@ proxies:
     headers:
       Host: wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id
     path: /tr/xgIpW572ghv1vWk0aW9?ed=2560
+- name: '🇫🇷 法国 | FRA #2'
+  password: dongtaiwang.com
+  port: 36650
+  server: ip5.934618.xyz
+  skip-cert-verify: true
+  sni: ip5.934618.xyz
+  type: anytls
+  udp: true
 - cipher: aes-256-gcm
   name: '🇫🇷[www.v2nodes.com] ss-FR-1615... #4'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -141,6 +126,12 @@ proxies:
   port: 19999
   server: 167.17.64.175
   type: ss
+- cipher: aes-256-gcm
+  name: '🇫🇷[www.v2nodes.com] ss-FR-1616... #1'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 23.162.152.22
+  type: ss
 - name: FR_speednode_0007
   port: 6103
   server: 87.98.174.157
@@ -148,3 +139,17 @@ proxies:
   tls: true
   type: http
   udp: true
+- alpn:
+  - h3
+  auth-str: dongtaiwang.com
+  auth_str: dongtaiwang.com
+  down: 55
+  name: 🇫🇷 法国 | FRA 2
+  port: 36699
+  protocol: udp
+  server: 163.172.117.163
+  skip-cert-verify: true
+  sni: bing.com
+  type: hysteria
+  udp: true
+  up: 11

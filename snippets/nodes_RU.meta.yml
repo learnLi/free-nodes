@@ -1,29 +1,4 @@
 proxies:
-- alterId: 0
-  cipher: auto
-  name: RU 🇷🇺 | @Raydikalx | 945FCC
-  network: tcp
-  port: 24212
-  server: 158.160.180.165
-  servername: 158.160.180.165
-  tls: true
-  type: vmess
-  uuid: c58c1205-b308-416f-8503-c04557abf93d
-- alterId: 0
-  cipher: auto
-  name: 🇷🇺RU-45.136.244.181-2260
-  network: ws
-  port: 80
-  server: 45.136.244.181
-  servername: ''
-  skip-cert-verify: true
-  tls: false
-  type: vmess
-  uuid: a25881f3-967f-3265-bc7f-9e66857b016b
-  ws-opts:
-    headers:
-      Host: 45.136.244.181
-    path: /fr-unlimitxxx
 - alpn:
   - h2
   client-fingerprint: chrome
@@ -57,7 +32,8 @@ proxies:
     headers:
       Host: 5k7bjl.edge-assets.ru
     path: /api/v1/4x3hls9l/sync/
-- name: '🇩🇪 德国 | DEU #1'
+- auth: 0xJ5rAQVkpnQxcwec26DWh
+  name: '🇩🇪 德国 | DEU #12'
   password: 0xJ5rAQVkpnQxcwec26DWh
   port: 443
   server: 188.225.38.181
@@ -65,6 +41,7 @@ proxies:
   sni: www.godotengine.org
   tls: false
   type: hysteria2
+  udp: true
 - name: 🇷🇺12@exclavevpn
   password: 95317ccf-0184-0001-a6c9-2157338f3f94
   port: 443

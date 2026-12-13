@@ -1,12 +1,23 @@
 proxies:
-- client-fingerprint: firefox
-  name: '🇪🇪 爱沙尼亚 | EST #1'
-  port: 443
-  server: 79.182.72.1
-  servername: 4d4f0et.ee5.safetunn.shop
-  tls: true
-  type: vless
-  uuid: 63752397-93b6-4508-960e-d02af372e220
+- alterId: 0
+  cipher: auto
+  name: Global 🌐 | @Raydikalx | EE2614
+  network: tcp
+  port: 28966
+  server: iran1.danqela.ir
+  servername: ''
+  tls: false
+  type: vmess
+  uuid: 9de7119b-c407-4677-955b-2679567c72c8
+- alterId: 0
+  cipher: auto
+  name: IR 🇮🇷 | @Raydikalx | 99FBEE
+  network: tcp
+  port: 5381
+  server: dashboard.ojestore.top
+  tls: false
+  type: vmess
+  uuid: 63ad66f6-b7a6-4df0-bf15-0c82a047b7e3
 - alpn:
   - h2
   client-fingerprint: firefox

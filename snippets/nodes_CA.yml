@@ -1,7 +1,19 @@
 proxies:
 - alterId: 0
   cipher: auto
-  name: 'CA 🇨🇦 | @Raydikalx | 111EA8 #1'
+  name: CA 🇨🇦 | @Raydikalx | 00DC8D
+  network: ws
+  port: 8443
+  server: 188.114.97.6
+  servername: v2ray1.dozapp.xyz
+  tls: true
+  type: vmess
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  ws-opts:
+    path: /lMnsZUN4/
+- alterId: 0
+  cipher: auto
+  name: CA 🇨🇦 | @Raydikalx | 111EA8
   network: ws
   port: 80
   server: 188.114.96.9
@@ -14,8 +26,22 @@ proxies:
       Host: tr1-smart.adelping.com
     path: /?BIA_TELEGRAM@AZARBAYJAB1_AZARBAYJAB1_AZARBAYJAB1_AZARBAYJAB1
 - alterId: 0
+  cipher: auto
+  name: CA 🇨🇦 | @Raydikalx | 201F88
+  network: ws
+  port: 2083
+  server: 162.159.130.234
+  servername: or3.sfacg.uk
+  tls: true
+  type: vmess
+  uuid: ac251237-576f-40c8-a543-554960c958b1
+  ws-opts:
+    headers:
+      Host: or3.sfacg.uk
+    path: /or3
+- alterId: 0
   cipher: none
-  name: 'CA 🇨🇦 | @Raydikalx | 2C5302 #1'
+  name: CA 🇨🇦 | @Raydikalx | 2C5302
   network: ws
   port: 80
   server: 108.162.192.188
@@ -29,41 +55,31 @@ proxies:
     path: /vmess
 - alterId: 0
   cipher: auto
-  name: CA 🇨🇦 | @Raydikalx | 3A5499
-  network: httpupgrade
-  port: 80
-  server: bmi.ir.kolman.com.de
-  servername: mIFx6GxVvRWfROQ.1.server.marandcity.com.de.
-  tls: false
-  type: vmess
-  uuid: 9cce2b45-c226-4501-a9a1-226ed4179795
-- alterId: 0
-  cipher: auto
-  name: CA 🇨🇦 | @Raydikalx | 617AF2
+  name: CA 🇨🇦 | @Raydikalx | 2D895E
   network: ws
   port: 443
-  server: arranged-samuel-cradle-hayes.trycloudflare.com
-  servername: arranged-samuel-cradle-hayes.trycloudflare.com
+  server: 158.51.123.34
+  servername: avgobeat.org
   tls: true
   type: vmess
-  uuid: 2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea
+  uuid: ee716238-0808-4db5-a6be-145dab475114
   ws-opts:
-    headers:
-      Host: arranged-samuel-cradle-hayes.trycloudflare.com
-    path: /2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea-vm
+    path: /linkvws
 - alterId: 0
   cipher: auto
-  name: CA 🇨🇦 | @Raydikalx | 76B176
-  network: tcp
-  port: 22324
-  server: 198.57.27.190
-  servername: null
+  name: CA 🇨🇦 | @Raydikalx | 622F03
+  network: ws
+  port: 80
+  server: 51.79.102.253
+  servername: ''
   tls: false
   type: vmess
-  uuid: 04621bae-ab36-11ec-b909-0242ac120002
+  uuid: 58fe1542-5290-40ad-815a-77707a81afe5
+  ws-opts:
+    path: /IOebhLMhl1CTbFHbL95myfRX2
 - alterId: 0
   cipher: auto
-  name: 'CA 🇨🇦 | @Raydikalx | 76F99C #1'
+  name: CA 🇨🇦 | @Raydikalx | 76F99C
   network: ws
   port: 8080
   server: 23.227.38.22
@@ -76,7 +92,7 @@ proxies:
     path: 9258153a-dc97-4e39-9037-009abfc4fed0-vm
 - alterId: 0
   cipher: auto
-  name: 'CA 🇨🇦 | @Raydikalx | 795581 #1'
+  name: CA 🇨🇦 | @Raydikalx | 795581
   network: ws
   port: 2083
   server: 162.159.135.234
@@ -90,14 +106,27 @@ proxies:
     path: /or3
 - alterId: 0
   cipher: auto
-  name: NL 🇳🇱 | @Raydikalx | 70DCA9
+  name: CA 🇨🇦 | @Raydikalx | F6B67A
+  network: ws
+  port: 443
+  server: gov.uk
+  tls: true
+  type: vmess
+  uuid: 77848824-93b7-4b89-ffd0-e91afff406ce
+  ws-opts:
+    headers:
+      Host: zheshiscp.com
+    path: /77848824
+- alterId: 0
+  cipher: auto
+  name: IR 🇮🇷 | @Raydikalx | CA1D15
   network: tcp
-  port: 13668
-  server: 185.19.33.15
+  port: 1002
+  server: tun-1.veraspeed.ir
   servername: ''
   tls: false
   type: vmess
-  uuid: a1c64895-9e2d-4e78-b4b1-252050b8f2db
+  uuid: 8605b8dd-5b4c-4f2f-96c1-a01495cbc37e
 - alterId: 0
   cipher: auto
   name: 🇨🇦CA-158.51.123.34-1108
