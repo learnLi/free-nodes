@@ -1,4 +1,33 @@
 proxies:
+- alterId: 0
+  cipher: auto
+  name: TW 🇹🇼 | @Raydikalx | C124EF
+  network: ws
+  port: 443
+  server: 654168416355441.d6f54hd1j.cc
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: ecdc303d-bcbf-4129-bc02-dd67703f7081
+  ws-opts:
+    headers:
+      Host: 654168416355441.d6f54hd1j.cc
+    path: /
+- alterId: 0
+  cipher: auto
+  name: 🇹🇼TW-211.72.35.110-5200
+  network: ws
+  port: 443
+  server: 211.72.35.110
+  servername: ''
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  uuid: 541ca026-58d3-48f1-d6ef-3a05543ddcb7
+  ws-opts:
+    headers:
+      Host: ru.tzccifq.ga
+    path: /
 - name: TW TROJAN-29 | free-nodes
   network: ws
   password: 2c366360-0333-4738-9423-6d5b378e3594
@@ -17,11 +46,10 @@ proxies:
   sni: zhilegelian444.bpca2026.top
   type: trojan
   udp: true
-- name: '🇹🇼 🇨🇳 台湾 | TWN #1'
+- name: 🇹🇼[www.v2nodes.com] trojan-TW-...
   password: 13ad57a3-0db2-417d-9da3-85c6842c2534
   port: 27150
   server: f01.fzvip1.com
   skip-cert-verify: true
   sni: www.biliimg.com
   type: trojan
-  udp: true

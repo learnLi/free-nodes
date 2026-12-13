@@ -1,43 +1,103 @@
 proxies:
 - alterId: 0
   cipher: auto
-  name: 'CA 🇨🇦 | @Raydikalx | 5CD3EB #1'
+  name: 'CA 🇨🇦 | @Raydikalx | 111EA8 #1'
   network: ws
-  port: 8443
-  server: 162.159.140.245
-  servername: v2ray1.dozapp.xyz
-  tls: true
+  port: 80
+  server: 188.114.96.9
+  servername: ''
+  tls: false
   type: vmess
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  uuid: 43dcdce1-3cea-4193-bc8d-90b92071d779
   ws-opts:
     headers:
-      Host: v2ray1.dozapp.xyz
-    path: /lMnsZUN4/
+      Host: tr1-smart.adelping.com
+    path: /?BIA_TELEGRAM@AZARBAYJAB1_AZARBAYJAB1_AZARBAYJAB1_AZARBAYJAB1
+- alterId: 0
+  cipher: none
+  name: 'CA 🇨🇦 | @Raydikalx | 2C5302 #1'
+  network: ws
+  port: 80
+  server: 108.162.192.188
+  servername: ''
+  tls: false
+  type: vmess
+  uuid: 2ac4e269-1576-4f41-8c0d-6242e3c5fd8c
+  ws-opts:
+    headers:
+      Host: 1270.0.1.dl3.烏克爾拯救聖誕老人電影.yркельпасаетcанту.фильм.urkel.烏克爾救援.wonkacapitano.buzz.
+    path: /vmess
 - alterId: 0
   cipher: auto
-  name: CA 🇨🇦 | @Raydikalx | B481A3
+  name: CA 🇨🇦 | @Raydikalx | 3A5499
   network: httpupgrade
   port: 80
   server: bmi.ir.kolman.com.de
-  servername: pdscwWrWqbLv.6.server.marandcity.com.de.
+  servername: mIFx6GxVvRWfROQ.1.server.marandcity.com.de.
   tls: false
   type: vmess
-  uuid: fbdb6334-3f17-484f-8c78-1218423727d5
+  uuid: 9cce2b45-c226-4501-a9a1-226ed4179795
 - alterId: 0
   cipher: auto
-  name: 🇨🇦CA-134.195.198.92-0733
+  name: CA 🇨🇦 | @Raydikalx | 617AF2
   network: ws
   port: 443
-  server: 134.195.198.92
-  servername: ''
-  skip-cert-verify: true
+  server: arranged-samuel-cradle-hayes.trycloudflare.com
+  servername: arranged-samuel-cradle-hayes.trycloudflare.com
   tls: true
   type: vmess
-  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+  uuid: 2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea
   ws-opts:
     headers:
-      Host: 134.195.198.92
-    path: linkvws
+      Host: arranged-samuel-cradle-hayes.trycloudflare.com
+    path: /2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea-vm
+- alterId: 0
+  cipher: auto
+  name: CA 🇨🇦 | @Raydikalx | 76B176
+  network: tcp
+  port: 22324
+  server: 198.57.27.190
+  servername: null
+  tls: false
+  type: vmess
+  uuid: 04621bae-ab36-11ec-b909-0242ac120002
+- alterId: 0
+  cipher: auto
+  name: 'CA 🇨🇦 | @Raydikalx | 76F99C #1'
+  network: ws
+  port: 8080
+  server: 23.227.38.22
+  tls: false
+  type: vmess
+  uuid: 9258153a-dc97-4e39-9037-009abfc4fed0
+  ws-opts:
+    headers:
+      Host: per-essex-patterns-bowling.trycloudflare.com
+    path: 9258153a-dc97-4e39-9037-009abfc4fed0-vm
+- alterId: 0
+  cipher: auto
+  name: 'CA 🇨🇦 | @Raydikalx | 795581 #1'
+  network: ws
+  port: 2083
+  server: 162.159.135.234
+  servername: or3.sfacg.uk
+  tls: true
+  type: vmess
+  uuid: ac251237-576f-40c8-a543-554960c958b1
+  ws-opts:
+    headers:
+      Host: or3.sfacg.uk
+    path: /or3
+- alterId: 0
+  cipher: auto
+  name: NL 🇳🇱 | @Raydikalx | 70DCA9
+  network: tcp
+  port: 13668
+  server: 185.19.33.15
+  servername: ''
+  tls: false
+  type: vmess
+  uuid: a1c64895-9e2d-4e78-b4b1-252050b8f2db
 - alterId: 0
   cipher: auto
   name: 🇨🇦CA-158.51.123.34-1108
@@ -53,14 +113,6 @@ proxies:
     headers:
       Host: avgobeat.org
     path: /linkvws
-- name: '🇨🇦 加拿大 | CAN #1'
-  password: 13ad57a3-0db2-417d-9da3-85c6842c2534
-  port: 27300
-  server: f01.fzvip1.com
-  skip-cert-verify: true
-  sni: www.biliimg.com
-  type: trojan
-  udp: true
 - name: 🇨🇦CA加拿大丨yoyapai.com\r
   password: humanity
   port: 443
@@ -75,11 +127,24 @@ proxies:
   skip-cert-verify: true
   sni: www.ignitelimit.com
   type: trojan
+- name: 🇨🇦[www.v2nodes.com] trojan-CA-...
+  password: 13ad57a3-0db2-417d-9da3-85c6842c2534
+  port: 27300
+  server: f01.fzvip1.com
+  skip-cert-verify: true
+  sni: www.biliimg.com
+  type: trojan
 - cipher: rc4-md5
-  name: shadowsocks-1827147479
+  name: 🇨🇦CA-137.184.174.93-0150
   password: 14fFPrbezE3HDZzsMOr6
   port: 8080
   server: 137.184.174.93
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇨🇦CA-51.79.85.185-0262
+  password: cdBIDV42DCwnfIN
+  port: 8118
+  server: 51.79.85.185
   type: ss
 - cipher: aes-256-gcm
   name: '🇨🇦[www.v2nodes.com] ss-CA-1538... #1'
@@ -88,20 +153,14 @@ proxies:
   server: 51.222.12.127
   type: ss
 - cipher: aes-256-gcm
-  name: 🇨🇦[www.v2nodes.com] ss-CA-1546...
-  password: g5MeD6Ft3CWlJId
-  port: 5003
-  server: 51.222.155.32
+  name: '🇨🇦[www.v2nodes.com] ss-CA-1546... #1'
+  password: Y6R9pAtvxxzmGC
+  port: 5601
+  server: 51.222.155.113
   type: ss
 - cipher: aes-256-gcm
   name: '🇨🇦[www.v2nodes.com] ss-CA-1557... #1'
   password: kDWvXYZoTBcGkC4
   port: 8882
   server: 51.222.136.236
-  type: ss
-- cipher: aes-256-gcm
-  name: '🏳[www.v2nodes.com] ss- #8'
-  password: zDNVedRFPQexG9v
-  port: 445
-  server: 51.222.141.125
   type: ss

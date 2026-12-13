@@ -1,18 +1,12 @@
 proxies:
-- alterId: 0
-  cipher: auto
-  name: DK 🇩🇰 | @Raydikalx | A3EE26
-  network: ws
+- client-fingerprint: firefox
+  name: '🇪🇪 爱沙尼亚 | EST #1'
   port: 443
-  server: 193.180.208.234
-  servername: renderer-stream-2-62.mirra.now
+  server: 79.182.72.1
+  servername: 4d4f0et.ee5.safetunn.shop
   tls: true
-  type: vmess
-  uuid: db50a20e-7ff5-4e70-948f-17cc9ca7c154
-  ws-opts:
-    headers:
-      Host: renderer-stream-2-62.mirra.now
-    path: /api/v1/gpu-stream/socket
+  type: vless
+  uuid: 63752397-93b6-4508-960e-d02af372e220
 - alpn:
   - h2
   client-fingerprint: firefox
