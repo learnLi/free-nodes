@@ -1,18 +1,6 @@
 proxies:
 - alterId: 0
   cipher: auto
-  name: CA 🇨🇦 | @Raydikalx | 00DC8D
-  network: ws
-  port: 8443
-  server: 188.114.97.6
-  servername: v2ray1.dozapp.xyz
-  tls: true
-  type: vmess
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  ws-opts:
-    path: /lMnsZUN4/
-- alterId: 0
-  cipher: auto
   name: CA 🇨🇦 | @Raydikalx | 1377C3
   network: ws
   port: 2083
@@ -27,50 +15,21 @@ proxies:
     path: /or3
 - alterId: 0
   cipher: auto
-  name: CA 🇨🇦 | @Raydikalx | 201F88
+  name: CA 🇨🇦 | @Raydikalx | 706AD6
   network: ws
-  port: 2083
-  server: 162.159.130.234
-  servername: or3.sfacg.uk
-  tls: true
+  port: 2086
+  server: 172.64.175.88
+  skip-cert-verify: true
+  tls: false
   type: vmess
-  uuid: ac251237-576f-40c8-a543-554960c958b1
-  ws-opts:
-    headers:
-      Host: or3.sfacg.uk
-    path: /or3
+  uuid: e9e3cc13-db48-4cc1-8c24-7626439a5339
+  ws-opts: {}
 - alterId: 0
   cipher: auto
-  name: CA 🇨🇦 | @Raydikalx | 2D895E
-  network: ws
-  port: 443
-  server: 158.51.123.34
-  servername: avgobeat.org
-  tls: true
-  type: vmess
-  uuid: ee716238-0808-4db5-a6be-145dab475114
-  ws-opts:
-    path: /linkvws
-- alterId: 0
-  cipher: auto
-  name: CA 🇨🇦 | @Raydikalx | 617AF2
-  network: ws
-  port: 443
-  server: arranged-samuel-cradle-hayes.trycloudflare.com
-  servername: arranged-samuel-cradle-hayes.trycloudflare.com
-  tls: true
-  type: vmess
-  uuid: 2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea
-  ws-opts:
-    headers:
-      Host: arranged-samuel-cradle-hayes.trycloudflare.com
-    path: /2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea-vm
-- alterId: 0
-  cipher: auto
-  name: CA 🇨🇦 | @Raydikalx | 622F03
+  name: CA 🇨🇦 | @Raydikalx | 78575D
   network: ws
   port: 80
-  server: 51.79.102.253
+  server: 15.235.41.200
   servername: ''
   tls: false
   type: vmess
@@ -79,60 +38,29 @@ proxies:
     path: /IOebhLMhl1CTbFHbL95myfRX2
 - alterId: 0
   cipher: auto
-  name: CA 🇨🇦 | @Raydikalx | 68442F
-  network: ws
-  port: 443
-  server: n1761214915.mv7wh.tech
-  servername: n1761214915.mv7wh.tech
-  skip-cert-verify: true
-  tls: true
+  name: CA 🇨🇦 | @Raydikalx | A6C726
+  network: httpupgrade
+  port: 80
+  server: bmi2.kolman.com.de
+  servername: ''
+  tls: false
   type: vmess
-  uuid: 1f2daf43-ff90-4df9-9276-dfb8486d72bc
-  ws-opts:
-    headers:
-      Host: n1761214915.mv7wh.tech
-    path: /
+  uuid: a564987a-380a-4c21-a462-a011863ca9be
 - alterId: 0
   cipher: auto
-  name: CA 🇨🇦 | @Raydikalx | 69DFE1
+  name: 🇨🇦CA-134.195.198.92-0755
   network: ws
   port: 443
-  server: aidrivercat.org
+  server: 134.195.198.92
   servername: ''
+  skip-cert-verify: true
   tls: true
   type: vmess
   uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
   ws-opts:
-    path: /linkvws
-- alterId: 0
-  cipher: auto
-  name: CA 🇨🇦 | @Raydikalx | B4CB6D
-  network: httpupgrade
-  port: 80
-  server: bmi2.kolman.com.de
-  servername: zeo6-lylp.uti.realoslo-norg.maniyadg7shard.ir.
-  tls: false
-  type: vmess
-  uuid: 97c2738c-427e-4eaa-ade4-b18c7c3bd9df
-- alterId: 0
-  cipher: auto
-  name: Global 🌐 | @Raydikalx | CA665C
-  network: tcp
-  port: 39998
-  server: tw-tb-b.zc20200426.club
-  tls: true
-  type: vmess
-  uuid: 67c50f6a-816d-3555-89b4-19dd29608f8b
-- alterId: 0
-  cipher: auto
-  name: IR 🇮🇷 | @Raydikalx | 2E7CA9
-  network: tcp
-  port: 1070
-  server: nlp1.hupcloud.com
-  servername: ''
-  tls: false
-  type: vmess
-  uuid: da410df7-cde1-415c-a46e-87637e9748f9
+    headers:
+      Host: 134.195.198.92
+    path: linkvws
 - name: 🇨🇦CA加拿大丨yoyapai.com\r
   password: humanity
   port: 443
@@ -169,6 +97,12 @@ proxies:
   sni: www.biliimg.com
   type: trojan
 - cipher: aes-256-gcm
+  name: 🇨🇦CA-51.79.85.185-0268
+  password: cdBIDV42DCwnfIN
+  port: 8118
+  server: 51.79.85.185
+  type: ss
+- cipher: aes-256-gcm
   name: '🇨🇦[www.v2nodes.com] ss-CA-1538... #1'
   password: zDNVedRFPQexG9v
   port: 445
@@ -188,7 +122,7 @@ proxies:
   type: ss
 - cipher: aes-256-gcm
   name: '🇨🇦[www.v2nodes.com] ss-CA-1559... #1'
-  password: cdBIDV42DCwnfIN
-  port: 8118
-  server: 51.79.85.185
+  password: zDNVedRFPQexG9v
+  port: 445
+  server: 51.222.141.125
   type: ss

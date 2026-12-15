@@ -1,24 +1,12 @@
 proxies:
-- alterId: 0
-  cipher: auto
-  name: NL 🇳🇱 | @Raydikalx | 7D1EEB
-  network: tcp
-  port: 21898
-  server: 185.19.33.102
-  servername: ''
-  tls: false
-  type: vmess
-  uuid: 8f3742cf-2a65-416f-824b-5b34ed79edf6
-- alterId: 0
-  cipher: auto
-  name: TR 🇹🇷 | @Raydikalx | 8549EE
-  network: tcp
-  port: 5384
-  server: dashboard.afrastore.top
-  servername: ''
-  tls: false
-  type: vmess
-  uuid: 63a01857-93c1-490b-95f5-991bd79116c5
+- client-fingerprint: firefox
+  name: '🇪🇪 爱沙尼亚 | EST #1'
+  port: 443
+  server: 153.56.229.81
+  servername: 4d4f0et.ee5.safetunn.shop
+  tls: true
+  type: vless
+  uuid: 63752397-93b6-4508-960e-d02af372e220
 - alpn:
   - h2
   client-fingerprint: firefox
