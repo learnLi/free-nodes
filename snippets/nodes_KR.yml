@@ -1,20 +1,18 @@
 proxies:
-- name: 韩国2|@ripaojiedian
-  network: tcp
-  password: 90872b72-de10-4bd8-8a24-d7e69ed4c073
-  port: 27190
-  server: f01.fzvip1.com
-  skip-cert-verify: true
-  sni: www.biliimg.com
-  type: trojan
-  udp: true
-- name: '🇰🇷[www.v2nodes.com] trojan-KR-... #1'
+- name: 🇰🇷[www.v2nodes.com] trojan-KR-...
   password: 13ad57a3-0db2-417d-9da3-85c6842c2534
   port: 27190
   server: f01.fzvip1.com
   skip-cert-verify: true
   sni: www.biliimg.com
   type: trojan
+- cipher: chacha20-ietf-poly1305
+  name: '🇰🇷 韩国 | KOR #1'
+  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  port: 8443
+  server: 43.201.49.181
+  type: ss
+  udp: true
 - cipher: chacha20-ietf-poly1305
   name: '🇰🇷[www.v2nodes.com] ss-KR-1126... #1'
   password: '!!str 12242'

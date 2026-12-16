@@ -1,17 +1,17 @@
 proxies:
 - alterId: 0
   cipher: auto
-  name: GB 🇬🇧 | @Raydikalx | 453049
+  name: GB 🇬🇧 | @Raydikalx | B7BB1E
   network: tcp
-  port: 1125
-  server: niroo.kiavoosh.online
+  port: 8080
+  server: 212.74.39.64
   servername: ''
   tls: false
   type: vmess
-  uuid: 78c8ab17-814e-4c10-a642-f616c9be979d
+  uuid: 446e349f-9007-4d3a-9e0d-2456e128cfab
 - alterId: 0
   cipher: auto
-  name: 🇬🇧GB-83.147.19.242-1787
+  name: 🇬🇧GB-83.147.19.242-0222
   network: ws
   port: 8448
   server: 83.147.19.242
@@ -23,184 +23,189 @@ proxies:
   ws-opts:
     headers:
       Host: google.com
-    path: /xray/vmess
-- name: '🇬🇧[www.v2nodes.com] vless-GB-1... #3'
+    path: /
+- name: '🇬🇧[www.v2nodes.com] vless-GB-1... #5'
   port: 4443
   server: 57.129.131.200
   tls: false
   type: vless
   uuid: d300b913-0df9-47f9-a3eb-fec6bb879872
-- name: '🇬🇧[www.v2nodes.com] vless-GB-1... #5'
+- name: '🇬🇧[www.v2nodes.com] vless-GB-1... #7'
   port: 8443
   server: node-uk.connectsuite.org
   servername: node-uk.connectsuite.org
   tls: true
   type: vless
   uuid: c08f0056-7a6d-4931-813b-aaa3cdd00aed
-- cipher: rc4-md5
-  name: 🇬🇧GB-146.70.61.37-0288
-  password: 14fFPrbezE3HDZzsMOr6
-  port: 8080
-  server: 146.70.61.37
-  type: ss
+- alpn:
+  - http/1.1
+  client-fingerprint: android
+  name: '🇬🇧[www.v2nodes.com] vless-GB-1... #8'
+  network: xhttp
+  port: 443
+  server: b3.j-7.de5.net
+  servername: b3.j-7.de5.net
+  tls: true
+  type: vless
+  uuid: 67228734-b4a5-4cf2-993a-d8f4b2d2fff4
 - cipher: chacha20-ietf-poly1305
-  name: 🇬🇧GB-82.38.31.176-0242
+  name: 🇬🇧GB-82.38.31.176-0240
   password: k1dBOmOB4oqi7Ump37a1bQ
   port: 8080
   server: 82.38.31.176
   type: ss
 - cipher: chacha20-ietf-poly1305
-  name: 🇬🇧GB-82.38.31.179-0189
+  name: 🇬🇧GB-82.38.31.179-0184
   password: k1dBOmOB4oqi7Ump37a1bQ
   port: 8080
   server: 82.38.31.179
   type: ss
 - cipher: chacha20-ietf-poly1305
-  name: 🇬🇧GB-82.38.31.180-0181
+  name: 🇬🇧GB-82.38.31.180-0138
   password: k1dBOmOB4oqi7Ump37a1bQ
   port: 8080
   server: 82.38.31.180
   type: ss
 - cipher: chacha20-ietf-poly1305
-  name: 🇬🇧GB-82.38.31.184-0195
+  name: 🇬🇧GB-82.38.31.184-0192
   password: k1dBOmOB4oqi7Ump37a1bQ
   port: 8080
   server: 82.38.31.184
   type: ss
 - cipher: chacha20-ietf-poly1305
-  name: 🇬🇧GB-82.38.31.187-0173
+  name: 🇬🇧GB-82.38.31.187-0153
   password: k1dBOmOB4oqi7Ump37a1bQ
   port: 8080
   server: 82.38.31.187
   type: ss
 - cipher: chacha20-ietf-poly1305
-  name: 🇬🇧GB-82.38.31.189-0149
+  name: 🇬🇧GB-82.38.31.189-0165
   password: k1dBOmOB4oqi7Ump37a1bQ
   port: 8080
   server: 82.38.31.189
   type: ss
 - cipher: chacha20-ietf-poly1305
-  name: 🇬🇧GB-82.38.31.190-0174
+  name: 🇬🇧GB-82.38.31.190-0143
   password: k1dBOmOB4oqi7Ump37a1bQ
   port: 8080
   server: 82.38.31.190
   type: ss
 - cipher: chacha20-ietf-poly1305
-  name: 🇬🇧GB-82.38.31.191-0142
+  name: 🇬🇧GB-82.38.31.191-0161
   password: k1dBOmOB4oqi7Ump37a1bQ
   port: 8080
   server: 82.38.31.191
   type: ss
 - cipher: chacha20-ietf-poly1305
-  name: 🇬🇧GB-82.38.31.192-0157
+  name: 🇬🇧GB-82.38.31.192-0142
   password: k1dBOmOB4oqi7Ump37a1bQ
   port: 8080
   server: 82.38.31.192
   type: ss
 - cipher: chacha20-ietf-poly1305
-  name: 🇬🇧GB-82.38.31.193-0164
+  name: 🇬🇧GB-82.38.31.193-0135
   password: k1dBOmOB4oqi7Ump37a1bQ
   port: 8080
   server: 82.38.31.193
   type: ss
 - cipher: chacha20-ietf-poly1305
-  name: 🇬🇧GB-82.38.31.199-0241
+  name: 🇬🇧GB-82.38.31.194-0152
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  port: 8080
+  server: 82.38.31.194
+  type: ss
+- cipher: chacha20-ietf-poly1305
+  name: 🇬🇧GB-82.38.31.199-0263
   password: k1dBOmOB4oqi7Ump37a1bQ
   port: 8080
   server: 82.38.31.199
   type: ss
 - cipher: chacha20-ietf-poly1305
-  name: 🇬🇧GB-82.38.31.202-0163
+  name: 🇬🇧GB-82.38.31.202-0148
   password: k1dBOmOB4oqi7Ump37a1bQ
   port: 8080
   server: 82.38.31.202
   type: ss
 - cipher: chacha20-ietf-poly1305
-  name: 🇬🇧GB-82.38.31.205-0153
+  name: 🇬🇧GB-82.38.31.205-0149
   password: k1dBOmOB4oqi7Ump37a1bQ
   port: 8080
   server: 82.38.31.205
   type: ss
 - cipher: chacha20-ietf-poly1305
-  name: 🇬🇧GB-82.38.31.206-0139
+  name: 🇬🇧GB-82.38.31.206-0136
   password: k1dBOmOB4oqi7Ump37a1bQ
   port: 8080
   server: 82.38.31.206
   type: ss
 - cipher: chacha20-ietf-poly1305
-  name: 🇬🇧GB-82.38.31.208-0158
+  name: 🇬🇧GB-82.38.31.208-0130
   password: k1dBOmOB4oqi7Ump37a1bQ
   port: 8080
   server: 82.38.31.208
   type: ss
 - cipher: chacha20-ietf-poly1305
-  name: 🇬🇧GB-82.38.31.210-0179
+  name: 🇬🇧GB-82.38.31.210-0137
   password: k1dBOmOB4oqi7Ump37a1bQ
   port: 8080
   server: 82.38.31.210
   type: ss
 - cipher: chacha20-ietf-poly1305
-  name: 🇬🇧GB-82.38.31.212-0159
+  name: 🇬🇧GB-82.38.31.212-0160
   password: k1dBOmOB4oqi7Ump37a1bQ
   port: 8080
   server: 82.38.31.212
   type: ss
 - cipher: chacha20-ietf-poly1305
-  name: 🇬🇧GB-82.38.31.214-0150
+  name: 🇬🇧GB-82.38.31.214-0146
   password: k1dBOmOB4oqi7Ump37a1bQ
   port: 8080
   server: 82.38.31.214
   type: ss
 - cipher: chacha20-ietf-poly1305
-  name: 🇬🇧GB-82.38.31.217-0282
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  port: 8080
-  server: 82.38.31.217
-  type: ss
-- cipher: chacha20-ietf-poly1305
-  name: 🇬🇧GB-82.38.31.218-0252
+  name: 🇬🇧GB-82.38.31.218-0264
   password: k1dBOmOB4oqi7Ump37a1bQ
   port: 8080
   server: 82.38.31.218
   type: ss
 - cipher: chacha20-ietf-poly1305
-  name: 🇬🇧GB-82.38.31.219-0250
+  name: 🇬🇧GB-82.38.31.219-0254
   password: k1dBOmOB4oqi7Ump37a1bQ
   port: 8080
   server: 82.38.31.219
   type: ss
 - cipher: chacha20-ietf-poly1305
-  name: 🇬🇧GB-82.38.31.47-0222
+  name: 🇬🇧GB-82.38.31.47-0218
   password: oZIoA69Q8yhcQV8ka3Pa3A
   port: 8080
   server: 82.38.31.47
   type: ss
 - cipher: chacha20-ietf-poly1305
-  name: 🇬🇧GB-82.38.31.48-0220
+  name: 🇬🇧GB-82.38.31.48-0217
   password: oZIoA69Q8yhcQV8ka3Pa3A
   port: 8080
   server: 82.38.31.48
   type: ss
 - cipher: chacha20-ietf-poly1305
-  name: 🇬🇧GB-82.38.31.49-0217
+  name: 🇬🇧GB-82.38.31.49-0225
   password: oZIoA69Q8yhcQV8ka3Pa3A
   port: 8080
   server: 82.38.31.49
   type: ss
 - cipher: chacha20-ietf-poly1305
-  name: 🇬🇧GB-82.38.31.61-0223
+  name: 🇬🇧GB-82.38.31.61-0221
   password: oZIoA69Q8yhcQV8ka3Pa3A
   port: 8080
   server: 82.38.31.61
   type: ss
 - cipher: chacha20-ietf-poly1305
-  name: 🇬🇧GB-82.38.31.62-0226
+  name: 🇬🇧GB-82.38.31.62-0223
   password: oZIoA69Q8yhcQV8ka3Pa3A
   port: 8080
   server: 82.38.31.62
   type: ss
 - cipher: chacha20-ietf-poly1305
-  name: 🇬🇧GB-82.38.31.66-0224
+  name: 🇬🇧GB-82.38.31.66-0226
   password: oZIoA69Q8yhcQV8ka3Pa3A
   port: 8080
   server: 82.38.31.66
@@ -210,6 +215,18 @@ proxies:
   password: RexnBgU7EV5ADxG
   port: 7001
   server: 94.156.250.148
+  type: ss
+- cipher: aes-256-gcm
+  name: '🇬🇧[www.v2nodes.com] ss-GB-1602... #1'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 185.176.206.9
+  type: ss
+- cipher: aes-256-gcm
+  name: '🇬🇧[www.v2nodes.com] ss-GB-1615... #2'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 142.202.51.22
   type: ss
 - cipher: aes-256-gcm
   name: '🇬🇧[www.v2nodes.com] ss-GB-1615... #3'
@@ -230,10 +247,10 @@ proxies:
   server: 66.163.117.245
   type: ss
 - cipher: aes-128-gcm
-  name: '🇬🇧[www.v2nodes.com] ss-GB-7957... #1'
+  name: '🇬🇧[www.v2nodes.com] ss-GB-7957... #2'
   password: shadowsocks
   port: 443
-  server: 141.98.101.182
+  server: 141.98.101.179
   type: ss
 - cipher: aes-128-gcm
   name: '🇬🇧[www.v2nodes.com] ss-GB-8004... #1'
@@ -242,16 +259,16 @@ proxies:
   server: 141.98.101.178
   type: ss
 - cipher: aes-128-gcm
-  name: '🇬🇧[www.v2nodes.com] ss-GB-9184... #1'
+  name: '🏳[www.v2nodes.com] ss- #14'
   password: shadowsocks
   port: 443
   server: 141.98.101.181
   type: ss
-- cipher: aes-256-gcm
+- cipher: aes-128-gcm
   name: '🏳[www.v2nodes.com] ss- #15'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 198.244.201.129
+  password: shadowsocks
+  port: 443
+  server: 141.98.101.182
   type: ss
 - name: GB_speednode_0008
   port: 443
