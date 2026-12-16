@@ -1,76 +1,126 @@
 proxies:
 - alterId: 0
   cipher: auto
-  name: DE 🇩🇪 | @Raydikalx | 3528E8
+  name: DE 🇩🇪 | @Raydikalx | 12BC09
   network: tcp
-  port: 443
-  server: ca-v2ray.ipracevpn.com
-  tls: true
-  type: vmess
-  uuid: 1b3d460b-91cc-46f9-909d-73823128ee0a
-- alterId: 0
-  cipher: auto
-  name: DE 🇩🇪 | @Raydikalx | 4421B8
-  network: ws
-  port: 16622
-  server: planb.mojcn.com.linuxlh.xin
+  port: 17662
+  server: 77.90.11.178
+  servername: ''
   tls: false
   type: vmess
-  uuid: 5b874a21-93b4-4fd5-9e11-b3cc30c9abdf
+  uuid: eafa523f-3472-4efc-f1c5-6ce25b3910a9
+- alterId: 0
+  cipher: auto
+  name: DE 🇩🇪 | @Raydikalx | 1ACE51
+  network: tcp
+  port: 1003
+  server: 3.123.35.248
+  servername: ''
+  tls: false
+  type: vmess
+  uuid: 4efe666f-4e83-4faf-ae64-2ac4a1130747
+- alterId: 0
+  cipher: auto
+  name: DE 🇩🇪 | @Raydikalx | 261A36
+  network: httpupgrade
+  port: 2083
+  server: sub.panelingteam.info
+  servername: sha.panelingteam.info
+  tls: true
+  type: vmess
+  uuid: ae5e23e0-478f-4f05-9ec3-226057c10d59
+- alterId: 0
+  cipher: auto
+  name: DE 🇩🇪 | @Raydikalx | 2EDE11
+  network: ws
+  port: 443
+  server: 85.215.41.19
+  servername: renderer-stream-2-62.mirra.now
+  tls: true
+  type: vmess
+  uuid: db50a20e-7ff5-4e70-948f-17cc9ca7c154
   ws-opts:
     headers:
-      Host: 73226094b12c74c4f4e0d0220d300108.mobgslb.tbcache.com
+      Host: renderer-stream-2-62.mirra.now
+    path: /api/v1/gpu-stream/socket
+- alterId: 0
+  cipher: auto
+  name: DE 🇩🇪 | @Raydikalx | 3D47EC
+  network: ws
+  port: 16618
+  server: 162.19.192.89
+  tls: false
+  type: vmess
+  uuid: 904f0569-8695-466f-97cf-0de2face1b46
+  ws-opts:
+    headers:
+      Host: f9309cc88637c26f552a1a64fb311cae.mobgslb.tbcache.com
     path: /
 - alterId: 0
   cipher: auto
-  name: DE 🇩🇪 | @Raydikalx | 44FBCF
-  network: tcp
-  port: 16513
-  server: ::ffff:3981:3258
-  servername: ''
+  name: DE 🇩🇪 | @Raydikalx | 3F7A22
+  network: ws
+  port: 20772
+  server: 31.59.58.232
   tls: false
   type: vmess
-  uuid: 5f77f446-6b97-4f39-b9b1-af353e3c4d50
+  uuid: d69007f9-b038-4156-d27f-f81f18094ecf
+  ws-opts:
+    path: /ray
 - alterId: 0
   cipher: auto
-  name: DE 🇩🇪 | @Raydikalx | 5F678E
-  network: httpupgrade
-  port: 443
-  server: 193.148.253.210
-  servername: 193.148.253.210
+  name: DE 🇩🇪 | @Raydikalx | 4C31D4
+  network: tcp
+  port: 1270
+  server: 193.108.117.61
+  servername: xmfhlpy.com
   tls: true
   type: vmess
-  uuid: 47e3cf7b-c95c-4997-9003-4c7347c5737a
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: DE 🇩🇪 | @Raydikalx | 76271E
+  name: DE 🇩🇪 | @Raydikalx | 4C38FC
   network: tcp
-  port: 64852
-  server: gerdi-1.povrak.ir
+  port: 2083
+  server: ovhpok.goalir.co.uk
   servername: ''
   tls: false
   type: vmess
-  uuid: e98033da-3f98-47ae-9922-e82814b8e3cc
+  uuid: ff453627-5e7b-4943-8279-fc5f34bd3927
 - alterId: 0
   cipher: auto
-  name: DE 🇩🇪 | @Raydikalx | B45A68
-  network: tcp
-  port: 33537
-  server: germn1.povrak.ir
+  name: DE 🇩🇪 | @Raydikalx | 7704BF
+  network: httpupgrade
+  port: 5060
+  server: 169.40.32.48
   servername: ''
   tls: false
   type: vmess
-  uuid: 9371d6ef-97a4-47f3-bfa2-ce10bc50436a
+  uuid: f54e93d1-cd8e-434f-8122-4887e62c97f5
 - alterId: 0
   cipher: auto
-  name: DE 🇩🇪 | @Raydikalx | BD565D
+  name: DE 🇩🇪 | @Raydikalx | AA7F16
   network: tcp
-  port: 443
-  server: tst00.paydar.site
+  port: 3667
+  server: ttr2.dfsah.org
   servername: ''
   tls: false
   type: vmess
-  uuid: 8f48fcdb-66d8-4966-a185-04dd6c95041c
+  uuid: 7fce633b-3ef1-4f2e-9db1-b704bd4e0526
+- alterId: 0
+  cipher: auto
+  name: DE 🇩🇪 | @Raydikalx | C40C3E
+  network: ws
+  port: 16632
+  server: t.cnmjcn.cyou
+  servername: ''
+  tls: false
+  type: vmess
+  uuid: 522bf832-cb94-4588-bb4e-a578d1f72603
+  ws-opts:
+    headers:
+      Host: bc35dd8f9bb478fdf27856815a6d1dc8.mobgslb.tbcache.com
+    path: /
 - alterId: 0
   cipher: auto
   name: DE 🇩🇪 | @Raydikalx | C43E68
@@ -86,41 +136,117 @@ proxies:
     path: /
 - alterId: 0
   cipher: auto
-  name: DE 🇩🇪 | @Raydikalx | C631A4
-  network: tcp
-  port: 2053
-  server: de.connfull.org
-  servername: ''
-  tls: true
+  name: DE 🇩🇪 | @Raydikalx | CDC871
+  network: ws
+  port: 16641
+  server: planb.mojcn.com
+  tls: false
   type: vmess
-  uuid: 64f18876-ce22-4172-a596-d8c1be125e78
+  uuid: 9d5c15a3-166c-4d65-8a0b-d7a7a7c8863a
+  ws-opts:
+    headers:
+      Host: 7d56482dc5251e2efaca623dcbc64e3d.mobgslb.tbcache.com
+    path: /
 - alterId: 0
   cipher: auto
-  name: DE 🇩🇪 | @Raydikalx | D95277
+  name: DE 🇩🇪 | @Raydikalx | DE7514
+  network: ws
+  port: 16632
+  server: planb.mojcn.com.linuxlh.xin
+  tls: false
+  type: vmess
+  uuid: 8ed52c4d-1fe1-4c08-b46f-ca8eb2729cb9
+  ws-opts:
+    headers:
+      Host: f406e32143bc023a8819a6335733f851.mobgslb.tbcache.com
+    path: /
+- alterId: 0
+  cipher: auto
+  name: DE 🇩🇪 | @Raydikalx | ED7B49
+  network: ws
+  port: 16632
+  server: t.cnmjcn.cyou
+  tls: false
+  type: vmess
+  uuid: 56a511bd-f207-48f4-be5b-4652afe178a4
+  ws-opts:
+    headers:
+      Host: 686a7558df571afb1408b0e77ae4f687.mobgslb.tbcache.com
+    path: /
+- alterId: 0
+  cipher: auto
+  name: FI 🇫🇮 | @Raydikalx | ADE185
   network: tcp
-  port: 30553
-  server: 109.70.74.113
+  port: 56755
+  server: FiNl1-ReAlIy.12l.iR
   servername: ''
   tls: false
   type: vmess
-  uuid: 6b5025b5-66cd-4f91-9a28-936785b426e0
+  uuid: 199951ee-5936-43f7-b183-273295263314
 - alterId: 0
   cipher: auto
-  name: IR 🇮🇷 | @Raydikalx | 5E81DE
+  name: 未知41
   network: tcp
-  port: 30462
-  server: sr-vip2.arwandping.com
+  port: 56696
+  server: 109.70.74.202
   servername: ''
   tls: false
   type: vmess
-  uuid: 8ea6dce0-db31-4752-b210-3fb6079b18df
+  uuid: 164de7f3-0943-4d91-8941-f315c923644d
 - alterId: 0
   cipher: auto
-  name: vmess-2074696751
+  name: '🇩🇪 德国 | DEU #10'
   network: tcp
   port: 1270
-  server: 193.108.117.61
+  server: 152.233.20.225
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '🇩🇪 德国 | DEU #11'
+  network: tcp
+  port: 1270
+  server: 79.127.141.119
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '🇩🇪 德国 | DEU #5'
+  network: tcp
+  port: 1270
+  server: 82.153.62.35
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇩🇪 德国 | DEU 2
+  port: 1270
+  server: 82.153.62.35
   servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇩🇪 德国 | DEU 5
+  port: 1270
+  server: 152.233.20.225
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇩🇪 德国 | DEU 6
+  port: 1270
+  server: 79.127.141.119
+  servername: xmfhlpy.com
+  skip-cert-verify: true
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -141,59 +267,55 @@ proxies:
     path: /
 - alterId: 0
   cipher: auto
-  name: 🇩🇪DE-64.190.63.222-5267
-  network: ws
-  port: 80
-  server: gg1.tanglu.xyz
-  servername: ''
-  skip-cert-verify: true
-  tls: false
-  type: vmess
-  uuid: 0db0a479-8993-4e5b-a002-629e9e0b40e5
-  ws-opts:
-    headers:
-      Host: o07.tgfaka.com
-    path: /api/v3/download.getFile
-- alterId: 0
-  cipher: auto
-  name: 🇩🇪DE-8.209.104.230-1184
+  name: 🇩🇪DE-57.129.59.195-1401
   network: ws
   port: 443
-  server: 8.209.104.230
+  server: 57.129.59.195
   servername: ''
   skip-cert-verify: true
   tls: true
   type: vmess
-  uuid: 91646f9a-b4e9-4aca-bfe3-8892b3e58fe7
+  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
   ws-opts:
     headers:
-      Host: lg30.cfcdn3.xyz
-    path: /ray
+      Host: kampong.org
+    path: linkvws
 - alterId: 0
   cipher: auto
-  name: 🇩🇪DE-94.130.184.57-3741
+  name: 🇩🇪DE-95.179.254.20-7759
   network: ws
-  port: 80
-  server: 94.130.184.57
+  port: 443
+  server: 95.179.254.20
   servername: ''
   skip-cert-verify: true
-  tls: false
+  tls: true
   type: vmess
-  uuid: c5e523e7-da73-40af-a4a9-c638720c30e1
+  uuid: 068964e0-2e37-11ee-b733-205c6d5f5d78
   ws-opts:
-    path: /graphql
+    path: /@hopev2ray
+- name: 🇩🇪[www.v2nodes.com] trojan-DE-...
+  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
+  port: 20003
+  server: sclass-c2.catcat321.com
+  sni: hk.catxstar.com
+  type: trojan
 - cipher: chacha20-ietf-poly1305
-  name: '🇩🇪 德国 | DEU #10'
+  name: shadowsocks-2170369734
   password: xALPnQ4lrtg4dyGGhgP9eReyi9BsT18UjGQckcg1RkM=
   port: 443
   server: 172.104.231.229
   type: ss
-  udp: true
 - cipher: aes-256-gcm
-  name: '🇩🇪[www.v2nodes.com] ss-DE-1247... #1'
-  password: RexnBgU7EV5ADxG
-  port: 7001
-  server: 213.202.208.199
+  name: '🇩🇪 德国 | DEU #7'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 158.173.140.209
+  type: ss
+- cipher: chacha20-ietf-poly1305
+  name: '🇩🇪[www.v2nodes.com] ss-DE-1592... #1'
+  password: NcAXc0UZI6yQJE1p8QmOv8
+  port: 8388
+  server: 57.129.113.16
   type: ss
 - cipher: aes-256-gcm
   name: '🇩🇪[www.v2nodes.com] ss-DE-1602... #1'

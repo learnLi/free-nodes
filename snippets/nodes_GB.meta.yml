@@ -1,14 +1,58 @@
 proxies:
 - alterId: 0
   cipher: auto
-  name: GB 🇬🇧 | @Raydikalx | B7BB1E
+  name: GB 🇬🇧 | @Raydikalx | 673CBD
   network: tcp
-  port: 8080
-  server: 212.74.39.64
+  port: 22324
+  server: 66.163.117.58
   servername: ''
   tls: false
   type: vmess
-  uuid: 446e349f-9007-4d3a-9e0d-2456e128cfab
+  uuid: 04621bae-ab36-11ec-b909-0242ac120002
+- alterId: 0
+  cipher: auto
+  name: GB 🇬🇧 | @Raydikalx | 6EFBC4
+  network: ws
+  port: 443
+  server: l98.222560.xyz
+  servername: null
+  tls: true
+  type: vmess
+  uuid: c558328b-eb46-424c-b9e0-574770f0b072
+  ws-opts:
+    headers:
+      Host: l98.222560.xyz
+    path: /7sOz0p4SzU1D6XNC0BXGtJ
+- alterId: 0
+  cipher: auto
+  name: 🇬🇧 英国 | GBR
+  network: tcp
+  port: 1270
+  server: 161.123.241.15
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '🇬🇧 英国 | GBR #7'
+  network: tcp
+  port: 1270
+  server: 38.114.120.212
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇬🇧 英国 | GBR 5
+  port: 1270
+  server: 38.114.120.212
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
   name: 🇬🇧GB-83.147.19.242-0222
@@ -24,6 +68,31 @@ proxies:
     headers:
       Host: google.com
     path: /
+- alpn:
+  - http/1.1
+  name: '🇬🇧[www.v2nodes.com] vless-GB-1... #1'
+  network: ws
+  port: 2083
+  server: 140.225.209.173
+  servername: speedtestmark.com
+  tls: true
+  type: vless
+  uuid: c89b038d-0aff-474f-aa66-c2e0936e1132
+  ws-opts:
+    path: /vless-wsfp=firefox
+- alpn:
+  - http/1.1
+  client-fingerprint: firefox
+  name: '🇬🇧[www.v2nodes.com] vless-GB-1... #3'
+  network: ws
+  port: 2083
+  server: 140.225.209.173
+  servername: speedtestmark.com
+  tls: true
+  type: vless
+  uuid: c89b038d-0aff-474f-aa66-c2e0936e1132
+  ws-opts:
+    path: /vless-ws
 - name: '🇬🇧[www.v2nodes.com] vless-GB-1... #5'
   port: 4443
   server: 57.129.131.200
@@ -48,6 +117,24 @@ proxies:
   tls: true
   type: vless
   uuid: 67228734-b4a5-4cf2-993a-d8f4b2d2fff4
+- cipher: aes-256-gcm
+  name: '🇬🇧 英国 | GBR #2'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 161.123.241.15
+  type: ss
+- cipher: aes-256-gcm
+  name: '🇬🇧 英国 | GBR #3'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 38.114.120.191
+  type: ss
+- cipher: aes-256-gcm
+  name: '🇬🇧 英国 | GBR #6'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 172.99.190.64
+  type: ss
 - cipher: chacha20-ietf-poly1305
   name: 🇬🇧GB-82.38.31.176-0240
   password: k1dBOmOB4oqi7Ump37a1bQ
@@ -67,10 +154,10 @@ proxies:
   server: 82.38.31.180
   type: ss
 - cipher: chacha20-ietf-poly1305
-  name: 🇬🇧GB-82.38.31.184-0192
+  name: 🇬🇧GB-82.38.31.186-0147
   password: k1dBOmOB4oqi7Ump37a1bQ
   port: 8080
-  server: 82.38.31.184
+  server: 82.38.31.186
   type: ss
 - cipher: chacha20-ietf-poly1305
   name: 🇬🇧GB-82.38.31.187-0153
@@ -113,6 +200,12 @@ proxies:
   password: k1dBOmOB4oqi7Ump37a1bQ
   port: 8080
   server: 82.38.31.194
+  type: ss
+- cipher: chacha20-ietf-poly1305
+  name: 🇬🇧GB-82.38.31.198-0516
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  port: 8080
+  server: 82.38.31.198
   type: ss
 - cipher: chacha20-ietf-poly1305
   name: 🇬🇧GB-82.38.31.199-0263
@@ -235,7 +328,7 @@ proxies:
   server: 38.114.120.221
   type: ss
 - cipher: aes-256-gcm
-  name: '🇬🇧[www.v2nodes.com] ss-GB-1616... #2'
+  name: '🇬🇧[www.v2nodes.com] ss-GB-1616... #1'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 198.244.202.215
@@ -247,7 +340,7 @@ proxies:
   server: 66.163.117.245
   type: ss
 - cipher: aes-128-gcm
-  name: '🇬🇧[www.v2nodes.com] ss-GB-7957... #2'
+  name: '🇬🇧[www.v2nodes.com] ss-GB-7957... #1'
   password: shadowsocks
   port: 443
   server: 141.98.101.179
@@ -257,18 +350,6 @@ proxies:
   password: shadowsocks
   port: 443
   server: 141.98.101.178
-  type: ss
-- cipher: aes-128-gcm
-  name: '🏳[www.v2nodes.com] ss- #14'
-  password: shadowsocks
-  port: 443
-  server: 141.98.101.181
-  type: ss
-- cipher: aes-128-gcm
-  name: '🏳[www.v2nodes.com] ss- #15'
-  password: shadowsocks
-  port: 443
-  server: 141.98.101.182
   type: ss
 - name: GB_speednode_0008
   port: 443
