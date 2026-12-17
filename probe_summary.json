@@ -1,35 +1,35 @@
 {
-  "total": 1059,
+  "total": 1042,
   "egress": {
-    "ip": "4.227.169.205",
+    "ip": "4.149.237.236",
     "method": "direct",
     "country": "United States",
-    "city": "Washington",
+    "city": "Quincy",
     "org": "Microsoft Corporation"
   },
-  "tcp_applicable": 1002,
-  "tcp_ok": 875,
-  "tcp_rate": "87.3%",
-  "tls_applicable": 473,
-  "tls_ok": 430,
-  "tls_rate": "90.9%",
-  "quic_applicable": 57,
+  "tcp_applicable": 989,
+  "tcp_ok": 882,
+  "tcp_rate": "89.2%",
+  "tls_applicable": 477,
+  "tls_ok": 424,
+  "tls_rate": "88.9%",
+  "quic_applicable": 53,
   "quic_ok": 0,
   "quic_rate": "0.0%",
-  "udp_skipped": 57,
+  "udp_skipped": 53,
   "refs": [
     {
       "host": "1.1.1.1",
       "port": 443,
       "ok": true,
-      "ms": 2,
+      "ms": 6,
       "err": ""
     },
     {
       "host": "8.8.8.8",
       "port": 443,
       "ok": true,
-      "ms": 7,
+      "ms": 5,
       "err": ""
     },
     {
@@ -54,20 +54,20 @@
       "ok": 0
     },
     "ss": {
-      "total": 339,
+      "total": 326,
       "ok": 295
     },
     "trojan": {
-      "total": 55,
+      "total": 52,
       "ok": 46
     },
     "vless": {
-      "total": 127,
+      "total": 124,
       "ok": 123
     },
     "vmess": {
-      "total": 450,
-      "ok": 383
+      "total": 456,
+      "ok": 390
     },
     "wireguard": {
       "total": 1,
@@ -76,7 +76,7 @@
   },
   "by_type_quic": {
     "hysteria2": {
-      "total": 57,
+      "total": 53,
       "ok": 0
     }
   }
