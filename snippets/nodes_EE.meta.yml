@@ -1,31 +1,12 @@
 proxies:
-- alterId: 0
-  cipher: auto
-  name: EE 🇪🇪 | @Raydikalx | 4F0836
-  network: ws
+- client-fingerprint: firefox
+  name: 🇪🇪[www.v2nodes.com] vless-EE-1...
   port: 443
-  server: 5.101.122.59
-  servername: renderer-stream-2-62.mirra.now
+  server: 79.182.72.1
+  servername: 4d4f0et.ee5.safetunn.shop
   tls: true
-  type: vmess
-  uuid: db50a20e-7ff5-4e70-948f-17cc9ca7c154
-  ws-opts:
-    headers:
-      Host: renderer-stream-2-62.mirra.now
-    path: /api/v1/gpu-stream/socket
-- alterId: 0
-  cipher: auto
-  name: 🇪🇪EE-176.112.146.190-0632
-  network: ws
-  port: 80
-  server: 176.112.146.190
-  servername: ''
-  skip-cert-verify: true
-  tls: false
-  type: vmess
-  uuid: f9247df4-02d5-4b31-acc5-4022652c5953
-  ws-opts:
-    path: /
+  type: vless
+  uuid: 63752397-93b6-4508-960e-d02af372e220
 - alpn:
   - h2
   client-fingerprint: firefox

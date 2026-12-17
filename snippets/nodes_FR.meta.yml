@@ -1,7 +1,30 @@
 proxies:
 - alterId: 0
   cipher: auto
-  name: 'FR 🇫🇷 | @Raydikalx | 8477A2 #1'
+  name: FR 🇫🇷 | @Raydikalx | 0433E9
+  network: ws
+  port: 23388
+  server: 62.210.127.120
+  tls: false
+  type: vmess
+  uuid: 3a966d20-7b9d-48cc-ba2c-8d38161b6d3a
+  ws-opts:
+    headers:
+      Host: 62.210.127.120
+    path: /github.com/Alvin9999-newpac/fanqiang
+- alterId: 0
+  cipher: auto
+  name: FR 🇫🇷 | @Raydikalx | 5C2071
+  network: tcp
+  port: 1270
+  server: 162.19.82.57
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: FR 🇫🇷 | @Raydikalx | 8477A2
   network: tcp
   port: 1270
   server: 46.105.222.155
@@ -11,41 +34,24 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: FR 🇫🇷 | @Raydikalx | 8C32A6
-  network: tcp
-  port: 1270
-  server: 79.137.99.183
-  servername: xmfhlpy.com
-  tls: true
+  name: FR 🇫🇷 | @Raydikalx | E86967
+  network: ws
+  port: 20222
+  server: 51.75.118.5
+  servername: ''
+  tls: false
   type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  uuid: 418ddc75-aa9c-4e5d-a9a3-82c50a5a02b6
+  ws-opts:
+    headers:
+      Host: 51.75.118.5
+    path: /parham-confing-vmess?u=3edbb4f2-65a2-439b-bb98-7d3f8bba62f4-2df79a37dad10ce85be2ddc5
 - alterId: 0
   cipher: auto
-  name: 🇫🇷 法国 | FRA
+  name: '🇫🇷 法国 | FRA #5'
   network: tcp
   port: 1270
-  server: 91.134.54.237
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '🇫🇷 法国 | FRA #3'
-  port: 1270
-  server: 38.109.228.43
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '🇫🇷 法国 | FRA #4'
-  network: tcp
-  port: 1270
-  server: 38.109.228.43
+  server: 167.17.64.39
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -54,94 +60,29 @@ proxies:
   name: '🇫🇷 法国 | FRA #6'
   network: tcp
   port: 1270
-  server: 167.17.64.39
+  server: 38.109.228.43
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '🇫🇷 法国 | FRA #9'
+  network: tcp
+  port: 1270
+  server: 91.134.82.254
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
   name: 🇫🇷 法国 | FRA 2
-  network: tcp
-  port: 11371
-  server: 91.134.35.39
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇫🇷 法国 | FRA 3
-  network: tcp
   port: 1270
-  server: 172.99.189.60
+  server: 91.134.82.254
   servername: xmfhlpy.com
   skip-cert-verify: true
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '🇫🇷 法国 | FRA 3 #1'
-  network: tcp
-  port: 1270
-  server: 91.134.35.106
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '🇫🇷 法国 | FRA 3 #2'
-  port: 1270
-  server: 167.17.64.39
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇫🇷FR-172.232.44.160-8338
-  network: ws
-  port: 443
-  server: 172.232.44.160
-  servername: ''
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: cae7fe63-6ff7-4443-b532-019fee32a119
-  ws-opts:
-    path: /vmess
-- alterId: 0
-  cipher: auto
-  name: 🇫🇷FR-5.135.43.119-2546
-  network: ws
-  port: 58732
-  server: 5.135.43.119
-  servername: ''
-  skip-cert-verify: true
-  tls: false
-  type: vmess
-  uuid: d159c5be-8291-45c4-bd21-51d024658a6d
-  ws-opts:
-    path: /
-- alterId: 0
-  cipher: auto
-  name: 🇫🇷FR-57.128.164.21-1145
-  network: ws
-  port: 80
-  server: 57.128.164.21
-  servername: ''
-  skip-cert-verify: true
-  tls: false
-  type: vmess
-  uuid: d94c0c3e-94cc-4177-ae6d-9a2ead84cd97
-  ws-opts:
-    headers:
-      Host: https.http.www.net.com.ramseyv2.ir.
-    path: /d3d3LmlyYW5ob3N0LmNvbQ==
 - name: '🇫🇷[www.v2nodes.com] vless-FR-1... #1'
   network: ws
   port: 80
@@ -197,46 +138,52 @@ proxies:
       Host: wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id
     path: /tr/xgIpW572ghv1vWk0aW9?ed=2560
 - cipher: aes-256-gcm
-  name: shadowsocks-2172055619
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 167.17.64.128
-  type: ss
-- cipher: aes-256-gcm
-  name: '🇫🇷 法国 | FRA #5'
+  name: 🇫🇷 法国 | FRA
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 172.99.189.146
   type: ss
 - cipher: aes-256-gcm
-  name: '🇫🇷[www.v2nodes.com] ss-FR-1615... #4'
+  name: '🇫🇷 法国 | FRA #10'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 38.109.228.110
+  server: 38.109.228.162
   type: ss
 - cipher: aes-256-gcm
-  name: '🇫🇷[www.v2nodes.com] ss-FR-1615... #5'
+  name: 🇫🇷[www.v2nodes.com] ss-FR-1625...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 167.17.64.27
+  server: 38.109.228.144
   type: ss
 - cipher: aes-256-gcm
-  name: '🇫🇷[www.v2nodes.com] ss-FR-1615... #7'
+  name: '🇫🇷[www.v2nodes.com] ss-FR-1625... #1'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 167.17.64.175
+  server: 38.109.228.210
   type: ss
 - cipher: aes-256-gcm
-  name: '🇫🇷[www.v2nodes.com] ss-FR-1616... #1'
+  name: '🏳[www.v2nodes.com] ss- #25'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 23.162.152.22
   type: ss
 - cipher: aes-256-gcm
-  name: '🏳[www.v2nodes.com] ss- #15'
+  name: '🏳[www.v2nodes.com] ss- #27'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 167.17.64.22
+  server: 167.17.64.27
+  type: ss
+- cipher: aes-256-gcm
+  name: '🏳[www.v2nodes.com] ss- #28'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 172.99.189.142
+  type: ss
+- cipher: aes-256-gcm
+  name: '🏳[www.v2nodes.com] ss- #29'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 167.17.64.175
   type: ss
 - name: FR_speednode_0007
   port: 6103
