@@ -1,28 +1,35 @@
 proxies:
 - alterId: 0
   cipher: auto
-  name: FR 🇫🇷 | @Raydikalx | 290EB8
+  name: FR 🇫🇷 | @Raydikalx | 8477A2
   network: tcp
   port: 1270
-  server: 91.134.35.72
+  server: 46.105.222.155
+  servername: ''
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: FR 🇫🇷 | @Raydikalx | 8C32A6
+  network: tcp
+  port: 1270
+  server: 79.137.99.183
   servername: xmfhlpy.com
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: FR 🇫🇷 | @Raydikalx | EB68F6
-  network: ws
-  port: 80
-  server: google.whatsapp.snapp.torob.basalam.fortresshost.ir.
-  servername: null
-  tls: false
+  name: 🇫🇷 法国 | FRA
+  network: tcp
+  port: 1270
+  server: 91.134.54.237
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
   type: vmess
-  uuid: 479526cd-5011-43cf-a788-504da95e07c2
-  ws-opts:
-    headers:
-      Host: google.whatsapp.snapp.torob.basalam.fortresshost.ir.
-    path: /
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
   name: '🇫🇷 法国 | FRA #2'
@@ -52,28 +59,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '🇫🇷 法国 | FRA #6'
-  port: 1270
-  server: 91.134.54.237
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '🇫🇷 法国 | FRA #7'
-  network: tcp
-  port: 1270
-  server: 91.134.54.237
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '🇫🇷 法国 | FRA #8'
+  name: 🇫🇷 法国 | FRA 2
   network: tcp
   port: 11371
   server: 91.134.35.39
@@ -84,7 +70,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '🇫🇷 法国 | FRA #9'
+  name: 🇫🇷 法国 | FRA 3
   network: tcp
   port: 1270
   server: 91.134.35.106
@@ -93,41 +79,6 @@ proxies:
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '🇫🇷 法国 | FRA 2 #1'
-  port: 11371
-  server: 91.134.35.39
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '🇫🇷 法国 | FRA 3 #1'
-  port: 1270
-  server: 91.134.35.106
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇫🇷FR-146.59.85.226-1426
-  network: ws
-  port: 443
-  server: 146.59.85.226
-  servername: ''
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
-  ws-opts:
-    headers:
-      Host: pelang.org
-    path: linkvws
 - alterId: 0
   cipher: auto
   name: 🇫🇷FR-162.19.226.84-0110
@@ -143,6 +94,47 @@ proxies:
     headers:
       Host: 162.19.226.84
     path: /JAGOANSSH/
+- alterId: 0
+  cipher: auto
+  name: 🇫🇷FR-51.159.155.52-0724
+  network: http
+  port: 3389
+  server: 51.159.155.52
+  servername: ''
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  uuid: 9c050a86-d612-48f1-ec32-e573df08a1b7
+- alterId: 0
+  cipher: auto
+  name: 🇫🇷FR-57.128.164.21-1145
+  network: ws
+  port: 80
+  server: 57.128.164.21
+  servername: ''
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  uuid: d94c0c3e-94cc-4177-ae6d-9a2ead84cd97
+  ws-opts:
+    headers:
+      Host: https.http.www.net.com.ramseyv2.ir.
+    path: /d3d3LmlyYW5ob3N0LmNvbQ==
+- alterId: 0
+  cipher: auto
+  name: 🇫🇷FR-91.134.8.88-1449
+  network: ws
+  port: 443
+  server: 91.134.8.88
+  servername: ''
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+  ws-opts:
+    headers:
+      Host: lammaland.org
+    path: linkvws
 - name: '🇫🇷[www.v2nodes.com] vless-FR-1... #3'
   network: ws
   port: 80
@@ -204,6 +196,18 @@ proxies:
   server: 167.17.64.128
   type: ss
 - cipher: aes-256-gcm
+  name: '🇫🇷 法国 | FRA #8'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 38.109.228.210
+  type: ss
+- cipher: aes-256-gcm
+  name: '🇫🇷 法国 | FRA #9'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 38.109.228.144
+  type: ss
+- cipher: aes-256-gcm
   name: '🇫🇷[www.v2nodes.com] ss-FR-1615... #5'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
@@ -219,16 +223,10 @@ proxies:
   name: '🇫🇷[www.v2nodes.com] ss-FR-1615... #7'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 172.99.189.142
-  type: ss
-- cipher: aes-256-gcm
-  name: '🇫🇷[www.v2nodes.com] ss-FR-1615... #8'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
   server: 167.17.64.175
   type: ss
 - cipher: aes-256-gcm
-  name: '🇫🇷[www.v2nodes.com] ss-FR-1615... #9'
+  name: '🇫🇷[www.v2nodes.com] ss-FR-1615... #8'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 167.17.64.22
@@ -238,6 +236,12 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 23.162.152.22
+  type: ss
+- cipher: aes-256-gcm
+  name: '🏳[www.v2nodes.com] ss- #13'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 172.99.189.142
   type: ss
 - name: FR_speednode_0007
   port: 6103

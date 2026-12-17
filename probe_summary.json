@@ -1,18 +1,18 @@
 {
-  "total": 1042,
+  "total": 1096,
   "egress": {
-    "ip": "4.149.237.236",
+    "ip": "40.75.131.27",
     "method": "direct",
     "country": "United States",
-    "city": "Quincy",
+    "city": "San Jose",
     "org": "Microsoft Corporation"
   },
-  "tcp_applicable": 989,
-  "tcp_ok": 882,
-  "tcp_rate": "89.2%",
-  "tls_applicable": 477,
-  "tls_ok": 424,
-  "tls_rate": "88.9%",
+  "tcp_applicable": 1043,
+  "tcp_ok": 941,
+  "tcp_rate": "90.2%",
+  "tls_applicable": 515,
+  "tls_ok": 466,
+  "tls_rate": "90.5%",
   "quic_applicable": 53,
   "quic_ok": 0,
   "quic_rate": "0.0%",
@@ -22,21 +22,21 @@
       "host": "1.1.1.1",
       "port": 443,
       "ok": true,
-      "ms": 6,
+      "ms": 2,
       "err": ""
     },
     {
       "host": "8.8.8.8",
       "port": 443,
       "ok": true,
-      "ms": 5,
+      "ms": 2,
       "err": ""
     },
     {
       "host": "github.com",
       "port": 443,
       "ok": true,
-      "ms": 4,
+      "ms": 19,
       "err": ""
     }
   ],
@@ -54,20 +54,20 @@
       "ok": 0
     },
     "ss": {
-      "total": 326,
-      "ok": 295
+      "total": 351,
+      "ok": 323
     },
     "trojan": {
-      "total": 52,
-      "ok": 46
+      "total": 56,
+      "ok": 50
     },
     "vless": {
-      "total": 124,
-      "ok": 123
+      "total": 121,
+      "ok": 120
     },
     "vmess": {
-      "total": 456,
-      "ok": 390
+      "total": 484,
+      "ok": 420
     },
     "wireguard": {
       "total": 1,
