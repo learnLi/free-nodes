@@ -1,18 +1,7 @@
 proxies:
 - alterId: 0
   cipher: auto
-  name: KR 🇰🇷 | @Raydikalx | C1BBF7
-  network: ws
-  port: 80
-  server: 132.145.80.230
-  tls: false
-  type: vmess
-  uuid: 5155860e-d07d-46c3-9128-3afbd84626c7
-  ws-opts:
-    path: /cctv13.m3u8
-- alterId: 0
-  cipher: auto
-  name: vmess-2175252733
+  name: KR 🇰🇷 | @Raydikalx | B757F6
   network: tcp
   port: 11371
   server: 158.247.233.85
@@ -22,19 +11,15 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: 🇰🇷KR-193.122.110.139-1186
+  name: KR 🇰🇷 | @Raydikalx | C1BBF7
   network: ws
   port: 80
-  server: 193.122.110.139
-  servername: ''
-  skip-cert-verify: true
+  server: 132.145.80.230
   tls: false
   type: vmess
-  uuid: 0f1f1cca-56dc-4feb-8b4b-50ab074f4467
+  uuid: 5155860e-d07d-46c3-9128-3afbd84626c7
   ws-opts:
-    headers:
-      Host: w1.800876.xyz
-    path: /
+    path: /cctv13.m3u8
 - name: '🇰🇷[www.v2nodes.com] vless-KR-1... #1'
   network: ws
   port: 25555
@@ -44,10 +29,16 @@ proxies:
   uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
   ws-opts:
     path: /
-- name: 🇰🇷[www.v2nodes.com] trojan-KR-...
+- name: '🇰🇷[www.v2nodes.com] trojan-KR-... #1'
   password: 90872b72-de10-4bd8-8a24-d7e69ed4c073
   port: 27190
   server: f01.fzvip1.com
   skip-cert-verify: true
   sni: www.biliimg.com
   type: trojan
+- cipher: chacha20-ietf-poly1305
+  name: '🇰🇷[www.v2nodes.com] ss-KR-1126... #1'
+  password: '!!str 12242'
+  port: 10099
+  server: 115.161.136.145
+  type: ss
