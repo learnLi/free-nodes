@@ -1,41 +1,14 @@
 proxies:
-- alterId: 0
-  cipher: auto
-  name: KR 🇰🇷 | @Raydikalx | 168118
-  network: tcp
-  port: 80
-  server: 217.142.138.61
-  tls: false
-  type: vmess
-  uuid: ac1b933d-afff-4487-93ef-f57130a55dff
-- alterId: 64
-  cipher: auto
-  name: KR 🇰🇷 | @Raydikalx | 9F13DD
-  network: ws
-  port: 30002
-  server: 107.148.70.79
-  servername: www.91397592.xyz
-  tls: true
-  type: vmess
-  uuid: 418048af-a293-4b99-9b0c-98ca3580dd24
-  ws-opts:
-    headers:
-      Host: www.91397592.xyz
-    path: /path/351212081517
-- alterId: 0
-  cipher: auto
-  name: KR 🇰🇷 | @Raydikalx | A27025
-  network: tcp
-  port: 3141
-  server: sh.australiacaregroup.site
-  servername: ''
-  tls: false
-  type: vmess
-  uuid: aec8e5e3-bb81-4b22-8802-0b88c54997b3
-- name: '🇰🇷[www.v2nodes.com] trojan-KR-... #1'
+- name: 🇰🇷[www.v2nodes.com] trojan-KR-...
   password: 90872b72-de10-4bd8-8a24-d7e69ed4c073
   port: 27190
   server: f01.fzvip1.com
   skip-cert-verify: true
   sni: www.biliimg.com
   type: trojan
+- cipher: chacha20-ietf-poly1305
+  name: 🇰🇷[www.v2nodes.com] ss-KR-1126...
+  password: '!!str 12242'
+  port: 10099
+  server: 115.161.136.145
+  type: ss

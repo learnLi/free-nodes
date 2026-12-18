@@ -10,6 +10,30 @@ proxies:
   type: vmess
   uuid: 6ff08aee-7083-4ba1-a454-4555cde8dc18
   ws-opts: {}
+- alterId: 0
+  cipher: auto
+  name: CN 🇨🇳 | @Raydikalx | B17B20
+  network: ws
+  port: 10086
+  server: 39.108.113.127
+  servername: ''
+  tls: false
+  type: vmess
+  uuid: 74e07df3-f82a-4791-987f-247c3c395866
+  ws-opts: {}
+- alterId: 0
+  cipher: auto
+  name: 🇨🇳CN-223.111.202.139-2127
+  network: ws
+  port: 63088
+  server: 223.111.202.139
+  servername: ''
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: e159f409-af0e-38b6-b34e-404a98089471
+  ws-opts:
+    path: /mugua
 - ip: 172.16.0.2/32
   ipv6: 2606:4700:110:8e4e:939b:b987:39aa:c46c/128
   mtu: 1280
