@@ -1,14 +1,18 @@
 proxies:
 - alterId: 0
   cipher: auto
-  name: IT 🇮🇹 | @Raydikalx | EE67A0
-  network: tcp
-  port: 45054
-  server: haa.dashuai.cyou
-  skip-cert-verify: true
-  tls: false
+  name: ES 🇪🇸 | @Raydikalx | EEA146
+  network: ws
+  port: 443
+  server: 66.163.118.73
+  servername: null
+  tls: true
   type: vmess
-  uuid: 45048c5c-9aaa-4e43-a990-bb887672609a
+  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+  ws-opts:
+    headers:
+      Host: mygptagent.org
+    path: /linkvws
 - alpn:
   - h2
   grpc-opts:

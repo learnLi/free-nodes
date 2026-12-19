@@ -1,6 +1,16 @@
 proxies:
 - alterId: 0
   cipher: auto
+  name: BE 🇧🇪 | @Raydikalx | 7850CA
+  network: tcp
+  port: 11371
+  server: 82.152.192.167
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
   name: CA 🇨🇦 | @Raydikalx | 32C3CC
   network: ws
   port: 80
@@ -14,44 +24,82 @@ proxies:
     path: /vmess
 - alterId: 0
   cipher: auto
-  name: CA 🇨🇦 | @Raydikalx | 49AD2C
-  network: tcp
+  name: CA 🇨🇦 | @Raydikalx | 3E5129
+  network: ws
+  port: 443
+  server: based-wiki-located-individual.trycloudflare.com
+  servername: based-wiki-located-individual.trycloudflare.com
+  tls: true
+  type: vmess
+  uuid: 2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea
+  ws-opts:
+    headers:
+      Host: based-wiki-located-individual.trycloudflare.com
+    path: /2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea-vm
+- alterId: 0
+  cipher: auto
+  name: CA 🇨🇦 | @Raydikalx | 6B4DC6
+  network: ws
+  port: 80
+  server: 51.79.103.76
+  servername: ''
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  uuid: 58fe1542-5290-40ad-815a-77707a81afe5
+  ws-opts:
+    headers:
+      Host: wrmelmwxlf.gktevlrqznwqqozy.fabpfs66gizmnojhcvqxwl.kytrcfzqla87gvgvs6c7kjnrubuh.cc
+    path: /IOebhLMhl1CTbFHbL95myfRX2
+- alterId: 0
+  cipher: auto
+  name: CA 🇨🇦 | @Raydikalx | B1EC3C
+  network: raw
   port: 11371
-  server: 178.93.212.60
+  server: 178.93.212.141
   servername: xmfhlpy.com
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: CA 🇨🇦 | @Raydikalx | 883386
+  name: CA 🇨🇦 | @Raydikalx | FCAB73
   network: ws
-  port: 80
-  server: 151.101.193.57
-  servername: ''
-  tls: false
+  port: 443
+  server: amyrax-panel-a4dwl.sevalla.app
+  servername: amyrax-panel-a4dwl.sevalla.app
+  tls: true
   type: vmess
-  uuid: d64abdb7-aeea-478c-8197-c32159f460c0
+  uuid: 550b21df-e7ca-4325-bd2a-52a8774ffbda
   ws-opts:
     headers:
-      Host: Dbdjhiw72ebsu272hs519j.com
-    path: ws/?ed=2048
+      Host: amyrax-panel-a4dwl.sevalla.app
+    path: /Telegram=@AmyraxVPN
 - alterId: 0
   cipher: auto
-  name: CA 🇨🇦 | @Raydikalx | 9CD47F
+  name: LV 🇱🇻 | @Raydikalx | CA0853
   network: tcp
-  port: 15526
-  server: Fast.jexmuk.ir
-  servername: ''
+  port: 53059
+  server: 31.56.196.18
   tls: false
   type: vmess
-  uuid: b28bfd04-0b91-4bfb-ab88-4d5c33fd1131
+  uuid: b7535f22-982a-4e6f-b30d-916d51392ab6
 - alterId: 0
   cipher: auto
   name: vmess-2169877292
   network: tcp
   port: 18000
   server: 134.195.196.211
+  servername: guanwang.awsno.com
+  tls: false
+  type: vmess
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+- alterId: 0
+  cipher: auto
+  name: vmess-2169877293
+  network: tcp
+  port: 18000
+  server: 23.162.200.198
   servername: guanwang.awsno.com
   tls: false
   type: vmess
@@ -211,15 +259,6 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '🇨🇦 CA加拿大(mibei77.com 米贝节点分享) #4'
-  network: tcp
-  port: 1270
-  server: 178.93.212.116
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
   name: '🇨🇦 CA加拿大(mibei77.com 米贝节点分享) #5'
   network: tcp
   port: 11371
@@ -265,15 +304,6 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '🇨🇦 加拿大 | CAN #2'
-  network: tcp
-  port: 11371
-  server: 178.93.212.204
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
   name: '🇨🇦 加拿大 | CAN #3'
   network: tcp
   port: 11371
@@ -308,6 +338,166 @@ proxies:
   server: 178.93.212.159
   servername: xmfhlpy.com
   skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇨🇦CA_10|3.2MB/s
+  port: 11371
+  server: 178.93.212.150
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇨🇦CA_11|2.5MB/s
+  port: 11371
+  server: 178.93.212.222
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  x-toolall-mihomo: true
+- alterId: 0
+  cipher: auto
+  name: 🇨🇦CA_12|2.7MB/s
+  port: 1270
+  server: 178.93.212.98
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇨🇦CA_13|1.2MB/s
+  port: 11371
+  server: 178.93.212.96
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  x-toolall-mihomo: true
+- alterId: 0
+  cipher: auto
+  name: 🇨🇦CA_14|1.3MB/s
+  network: raw
+  port: 11371
+  server: 178.93.212.51
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- alterId: 0
+  cipher: auto
+  name: 🇨🇦CA_15|1.1MB/s
+  network: raw
+  port: 11371
+  server: 178.93.212.168
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- alterId: '0'
+  cipher: auto
+  name: 🇨🇦CA_2|3.3MB/s
+  network: tcp
+  port: 11371
+  server: 178.93.212.204
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- alterId: '0'
+  cipher: auto
+  name: 🇨🇦CA_3|1.4MB/s
+  network: tcp
+  port: 1270
+  server: 178.93.212.116
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- alterId: 0
+  cipher: auto
+  name: 🇨🇦CA_4|3.8MB/s
+  port: 11371
+  server: 178.93.212.132
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇨🇦CA_5|1.2MB/s
+  port: 11371
+  server: 178.93.212.78
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇨🇦CA_6|2.1MB/s
+  port: 11371
+  server: 178.93.212.141
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇨🇦CA_7|1.4MB/s
+  port: 11371
+  server: 178.93.212.195
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇨🇦CA_9|2.2MB/s
+  port: 11371
+  server: 178.93.212.24
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  x-toolall-mihomo: true
+- alterId: 0
+  cipher: auto
+  name: 🇺🇦 乌克兰(mibei77.com 米贝节点分享)
+  network: tcp
+  port: 11371
+  server: 178.93.212.195
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -361,10 +551,10 @@ proxies:
   sni: www.ignitelimit.com
   type: trojan
 - cipher: aes-256-gcm
-  name: '🇨🇦 CA加拿大(mibei77.com 米贝节点分享) #17'
+  name: shadowsocks-2183395313
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 178.93.212.234
+  server: 178.93.212.72
   type: ss
 - cipher: aes-256-gcm
   name: '🇨🇦 CA加拿大(mibei77.com 米贝节点分享) #19'
@@ -398,20 +588,24 @@ proxies:
   server: 178.93.212.144
   type: ss
 - cipher: aes-256-gcm
-  name: 🇨🇦CA-178.93.212.171-1849
+  name: 🇨🇦CA_1|2.8MB/s
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 178.93.212.171
   type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇨🇦CA_8|3.8MB/s
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 178.93.212.234
+  skip-cert-verify: true
+  tls: false
+  type: ss
+  udp: true
 - cipher: aes-256-gcm
   name: '🇨🇦[www.v2nodes.com] ss-CA-1538... #1'
   password: zDNVedRFPQexG9v
   port: 445
   server: 51.222.12.127
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇨🇦[www.v2nodes.com] ss-CA-1625...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 178.93.212.72
   type: ss
