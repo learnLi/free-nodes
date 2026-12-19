@@ -1,33 +1,15 @@
 proxies:
-- alterId: 64
+- alterId: 0
   cipher: auto
-  name: 🇰🇷KR-104.37.215.102-1441
-  network: ws
-  port: 443
-  server: 104.37.215.102
-  servername: ''
-  skip-cert-verify: true
+  name: vmess-2178344583
+  network: tcp
+  port: 11371
+  server: 158.247.233.85
+  servername: xmfhlpy.com
   tls: true
   type: vmess
-  uuid: 418048af-a293-4b99-9b0c-98ca3580dd24
-  ws-opts:
-    headers:
-      Host: www.31733109.xyz
-    path: /path/191019072927
-- alterId: 64
-  cipher: auto
-  name: 🇰🇷KR-27.124.8.141-2350
-  network: ws
-  port: 443
-  server: 27.124.8.141
-  servername: ''
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: c7e645be-1704-4f0a-afe9-8b21f9c711d6
-  ws-opts:
-    path: /path/220128071100
-- name: '🇰🇷[www.v2nodes.com] vless-KR-1... #1'
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: '🇰🇷[www.v2nodes.com] vless-KR-1... #2'
   network: ws
   port: 25555
   server: 152.69.226.63
@@ -36,8 +18,32 @@ proxies:
   uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
   ws-opts:
     path: /
+- name: 🇰🇷247293 | ⚡️Telegram = t.me/S...
+  password: 1beb216e3f60aea9555dae60d219a5ca
+  port: 50160
+  server: 152-69-231-175.liao.kdns.fr
+  sni: 127.0.0.1
+  tls: false
+  type: hysteria2
+- name: 🇰🇷247294 | ⚡️Telegram = t.me/S...
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  port: 443
+  server: vpn-kr-003.fastervpn.world
+  skip-cert-verify: true
+  sni: vpn-kr-003.fastervpn.world
+  tls: false
+  type: hysteria2
+- cipher: aes-256-gcm
+  name: 🇮🇹IT_8|2.5MB/s
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 2999
+  server: 202.50.253.36
+  skip-cert-verify: true
+  tls: false
+  type: ss
+  udp: true
 - cipher: chacha20-ietf-poly1305
-  name: 🇰🇷[www.v2nodes.com] ss-KR-1126...
+  name: '🇰🇷[www.v2nodes.com] ss-KR-1126... #1'
   password: '!!str 12242'
   port: 10099
   server: 115.161.136.145
