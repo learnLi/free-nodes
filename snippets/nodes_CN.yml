@@ -1,29 +1,45 @@
 proxies:
 - alterId: 0
   cipher: auto
-  name: CN 🇨🇳 | @Raydikalx | 10C07D
+  name: CN 🇨🇳 | @Raydikalx | 8A95D3
   network: tcp
-  port: 2648
-  server: 150.242.244.116
+  port: 50018
+  server: 36.133.78.37
   servername: ''
   tls: false
   type: vmess
-  uuid: aeff933f-0ae6-4465-85bf-12f1394f35af
+  uuid: e1be6941-0667-469c-9224-6f34adb549ba
 - alterId: 0
   cipher: auto
-  name: CN 🇨🇳 | @Raydikalx | 1E4B91
-  network: tcp
-  port: 50015
-  server: 36.133.78.37
+  name: CN 🇨🇳 | @Raydikalx | A792A6
+  network: ws
+  port: 16928
+  server: 120.232.240.56
+  servername: ''
   tls: false
   type: vmess
-  uuid: 9e63ca55-1ff9-453b-ae80-75947b8596d3
+  uuid: 5f6b3c3f-b0a8-33f5-95c6-371f8c6af973
+  ws-opts:
+    headers:
+      Host: '%7B%22Host%22:%22193.25.215.160%22%7D'
+    path: /v2ray
 - alterId: 0
   cipher: auto
-  name: CN 🇨🇳 | @Raydikalx | 574398
+  name: CN 🇨🇳 | @Raydikalx | A82DCE
   network: tcp
-  port: 50015
+  port: 50012
   server: 36.133.78.37
   tls: false
   type: vmess
   uuid: f114d414-1535-4321-856c-29979eeed799
+- alterId: 0
+  cipher: auto
+  name: CN 🇨🇳 | @Raydikalx | F3DB3C
+  network: ws
+  port: 10086
+  server: 120.48.133.162
+  servername: ''
+  tls: false
+  type: vmess
+  uuid: fde10e39-48bb-4dcf-b3ba-71d711323a54
+  ws-opts: {}

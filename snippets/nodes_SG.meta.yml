@@ -1,27 +1,7 @@
 proxies:
 - alterId: 0
   cipher: auto
-  name: SG 🇸🇬 | @Raydikalx | 5DA107
-  network: tcp
-  port: 18000
-  server: 149.88.23.207
-  servername: ww11.levikogjgfdd.ir
-  tls: false
-  type: vmess
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-- alterId: 0
-  cipher: auto
-  name: SG 🇸🇬 | @Raydikalx | B146CF
-  network: raw
-  port: 1270
-  server: 178.83.114.71
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: vmess-2177091714
+  name: SG 🇸🇬 | @Raydikalx | E9D343
   network: tcp
   port: 11371
   server: 155.117.215.15
@@ -31,50 +11,39 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: 🇸🇬 SG新加坡(mibei77.com 米贝节点分享)
+  name: '🇩🇰 丹麦 V2CROSS.COM #1'
   network: tcp
   port: 1270
   server: 158.173.142.208
+  servername: xmfhlpy.com
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: '🇸🇬[www.v2nodes.com] vless-SG #...'
+- alterId: 0
+  cipher: auto
+  name: 🇸🇬SG-138.2.83.217-1653
+  network: http
+  port: 43863
+  server: 138.2.83.217
+  servername: ''
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  uuid: ca984457-b017-46e5-d973-42a3c3fdc292
+- alterId: 64
+  cipher: auto
+  name: 🇸🇬SG-202.79.172.53-2328
   network: ws
   port: 443
-  server: 162.159.197.1
-  servername: senflarelink-node-vg9nl7.pages.dev
+  server: 202.79.172.53
+  servername: ''
+  skip-cert-verify: true
   tls: true
-  type: vless
-  uuid: a4e9d95f-1b2a-4495-aea7-23b35b750643
+  type: vmess
+  uuid: 30216206-14b7-40e7-995d-61c1219ba584
   ws-opts:
-    headers:
-      Host: senflarelink-node-vg9nl7.pages.dev
-    path: /fp=chrome
-- name: '🇸🇬[www.v2nodes.com] vless-SG #... #1'
-  network: ws
-  port: 443
-  server: 104.16.243.52
-  servername: senflarelink-node-muy1en.pages.dev
-  tls: true
-  type: vless
-  uuid: a4e9d95f-1b2a-4495-aea7-23b35b750643
-  ws-opts:
-    headers:
-      Host: senflarelink-node-muy1en.pages.dev
-    path: /fp=chrome
-- name: '🇸🇬[www.v2nodes.com] vless-SG #... #2'
-  network: ws
-  port: 443
-  server: 104.16.243.154
-  servername: senflarelink-node-0oycgn.pages.dev
-  tls: true
-  type: vless
-  uuid: a4e9d95f-1b2a-4495-aea7-23b35b750643
-  ws-opts:
-    headers:
-      Host: senflarelink-node-0oycgn.pages.dev
-    path: /fp=chrome
-- name: '🇸🇬[www.v2nodes.com] vless-SG #1'
+    path: /path/220128071100
+- name: '🇸🇬[www.v2nodes.com] vless-SG #2'
   network: ws
   port: 8080
   server: www.gov.se
@@ -86,12 +55,6 @@ proxies:
     headers:
       Host: sdf23g-billowing-moon-348e.mzm468gc.workers.dev
     path: /
-- name: 🇸🇬[www.v2nodes.com] vless-SG-1...
-  port: 52014
-  server: 149.88.106.72
-  tls: false
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - name: '🇸🇬[www.v2nodes.com] vless-SG-2... #2'
   network: ws
   port: 2096
@@ -127,19 +90,7 @@ proxies:
     headers:
       Host: sayna-marazazian-try3324xyzcvbsfdg.pages.dev
     path: /novels/torrent/teacher/pasargadcofp=firefox
-- name: 🇸🇬[www.v2nodes.com] vless-SG-3...
-  network: ws
-  port: 443
-  server: 104.16.240.57
-  servername: senflarelink-node-8cgpqq.pages.dev
-  tls: true
-  type: vless
-  uuid: a4e9d95f-1b2a-4495-aea7-23b35b750643
-  ws-opts:
-    headers:
-      Host: senflarelink-node-8cgpqq.pages.dev
-    path: /fp=chrome
-- name: '🏳[www.v2nodes.com] vless- #5'
+- name: '🇸🇬[www.v2nodes.com] vless-SG-2... #6'
   network: ws
   port: 8080
   server: 104.26.13.31
@@ -151,7 +102,7 @@ proxies:
     headers:
       Host: bdfba-cool-tree-b580.v8fz4kbv.workers.dev
     path: /
-- name: '🇸🇬[www.v2nodes.com] trojan-SG-... #3'
+- name: '🇸🇬[www.v2nodes.com] trojan-SG-... #2'
   network: ws
   password: ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f
   port: 8443
@@ -174,13 +125,13 @@ proxies:
   tls: false
   type: hysteria2
 - cipher: aes-256-gcm
-  name: '🇸🇬 SG新加坡(mibei77.com 米贝节点分享) #1'
+  name: 🇸🇬 SG新加坡(mibei77.com 米贝节点分享)
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 158.173.142.209
   type: ss
 - cipher: aes-256-gcm
-  name: 🇸🇬SG-149.88.106.73-5786
+  name: 🇸🇬SG-149.88.106.73-0289
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 149.88.106.73
@@ -202,4 +153,10 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 149.88.107.47
+  type: ss
+- cipher: aes-256-gcm
+  name: '🏳[www.v2nodes.com] ss- #32'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 158.173.142.9
   type: ss
