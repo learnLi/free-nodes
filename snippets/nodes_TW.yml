@@ -1,14 +1,19 @@
 proxies:
 - alterId: 0
   cipher: auto
-  name: TW 🇹🇼 | @Raydikalx | 9BE918
-  network: raw
-  port: 35034
-  server: 165.154.195.38
+  name: 🇹🇼TW-165.154.246.107-1750
+  network: ws
+  port: 80
+  server: 165.154.246.107
   servername: ''
+  skip-cert-verify: true
   tls: false
   type: vmess
-  uuid: 959a8caf-4cea-43d0-a548-3628e7ddfafc
+  uuid: fa0702f4-8ec9-48e5-9b53-a0afb7c3717e
+  ws-opts:
+    headers:
+      Host: tms.dingtalk.com
+    path: /
 - name: TW TROJAN-29 | free-nodes
   network: ws
   password: 2c366360-0333-4738-9423-6d5b378e3594

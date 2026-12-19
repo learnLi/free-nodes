@@ -1,10 +1,19 @@
 proxies:
+- alterId: 0
+  cipher: auto
+  name: IT 🇮🇹 | @Raydikalx | EE67A0
+  network: tcp
+  port: 45054
+  server: haa.dashuai.cyou
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  uuid: 45048c5c-9aaa-4e43-a990-bb887672609a
 - alpn:
   - h2
-  client-fingerprint: firefox
   grpc-opts:
     grpc-service-name: ajv
-  name: '🇪🇪EE_1|2.2MB/s #1'
+  name: 🇪🇪EE_1|2.2MB/s
   network: grpc
   password: N4Z737vvXJ-KqoLKc9pDgRcpSFTy8z4K
   port: 443
@@ -12,4 +21,3 @@ proxies:
   skip-cert-verify: false
   sni: fl.global-cdn.org
   type: trojan
-  udp: true
