@@ -11,57 +11,70 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: FR 🇫🇷 | @Raydikalx | 41818C
+  name: FR 🇫🇷 | @Raydikalx | 75374B
   network: tcp
-  port: 1270
-  server: 91.134.54.237
+  port: 11371
+  server: 91.134.35.39
   servername: xmfhlpy.com
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: 🇫🇷FR-57.128.189.143-1304
-  network: ws
-  port: 443
-  server: 57.128.189.143
-  servername: ''
+  name: 🇫🇷 FR法国(mibei77.com 米贝节点分享)
+  network: tcp
+  port: 11371
+  server: 178.93.91.6
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '🇫🇷 法国 | FRA #4'
+  port: 1270
+  server: 167.17.64.238
+  servername: xmfhlpy.com
   skip-cert-verify: true
   tls: true
   type: vmess
-  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '🇫🇷 法国 | FRA #5'
+  network: tcp
+  port: 1270
+  server: 167.17.64.238
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇫🇷FR-185.16.110.212-1363
+  network: ws
+  port: 8880
+  server: 185.16.110.212
+  servername: ''
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  uuid: b209dfbf-6bb0-30b2-a77a-286e230466b5
   ws-opts:
     headers:
-      Host: lammaland.org
-    path: linkvws
-- name: FR法国丨yoyapai.com\r
-  password: humanity
-  port: 443
-  server: 104.16.174.36
+      Host: TG.WangCai2.s4.db-link02.top
+    path: /dabai
+- alterId: 0
+  cipher: auto
+  name: 🇫🇷FR-51.77.158.169-0032
+  network: ws
+  port: 2096
+  server: 51.77.158.169
+  servername: ''
   skip-cert-verify: true
-  sni: www.ignitelimit.com
-  type: trojan
-- name: 🇫🇷FR法国丨yoyapai.com\r
-  password: humanity
-  port: 443
-  server: 104.18.152.152
-  skip-cert-verify: true
-  sni: www.ignitelimit.com
-  type: trojan
-- name: 🇫🇷FR法國丨yoyapai.com\r
-  password: humanity
-  port: 443
-  server: 104.18.152.50
-  skip-cert-verify: true
-  sni: www.ignitelimit.com
-  type: trojan
-- name: '🇫🇷FR法國丨yoyapai.com\r #1'
-  password: humanity
-  port: 443
-  server: 104.18.152.77
-  skip-cert-verify: true
-  sni: www.ignitelimit.com
-  type: trojan
+  tls: false
+  type: vmess
+  uuid: c92fd902-b5d3-4208-bb48-630b1c7babea
+  ws-opts:
+    path: /
 - alpn:
   - http/1.1
   name: '🇫🇷[www.v2nodes.com] trojan-FR-... #4'
@@ -77,58 +90,10 @@ proxies:
       Host: wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id
     path: /tr/xgIpW572ghv1vWk0aW9?ed=2560
 - cipher: aes-256-gcm
-  name: 🇫🇷 FR法国(mibei77.com 米贝节点分享)
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 162.19.28.118
-  type: ss
-- cipher: aes-256-gcm
   name: '🇫🇷 FR法国(mibei77.com 米贝节点分享) #1'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 79.127.134.247
-  type: ss
-- cipher: aes-256-gcm
-  name: '🇫🇷 FR法国(mibei77.com 米贝节点分享) #2'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.109.228.46
-  type: ss
-- cipher: aes-256-gcm
-  name: '🇫🇷 FR法国(mibei77.com 米贝节点分享) #3'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.109.228.201
-  type: ss
-- cipher: aes-256-gcm
-  name: '🇫🇷 FR法国(mibei77.com 米贝节点分享) #4'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.109.228.121
-  type: ss
-- cipher: aes-256-gcm
-  name: '🇫🇷 FR法国(mibei77.com 米贝节点分享) #5'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.109.228.142
-  type: ss
-- cipher: aes-256-gcm
-  name: '🇫🇷 FR法国(mibei77.com 米贝节点分享) #6'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.109.228.65
-  type: ss
-- cipher: aes-256-gcm
-  name: '🇫🇷 FR法国(mibei77.com 米贝节点分享) #7'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.109.228.250
-  type: ss
-- cipher: aes-256-gcm
-  name: '🇫🇷 FR法国(mibei77.com 米贝节点分享) #8'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 23.162.152.191
+  server: 38.109.228.61
   type: ss
 - cipher: aes-256-gcm
   name: '🇫🇷[www.v2nodes.com] ss-FR-1615... #5'
@@ -179,14 +144,14 @@ proxies:
   server: 38.109.228.144
   type: ss
 - cipher: aes-256-gcm
-  name: '🇫🇷[www.v2nodes.com] ss-FR-1625... #5'
+  name: '🇫🇷[www.v2nodes.com] ss-FR-1626... #3'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 178.92.58.36
+  type: ss
+- cipher: aes-256-gcm
+  name: '🏳[www.v2nodes.com] ss- #23'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 38.109.228.210
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇫🇷[www.v2nodes.com] ss-FR-1626...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 167.17.64.87
   type: ss

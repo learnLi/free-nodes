@@ -1,28 +1,14 @@
 proxies:
 - alterId: 0
   cipher: auto
-  name: CA 🇨🇦 | @Raydikalx | 1B6957
+  name: CA 🇨🇦 | @Raydikalx | 2312FC
   network: httpupgrade
   port: 80
   server: bmi.ir.kolman.com.de
-  servername: 9OB9rpJWH.6.server.marandcity.com.de.
+  servername: ''
   tls: false
   type: vmess
-  uuid: f6b1ab17-8e61-448b-ab88-b26b1cfb8b48
-- alterId: 0
-  cipher: auto
-  name: CA 🇨🇦 | @Raydikalx | 39BCBB
-  network: ws
-  port: 443
-  server: 188.114.96.3
-  servername: vmess.lbw666.dpdns.org
-  tls: true
-  type: vmess
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  ws-opts:
-    headers:
-      Host: vmess.lbw666.dpdns.org
-    path: /ws
+  uuid: c18a7a84-d4a9-4a73-bd27-cb00818abe0b
 - alterId: 0
   cipher: auto
   name: CA 🇨🇦 | @Raydikalx | A53DAC
@@ -48,20 +34,19 @@ proxies:
     path: /vmess
 - alterId: 0
   cipher: auto
-  name: CA 🇨🇦 | @Raydikalx | F29AA9
+  name: IR 🇮🇷 | @Raydikalx | 5ECAF4
   network: tcp
-  port: 2495
-  server: www.zeneco.ir
-  servername: ''
+  port: 3051
+  server: 91.108.152.89
   tls: false
   type: vmess
-  uuid: bed17909-34c1-4e6c-b444-0f5db9cb5ce8
+  uuid: 7b752188-1bc0-466f-b1a9-1f840f3c3aed
 - alterId: 0
   cipher: auto
   name: 🇨🇦 CA加拿大(mibei77.com 米贝节点分享)
   network: tcp
   port: 11371
-  server: 178.93.212.132
+  server: 178.93.212.141
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -69,8 +54,8 @@ proxies:
   cipher: auto
   name: '🇨🇦 CA加拿大(mibei77.com 米贝节点分享) #1'
   network: tcp
-  port: 11371
-  server: 178.93.212.159
+  port: 1270
+  server: 178.93.212.170
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -87,8 +72,8 @@ proxies:
   cipher: auto
   name: '🇨🇦 CA加拿大(mibei77.com 米贝节点分享) #11'
   network: tcp
-  port: 1270
-  server: 178.93.212.152
+  port: 11371
+  server: 178.93.212.159
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -97,7 +82,43 @@ proxies:
   name: '🇨🇦 CA加拿大(mibei77.com 米贝节点分享) #12'
   network: tcp
   port: 11371
-  server: 178.93.212.168
+  server: 178.93.212.150
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '🇨🇦 CA加拿大(mibei77.com 米贝节点分享) #14'
+  network: tcp
+  port: 1270
+  server: 178.93.212.152
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '🇨🇦 CA加拿大(mibei77.com 米贝节点分享) #15'
+  network: tcp
+  port: 11371
+  server: 178.93.212.177
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '🇨🇦 CA加拿大(mibei77.com 米贝节点分享) #16'
+  network: tcp
+  port: 11371
+  server: 178.93.212.105
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '🇨🇦 CA加拿大(mibei77.com 米贝节点分享) #19'
+  network: tcp
+  port: 11371
+  server: 178.93.212.96
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -106,7 +127,79 @@ proxies:
   name: '🇨🇦 CA加拿大(mibei77.com 米贝节点分享) #2'
   network: tcp
   port: 11371
-  server: 178.93.212.141
+  server: 178.93.212.132
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '🇨🇦 CA加拿大(mibei77.com 米贝节点分享) #20'
+  network: tcp
+  port: 1270
+  server: 178.93.212.188
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '🇨🇦 CA加拿大(mibei77.com 米贝节点分享) #21'
+  network: tcp
+  port: 11371
+  server: 178.93.212.6
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '🇨🇦 CA加拿大(mibei77.com 米贝节点分享) #23'
+  network: tcp
+  port: 11371
+  server: 178.93.212.42
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '🇨🇦 CA加拿大(mibei77.com 米贝节点分享) #24'
+  network: tcp
+  port: 11371
+  server: 178.93.212.231
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '🇨🇦 CA加拿大(mibei77.com 米贝节点分享) #25'
+  network: tcp
+  port: 1270
+  server: 178.93.212.107
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '🇨🇦 CA加拿大(mibei77.com 米贝节点分享) #27'
+  network: tcp
+  port: 1270
+  server: 178.93.212.224
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '🇨🇦 CA加拿大(mibei77.com 米贝节点分享) #28'
+  network: tcp
+  port: 1270
+  server: 178.93.212.98
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '🇨🇦 CA加拿大(mibei77.com 米贝节点分享) #29'
+  network: tcp
+  port: 11371
+  server: 178.93.212.78
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -114,8 +207,17 @@ proxies:
   cipher: auto
   name: '🇨🇦 CA加拿大(mibei77.com 米贝节点分享) #3'
   network: tcp
+  port: 11371
+  server: 178.93.212.69
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '🇨🇦 CA加拿大(mibei77.com 米贝节点分享) #31'
+  network: tcp
   port: 1270
-  server: 178.93.212.80
+  server: 178.93.212.161
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -124,7 +226,7 @@ proxies:
   name: '🇨🇦 CA加拿大(mibei77.com 米贝节点分享) #4'
   network: tcp
   port: 1270
-  server: 178.93.212.233
+  server: 178.93.212.71
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -133,7 +235,7 @@ proxies:
   name: '🇨🇦 CA加拿大(mibei77.com 米贝节点分享) #5'
   network: tcp
   port: 1270
-  server: 178.93.212.170
+  server: 178.93.212.80
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -142,7 +244,7 @@ proxies:
   name: '🇨🇦 CA加拿大(mibei77.com 米贝节点分享) #6'
   network: tcp
   port: 1270
-  server: 178.93.212.71
+  server: 178.93.212.116
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -150,8 +252,8 @@ proxies:
   cipher: auto
   name: '🇨🇦 CA加拿大(mibei77.com 米贝节点分享) #7'
   network: tcp
-  port: 11371
-  server: 178.93.212.51
+  port: 1270
+  server: 178.93.212.125
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -160,7 +262,7 @@ proxies:
   name: '🇨🇦 CA加拿大(mibei77.com 米贝节点分享) #8'
   network: tcp
   port: 1270
-  server: 178.93.212.116
+  server: 178.93.212.233
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -169,13 +271,24 @@ proxies:
   name: '🇨🇦 CA加拿大(mibei77.com 米贝节点分享) #9'
   network: tcp
   port: 11371
-  server: 178.93.212.150
+  server: 178.93.212.51
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '🇨🇦 加拿大 | CAN #1'
+  name: 🇨🇦 加拿大 | CAN
+  network: tcp
+  port: 1270
+  server: 178.93.212.143
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '🇨🇦 加拿大 | CAN #1 #1'
   network: raw
   port: 11371
   server: 178.93.212.123
@@ -184,9 +297,9 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '🇨🇦 加拿大 | CAN #5'
-  port: 1270
-  server: 178.93.212.143
+  name: 🇨🇦 加拿大 | CAN 2
+  port: 11371
+  server: 178.93.212.168
   servername: xmfhlpy.com
   skip-cert-verify: true
   tls: true
@@ -195,7 +308,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '🇨🇦 加拿大 | CAN #8'
+  name: 🇨🇦 加拿大 | CAN 3
   network: tcp
   port: 11371
   server: 178.93.212.114
@@ -206,91 +319,65 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: 🇨🇦 加拿大 | CAN 3
-  port: 11371
-  server: 178.93.212.114
-  servername: xmfhlpy.com
+  name: 🇨🇦CA-158.51.123.34-1145
+  network: ws
+  port: 443
+  server: 158.51.123.34
+  servername: ''
   skip-cert-verify: true
   tls: true
   type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: 🇨🇦CA加拿大丨yoyapai.com\r
-  password: humanity
-  port: 443
-  server: 104.18.152.219
-  skip-cert-verify: true
-  sni: www.ignitelimit.com
-  type: trojan
-- name: '🇨🇦CA加拿大丨yoyapai.com\r #1'
-  password: humanity
-  port: 443
-  server: 104.18.152.225
-  skip-cert-verify: true
-  sni: www.ignitelimit.com
-  type: trojan
-- name: '🇨🇦CA加拿大丨yoyapai.com\r #2'
-  password: humanity
-  port: 443
-  server: 104.16.174.44
-  skip-cert-verify: true
-  sni: www.ignitelimit.com
-  type: trojan
-- name: '🇨🇦CA加拿大丨yoyapai.com\r #3'
-  password: humanity
-  port: 443
-  server: 104.18.152.204
-  skip-cert-verify: true
-  sni: www.ignitelimit.com
-  type: trojan
-- name: '🇨🇦CA加拿大丨yoyapai.com\r #4'
-  password: humanity
-  port: 443
-  server: 104.18.152.140
-  skip-cert-verify: true
-  sni: www.ignitelimit.com
-  type: trojan
-- name: '🇨🇦CA加拿大丨yoyapai.com\r #5'
-  password: humanity
-  port: 443
-  server: 104.18.152.208
-  skip-cert-verify: true
-  sni: www.ignitelimit.com
-  type: trojan
-- name: '🇨🇦CA加拿大丨yoyapai.com\r #6'
-  password: humanity
-  port: 443
-  server: 104.18.152.133
-  skip-cert-verify: true
-  sni: www.ignitelimit.com
-  type: trojan
+  uuid: ee716238-0808-4db5-a6be-145dab475114
+  ws-opts:
+    headers:
+      Host: avgobeat.org
+    path: /linkvws
 - cipher: aes-256-gcm
-  name: 🇨🇦 加拿大 | CAN
+  name: '🇨🇦 CA加拿大(mibei77.com 米贝节点分享) #13'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 178.93.212.81
+  type: ss
+- cipher: aes-256-gcm
+  name: '🇨🇦 CA加拿大(mibei77.com 米贝节点分享) #17'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 178.93.212.234
+  type: ss
+- cipher: aes-256-gcm
+  name: '🇨🇦 CA加拿大(mibei77.com 米贝节点分享) #18'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 178.93.212.144
+  type: ss
+- cipher: aes-256-gcm
+  name: '🇨🇦 CA加拿大(mibei77.com 米贝节点分享) #22'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 178.93.212.45
+  type: ss
+- cipher: aes-256-gcm
+  name: '🇨🇦 CA加拿大(mibei77.com 米贝节点分享) #26'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 178.93.212.171
+  type: ss
+- cipher: aes-256-gcm
+  name: '🇨🇦 CA加拿大(mibei77.com 米贝节点分享) #30'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 178.93.212.207
+  type: ss
+- cipher: aes-256-gcm
+  name: '🇨🇦 加拿大 | CAN #5'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 178.93.212.72
   type: ss
-- cipher: rc4-md5
-  name: 🇨🇦CA-137.184.174.93-0249
-  password: 14fFPrbezE3HDZzsMOr6
-  port: 8080
-  server: 137.184.174.93
-  type: ss
+  udp: true
 - cipher: aes-256-gcm
   name: '🇨🇦[www.v2nodes.com] ss-CA-1538... #1'
   password: zDNVedRFPQexG9v
   port: 445
   server: 51.222.12.127
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇨🇦[www.v2nodes.com] ss-CA-1625...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 178.93.212.189
-  type: ss
-- cipher: aes-256-gcm
-  name: '🏳[www.v2nodes.com] ss- #28'
-  password: cdBIDV42DCwnfIN
-  port: 8118
-  server: 51.79.85.185
   type: ss
