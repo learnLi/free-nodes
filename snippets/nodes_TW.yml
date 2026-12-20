@@ -1,16 +1,6 @@
 proxies:
 - alterId: 0
   cipher: auto
-  name: TW 🇹🇼 | @Raydikalx | 224E00
-  network: tcp
-  port: 794
-  server: 2.27.174.110
-  servername: ''
-  tls: false
-  type: vmess
-  uuid: fd2c3c77-1984-4f7c-befe-efba034e1f3c
-- alterId: 0
-  cipher: auto
   name: TW 🇹🇼 | @Raydikalx | C877CB
   network: tcp
   port: 1270
@@ -19,6 +9,29 @@ proxies:
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: vmess-2181616998
+  network: tcp
+  port: 11371
+  server: 136.176.200.15
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇹🇼TW-165.154.226.45-5364
+  network: ws
+  port: 80
+  server: 165.154.226.45
+  servername: ''
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  uuid: fa0702f4-8ec9-48e5-9b53-a0afb7c3717e
+  ws-opts:
+    path: /
 - name: '台湾1|@ripaojiedian #1'
   network: tcp
   password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0

@@ -25,28 +25,6 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  grpc-opts:
-    grpc-service-name: vmess-grpc
-  name: FR 🇫🇷 | @Raydikalx | B93E40
-  network: grpc
-  port: 443
-  server: fr1.vmess.site
-  servername: fr1.vmess.site
-  tls: true
-  type: vmess
-  uuid: 88888888-8888-8888-8888-888888888888
-- alterId: 0
-  cipher: auto
-  name: FR 🇫🇷 | @Raydikalx | BD1E4C
-  network: tcp
-  port: 11371
-  server: 87.85.245.6
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
   name: 🇫🇷 法国 | FRA
   network: tcp
   port: 1270
@@ -67,36 +45,6 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: 🇫🇷FR-146.59.85.226-1432
-  network: ws
-  port: 443
-  server: 146.59.85.226
-  servername: ''
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
-  ws-opts:
-    headers:
-      Host: pelang.org
-    path: linkvws
-- alterId: 0
-  cipher: auto
-  name: 🇫🇷FR-146.59.92.219-0049
-  network: ws
-  port: 2096
-  server: 146.59.92.219
-  servername: ''
-  skip-cert-verify: true
-  tls: false
-  type: vmess
-  uuid: aca71b13-ec8a-466d-c28f-43516d3cf246
-  ws-opts:
-    headers:
-      Host: 146.59.92.219
-    path: /
-- alterId: 0
-  cipher: auto
   name: 🇫🇷FR-152.228.191.232-7686
   network: ws
   port: 443
@@ -108,6 +56,19 @@ proxies:
   uuid: 91646f9a-b4e9-4aca-bfe3-8892b3e58fe7
   ws-opts:
     path: /ray
+- alterId: 0
+  cipher: auto
+  name: 🇫🇷FR-51.77.158.169-4900
+  network: ws
+  port: 2096
+  server: 51.77.158.169
+  servername: ''
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  uuid: c92fd902-b5d3-4208-bb48-630b1c7babea
+  ws-opts:
+    path: /
 - name: FR法国丨yoyapai.com\r
   password: humanity
   port: 443
