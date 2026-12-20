@@ -1,4 +1,13 @@
 proxies:
+- alterId: 0
+  cipher: auto
+  name: KR 🇰🇷 | @Raydikalx | E9F97A
+  network: raw
+  port: 443
+  server: 140.238.2.250
+  tls: false
+  type: vmess
+  uuid: 41a7089a-040b-4538-8b8d-010902405bde
 - name: '🇰🇷[www.v2nodes.com] vless-KR-1... #2'
   network: ws
   port: 25555
@@ -23,9 +32,3 @@ proxies:
   sni: vpn-kr-003.fastervpn.world
   tls: false
   type: hysteria2
-- cipher: chacha20-ietf-poly1305
-  name: '🇰🇷[www.v2nodes.com] ss-KR-1126... #1'
-  password: '!!str 12242'
-  port: 10099
-  server: 115.161.136.145
-  type: ss
