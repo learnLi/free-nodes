@@ -1,10 +1,22 @@
 proxies:
 - alterId: 0
   cipher: auto
-  name: KR 🇰🇷 | @Raydikalx | E9F97A
-  network: raw
-  port: 443
-  server: 140.238.2.250
+  name: 🇰🇷KR-92.223.61.25-1161
+  network: ws
+  port: 80
+  server: 92.223.61.25
+  servername: ''
+  skip-cert-verify: true
   tls: false
   type: vmess
-  uuid: 41a7089a-040b-4538-8b8d-010902405bde
+  uuid: 22aa72b1-605b-4807-8a81-fb414cbb409c
+  ws-opts:
+    headers:
+      Host: mizban888.servecounterstrike.com
+    path: /
+- cipher: chacha20-ietf-poly1305
+  name: 🇰🇷[www.v2nodes.com] ss-KR-1126...
+  password: '!!str 12242'
+  port: 10099
+  server: 115.161.136.145
+  type: ss

@@ -1,30 +1,11 @@
 proxies:
 - alterId: 0
   cipher: auto
-  name: SG 🇸🇬 | @Raydikalx | A5D8F4
-  network: tcp
-  port: 52364
-  server: fin-5.povrak.ir
-  servername: ''
-  tls: false
-  type: vmess
-  uuid: 06e769f1-96f8-4071-8910-b8f81b25d724
-- alterId: 0
-  cipher: auto
-  name: vmess-2169987515
-  network: tcp
-  port: 1270
-  server: 178.83.114.53
+  name: vmess-2170628199
+  network: raw
+  port: 11371
+  server: 178.83.114.78
   servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇸🇬 SG新加坡(mibei77.com 米贝节点分享)
-  network: tcp
-  port: 1270
-  server: 158.173.142.208
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -41,19 +22,19 @@ proxies:
   uuid: e9c4ce52-9a78-4381-b6f8-23350bc4d606
   ws-opts:
     path: /v2ray
-- alterId: 64
+- alterId: '0'
   cipher: auto
-  name: 🇸🇬SG-202.79.172.53-1929
-  network: ws
-  port: 443
-  server: 202.79.172.53
-  servername: ''
-  skip-cert-verify: true
+  name: 🇸🇬SG_1|1.4MB/s
+  network: tcp
+  port: 1270
+  server: 158.173.142.208
+  servername: xmfhlpy.com
+  skip-cert-verify: false
   tls: true
   type: vmess
-  uuid: 30216206-14b7-40e7-995d-61c1219ba584
-  ws-opts:
-    path: /path/220128071100
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
 - name: '🇸🇬[www.v2nodes.com] vless-SG-2... #2'
   network: ws
   port: 2052
@@ -117,13 +98,3 @@ proxies:
   port: 19999
   server: 158.173.142.9
   type: ss
-- name: 🇸🇬SG_1|1.1MB/s|R002-260618
-  port: 8443
-  server: 66.42.49.247
-  skip-cert-verify: true
-  sni: 66.42.49.247
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
