@@ -1,48 +1,34 @@
 proxies:
 - alterId: 0
   cipher: auto
-  name: CN 🇨🇳 | @Raydikalx | 0B9564
-  network: ws
-  port: 10086
-  server: 120.48.133.162
-  servername: ''
-  tls: false
-  type: vmess
-  uuid: a01e5d56-464f-45b9-b600-164db4700162
-  ws-opts: {}
-- alterId: 0
-  cipher: auto
-  name: CN 🇨🇳 | @Raydikalx | 609498
-  network: ws
-  port: 10086
-  server: 120.48.133.162
-  servername: ''
-  tls: false
-  type: vmess
-  uuid: c2739007-0b45-4799-8c8f-63265965d926
-  ws-opts:
-    path: /
-- alterId: 0
-  cipher: auto
-  name: CN 🇨🇳 | @Raydikalx | 7AD55E
+  name: CN 🇨🇳 | @Raydikalx | 3BB29A
   network: tcp
-  port: 50013
+  port: 50011
+  server: 36.133.74.15
+  servername: ''
+  tls: false
+  type: vmess
+  uuid: e1be6941-0667-469c-9224-6f34adb549ba
+- alterId: 0
+  cipher: auto
+  name: CN 🇨🇳 | @Raydikalx | 6C11D3
+  network: tcp
+  port: 50012
   server: 36.133.78.37
   tls: false
   type: vmess
-  uuid: f114d414-1535-4321-856c-29979eeed799
+  uuid: 1b30f413-2865-4d40-9146-4207778718cd
 - ip: 172.16.0.2/32
-  ipv6: 2606:4700:110:8e4e:939b:b987:39aa:c46c/128
   mtu: 1280
-  name: 🇨🇳CN_1|1.3MB/s
-  port: 4198
-  private-key: OEysS/3kryZt7O/RobQFlmPatDWuUl9bwef0IoMX/Uo=
+  name: 🇨🇳CN_1|2.0MB/s
+  port: 500
+  presharedkey: ''
+  private-key: cMxekgAnVSNb+rgOySV+74ogaJhqpJtShZaECZCY6k4=
   public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
   reserved:
-  - 0
-  - 0
-  - 0
-  server: 8.6.112.200
+  - 236
+  - 210
+  - 245
+  server: 162.159.192.1
   type: wireguard
   udp: true
-  x-toolall-mihomo: true

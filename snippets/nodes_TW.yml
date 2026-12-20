@@ -1,17 +1,7 @@
 proxies:
 - alterId: 0
   cipher: auto
-  name: TW 🇹🇼 | @Raydikalx | C877CB
-  network: tcp
-  port: 1270
-  server: 136.176.200.8
-  servername: ''
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: vmess-2181616998
+  name: TW 🇹🇼 | @Raydikalx | F802B4
   network: tcp
   port: 11371
   server: 136.176.200.15
@@ -19,19 +9,15 @@ proxies:
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇹🇼TW-165.154.226.45-5364
+- name: TW TROJAN-29 | free-nodes
   network: ws
-  port: 80
-  server: 165.154.226.45
-  servername: ''
-  skip-cert-verify: true
-  tls: false
-  type: vmess
-  uuid: fa0702f4-8ec9-48e5-9b53-a0afb7c3717e
+  password: 2c366360-0333-4738-9423-6d5b378e3594
+  port: 443
+  server: zephyr-tw2.bpca2026.top
+  sni: zephyr-tw2.bpca2026.top
+  type: trojan
   ws-opts:
-    path: /
+    path: '%2Fimages'
 - name: '台湾1|@ripaojiedian #1'
   network: tcp
   password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0

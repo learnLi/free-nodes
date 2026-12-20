@@ -1,18 +1,4 @@
 proxies:
-- alterId: 0
-  cipher: auto
-  name: KR 🇰🇷 | @Raydikalx | 19EBD7
-  network: ws
-  port: 443
-  server: seoul01.zgjok.com
-  servername: seoul01.zgjok.com
-  tls: true
-  type: vmess
-  uuid: 182f1650-ca13-480c-b0b4-1ca44ed0504e
-  ws-opts:
-    headers:
-      Host: seoul01.zgjok.com
-    path: /henis01
 - name: '🇰🇷[www.v2nodes.com] vless-KR-1... #2'
   network: ws
   port: 25555
@@ -37,12 +23,6 @@ proxies:
   sni: vpn-kr-003.fastervpn.world
   tls: false
   type: hysteria2
-- cipher: aes-256-gcm
-  name: 🇰🇷 KR韩国(mibei77.com 米贝节点分享)
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 2999
-  server: 202.50.253.36
-  type: ss
 - cipher: chacha20-ietf-poly1305
   name: '🇰🇷[www.v2nodes.com] ss-KR-1126... #1'
   password: '!!str 12242'

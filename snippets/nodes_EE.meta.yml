@@ -1,13 +1,11 @@
 proxies:
-- alpn:
-  - h2
-  grpc-opts:
-    grpc-service-name: ajv
-  name: 🇪🇪EE_1|2.2MB/s
-  network: grpc
-  password: N4Z737vvXJ-KqoLKc9pDgRcpSFTy8z4K
-  port: 443
-  server: 31.77.138.59
-  skip-cert-verify: false
-  sni: fl.global-cdn.org
-  type: trojan
+- alterId: 0
+  cipher: aes-128-gcm
+  name: IR 🇮🇷 | @Raydikalx | 9EED75
+  network: tcp
+  port: 1027
+  server: s1.connect.bloroxy.net
+  servername: none
+  tls: false
+  type: vmess
+  uuid: a8db1a30-f66a-428e-ad1d-4f17c76b57e3
