@@ -1,37 +1,28 @@
 proxies:
 - alterId: 0
   cipher: auto
-  name: FR 🇫🇷 | @Raydikalx | 809F6D
+  name: FR 🇫🇷 | @Raydikalx | 779CB4
   network: tcp
   port: 1270
-  server: leviko-fr6835.shopingggg.ir
+  server: 172.99.189.239
   servername: xmfhlpy.com
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: FR 🇫🇷 | @Raydikalx | 836365
-  network: tcp
-  port: 11371
-  server: 91.134.35.39
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: FR 🇫🇷 | @Raydikalx | BB13BB
+  name: FR 🇫🇷 | @Raydikalx | E86967
   network: ws
-  port: 443
-  server: vspeedfast.org
-  servername: vspeedfast.org
-  tls: true
+  port: 20222
+  server: 51.75.118.5
+  servername: ''
+  tls: false
   type: vmess
-  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+  uuid: 418ddc75-aa9c-4e5d-a9a3-82c50a5a02b6
   ws-opts:
     headers:
-      Host: vspeedfast.org
-    path: /linkvws
+      Host: 51.75.118.5
+    path: /parham-confing-vmess?u=3edbb4f2-65a2-439b-bb98-7d3f8bba62f4-2df79a37dad10ce85be2ddc5
 - alterId: 0
   cipher: auto
   name: 🇫🇷 FR法国(mibei77.com 米贝节点分享)
@@ -43,7 +34,16 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: 🇫🇷 法国 | FRA
+  name: '🇫🇷 法国 | FRA #1'
+  network: tcp
+  port: 1270
+  server: 178.93.91.8
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '🇫🇷 法国 | FRA #2'
   port: 1270
   server: 178.93.91.17
   servername: xmfhlpy.com
@@ -54,10 +54,12 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '🇫🇷 法国 | FRA #2'
+  name: '🇫🇷 法国 | FRA #3'
   network: tcp
   port: 1270
   server: 178.93.91.17
+  servername: xmfhlpy.com
+  skip-cert-verify: true
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -153,12 +155,6 @@ proxies:
   server: 167.17.64.22
   type: ss
 - cipher: aes-256-gcm
-  name: '🇫🇷[www.v2nodes.com] ss-FR-1616... #1'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 23.162.152.22
-  type: ss
-- cipher: aes-256-gcm
   name: '🇫🇷[www.v2nodes.com] ss-FR-1625... #3'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
@@ -169,6 +165,12 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 38.109.228.144
+  type: ss
+- cipher: aes-256-gcm
+  name: '🇫🇷[www.v2nodes.com] ss-FR-1625... #5'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 38.109.228.210
   type: ss
 - cipher: aes-256-gcm
   name: '🇫🇷[www.v2nodes.com] ss-FR-1626... #2'
@@ -182,6 +184,12 @@ proxies:
   port: 19999
   server: 178.92.58.36
   type: ss
+- cipher: aes-256-gcm
+  name: '🏳[www.v2nodes.com] ss- #17'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 23.162.152.22
+  type: ss
 - name: FR_speednode_0007
   port: 6103
   server: 87.98.174.157
@@ -189,3 +197,14 @@ proxies:
   tls: true
   type: http
   udp: true
+- alpn:
+  - h3
+  auth-str: github.com/Alvin9999-newpac/fanqiang
+  down: '20'
+  name: 🇫🇷FR_2|1.0MB/s
+  port: 55668
+  server: 195.154.44.227
+  skip-cert-verify: true
+  type: hysteria
+  up: '20'
+  x-toolall-mihomo: true

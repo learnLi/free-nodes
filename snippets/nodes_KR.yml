@@ -1,4 +1,32 @@
 proxies:
+- alterId: 0
+  cipher: auto
+  name: KR 🇰🇷 | @Raydikalx | 71314A
+  network: ws
+  port: 443
+  server: WIDkzavxwwjiXsNk.v.3dns.vip
+  servername: WIDkzavxwwjiXsNk.v.3dns.vip
+  tls: true
+  type: vmess
+  uuid: efe82ebc-46b3-4242-b612-b652b8fbc870
+  ws-opts:
+    headers:
+      Host: WIDkzavxwwjiXsNk.v.3dns.vip
+    path: /ws-vmess
+- alterId: 0
+  cipher: auto
+  name: KR 🇰🇷 | @Raydikalx | BDABD1
+  network: ws
+  port: 16618
+  server: rpn83.linuxlh.xin
+  servername: ''
+  tls: false
+  type: vmess
+  uuid: ee7c184a-8064-41dd-af7a-858486fab5f4
+  ws-opts:
+    headers:
+      Host: c1682350af636007589540de36b65402.mobgslb.tbcache.com
+    path: /
 - name: '韩国|@ripaojiedian #1'
   network: tcp
   password: 5a7a23b9-0699-4bd6-b558-cc57fe3f8ed4
@@ -9,7 +37,7 @@ proxies:
   type: trojan
   udp: true
 - cipher: chacha20-ietf-poly1305
-  name: '🇰🇷[www.v2nodes.com] ss-KR-1126... #1'
+  name: 🇰🇷[www.v2nodes.com] ss-KR-1126...
   password: '!!str 12242'
   port: 10099
   server: 115.161.136.145
