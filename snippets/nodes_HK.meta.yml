@@ -1,43 +1,15 @@
 proxies:
 - alterId: 0
   cipher: auto
-  name: HK 🇭🇰 | @Raydikalx | 178620
+  name: HK 🇭🇰 | @Raydikalx | A7E1A8
   network: ws
   port: 443
-  server: ejomsxptp19apygl.v.3dns.vip
-  servername: null
-  tls: true
-  type: vmess
-  uuid: 88888888-8888-8888-8888-888888888888
-  ws-opts:
-    path: /ws-vmess
-- alterId: 0
-  cipher: auto
-  name: HK 🇭🇰 | @Raydikalx | 3AB476
-  network: ws
-  port: 443
-  server: 47.243.167.44
-  servername: ''
+  server: rhhierkwrf6fhs2h.v.3dns.vip
+  servername: rhhierkwrf6fhs2h.v.3dns.vip
   tls: true
   type: vmess
   uuid: 78b3f149-f037-465d-b2fb-11adb6f73ff8
   ws-opts:
-    headers:
-      Host: rhHiErkwRf6fHs2H.v.3dns.vip
-    path: /ws-vmess
-- alterId: 0
-  cipher: auto
-  name: HK 🇭🇰 | @Raydikalx | 46DBC6
-  network: ws
-  port: 443
-  server: 43.198.204.35
-  servername: ce0gedpxwou6cqon.v.3dns.vip
-  tls: true
-  type: vmess
-  uuid: 88888888-8888-8888-8888-888888888888
-  ws-opts:
-    headers:
-      Host: ce0gedpxwou6cqon.v.3dns.vip
     path: /ws-vmess
 - alterId: 0
   cipher: auto
@@ -53,53 +25,49 @@ proxies:
     path: /
 - alterId: 0
   cipher: auto
-  name: HK 🇭🇰 | @Raydikalx | CC99E0
-  network: ws
-  port: 443
-  server: prozac-celebrities-inclusion-parallel.trycloudflare.com
-  servername: prozac-celebrities-inclusion-parallel.trycloudflare.com
-  tls: true
+  name: HK 🇭🇰 | @Raydikalx | BAD501
+  network: tcp
+  port: 9999
+  server: 8.217.230.196
+  servername: ''
+  tls: false
   type: vmess
-  uuid: 2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea
-  ws-opts:
-    headers:
-      Host: prozac-celebrities-inclusion-parallel.trycloudflare.com
-    path: /2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea-vm
+  uuid: 02dc4f5b-b87d-410d-b9d5-0c6f921d92f8
 - alterId: 0
   cipher: auto
-  name: HK 🇭🇰 | @Raydikalx | CF7068
+  name: HK 🇭🇰 | @Raydikalx | F7E879
   network: ws
   port: 443
-  server: 47.242.79.198
-  skip-cert-verify: true
+  server: 3j41E63Msh9TgXvR.v.3dns.vip
   tls: true
   type: vmess
   uuid: 88888888-8888-8888-8888-888888888888
   ws-opts:
     headers:
-      Host: ejOMsxPtP19APyGL.v.3dns.vip
+      Host: 3j41E63Msh9TgXvR.v.3dns.vip
     path: /ws-vmess
 - alterId: 0
   cipher: auto
-  name: HK 🇭🇰 | @Raydikalx | E468F8
-  network: raw
-  port: 21034
-  server: dog-tw.kunlun01dns.com
-  tls: false
+  name: vmess-2171045258
+  network: tcp
+  port: 1270
+  server: 151.247.44.8
+  servername: xmfhlpy.com
+  tls: true
   type: vmess
-  uuid: 9464ca40-dd75-3742-a628-d931a9f413b2
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: 🇭🇰HK-8.210.48.219-2914
+  name: 🇭🇰HK-47.243.230.222-2117
   network: http
-  port: 26812
-  server: 8.210.48.219
+  port: 35668
+  server: 47.243.230.222
   servername: ''
   skip-cert-verify: true
   tls: false
   type: vmess
-  uuid: cbe5ac22-eb42-4ca9-9fdc-283e57f98008
-- name: 🇭🇰HK_1|4.6MB/s
+  uuid: ab4df3ef-e77f-4f2a-bfb8-63604412f73b
+- name: '香港1|@ripaojiedian #1'
   network: tcp
   password: 5a7a23b9-0699-4bd6-b558-cc57fe3f8ed4
   port: 27120
@@ -107,6 +75,16 @@ proxies:
   skip-cert-verify: true
   sni: www.biliimg.com
   type: trojan
+  udp: true
+- auth: 28e80a5f-3e1d-4943-b6fe-066dfb0849c0
+  name: 🇭🇰 香港 | HKG
+  password: 28e80a5f-3e1d-4943-b6fe-066dfb0849c0
+  port: 20000
+  ports: 20000-50000
+  server: 209.9.200.67
+  skip-cert-verify: true
+  sni: www.78778m.cn
+  type: hysteria2
   udp: true
 - client-fingerprint: chrome
   name: 🇭🇰 香港3|@ripaojiedian
@@ -132,14 +110,8 @@ proxies:
   port: 19999
   server: 151.247.44.9
   type: ss
-- cipher: chacha20-ietf-poly1305
-  name: '🇭🇰[www.v2nodes.com] ss-HK-1625... #3'
-  password: woHsND8gRnonokyrw9G0NjfOvmd5IWpsEZZWKfHY2jM
-  port: 3443
-  server: 38.207.142.92
-  type: ss
 - cipher: aes-256-gcm
-  name: '🇭🇰[www.v2nodes.com] ss-HK-1625... #4'
+  name: '🇭🇰[www.v2nodes.com] ss-HK-1625... #3'
   password: DdJqjGAQ8QZzgSOn4rU/KG3zsNm+SVrDE3wMWxVlHt8=
   port: 10612
   server: 47.242.116.137

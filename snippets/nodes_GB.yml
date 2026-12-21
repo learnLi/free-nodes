@@ -1,30 +1,51 @@
 proxies:
 - alterId: 0
   cipher: auto
-  name: GB 🇬🇧 | @Raydikalx | 8CE33A
+  name: GB 🇬🇧 | @Raydikalx | 1BC2B4
   network: tcp
-  port: 11371
-  server: 82.110.60.42
+  port: 1270
+  server: 82.153.233.80
   servername: xmfhlpy.com
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: GB 🇬🇧 | @Raydikalx | BE0B5D
+  name: GB 🇬🇧 | @Raydikalx | A90D91
+  network: tcp
+  port: 42970
+  server: vpn.rezapanel.ir
+  servername: ''
+  tls: false
+  type: vmess
+  uuid: 9d4857b0-62bb-47ee-9e1e-dee99b384465
+- alterId: 0
+  cipher: auto
+  name: GB 🇬🇧 | @Raydikalx | F5ADF1
   network: tcp
   port: 11371
-  server: 82.153.62.24
+  server: 87.82.61.24
   servername: xmfhlpy.com
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: 🇩🇪DE_16|1.1MB/s
+  name: 🇨🇭CH_4|1.8MB/s
   network: tcp
   port: 11371
-  server: 82.153.62.151
+  server: 82.153.233.33
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇨🇭CH_6|1.5MB/s
+  network: tcp
+  port: 1270
+  server: 82.153.233.26
   servername: xmfhlpy.com
   skip-cert-verify: false
   tls: true
@@ -41,23 +62,61 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '🇬🇧 英国 V2CROSS.COM #1'
+  name: 🇬🇧 英国 | GBR
+  port: 11371
+  server: 87.82.61.78
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '🇬🇧 英国 | GBR #3'
+  network: tcp
+  port: 11371
+  server: 87.82.61.78
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '🇬🇧 英国 | GBR #4'
   network: tcp
   port: 1270
-  server: 82.153.62.62
+  server: 176.126.194.8
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '🇬🇧 英国 | GBR #5'
+  network: tcp
+  port: 1270
+  server: 87.82.61.35
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '🇬🇧 英国 | GBR #6'
+  network: tcp
+  port: 11371
+  server: 82.110.49.15
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
   name: 🇬🇧 英国 | GBR 2
-  network: tcp
-  port: 11371
-  server: 176.126.192.6
+  port: 1270
+  server: 176.126.194.8
   servername: xmfhlpy.com
   skip-cert-verify: true
   tls: true
   type: vmess
+  udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
@@ -70,149 +129,171 @@ proxies:
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '🇬🇧 英国 | GBR 3 #1'
+  port: 1270
+  server: 87.82.61.35
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇬🇧 英国 | GBR 4
+  port: 11371
+  server: 82.110.49.15
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇬🇧GB_2|1.9MB/s
+  port: 1270
+  server: 87.83.1.8
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - cipher: aes-256-gcm
-  name: 🇬🇧GB-82.153.233.27-0487
+  name: '🇬🇧 英国 | GBR #7'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 185.122.130.27
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇬🇧GB-82.153.233.27-0239
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 82.153.233.27
   type: ss
 - cipher: aes-256-gcm
-  name: 🇬🇧GB-82.153.233.45-0218
+  name: 🇬🇧GB-82.153.233.45-0268
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 82.153.233.45
   type: ss
 - cipher: aes-256-gcm
-  name: 🇬🇧GB-82.153.62.117-0630
+  name: 🇬🇧GB-82.153.62.117-0218
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 82.153.62.117
   type: ss
 - cipher: aes-256-gcm
-  name: 🇬🇧GB-82.153.62.154-0506
+  name: 🇬🇧GB-82.153.62.136-0212
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 82.153.62.154
+  server: 82.153.62.136
   type: ss
 - cipher: aes-256-gcm
-  name: 🇬🇧GB-82.153.62.9-0504
+  name: 🇬🇧GB-82.153.62.72-0227
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 82.153.62.9
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇬🇧GB-82.153.62.90-0631
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 82.153.62.90
+  server: 82.153.62.72
   type: ss
 - cipher: chacha20-ietf-poly1305
-  name: 🇬🇧GB-82.38.31.179-5365
+  name: 🇬🇧GB-82.38.31.179-0264
   password: k1dBOmOB4oqi7Ump37a1bQ
   port: 8080
   server: 82.38.31.179
   type: ss
 - cipher: chacha20-ietf-poly1305
-  name: 🇬🇧GB-82.38.31.184-0200
+  name: 🇬🇧GB-82.38.31.184-0290
   password: k1dBOmOB4oqi7Ump37a1bQ
   port: 8080
   server: 82.38.31.184
   type: ss
 - cipher: chacha20-ietf-poly1305
-  name: 🇬🇧GB-82.38.31.186-0255
+  name: 🇬🇧GB-82.38.31.186-0230
   password: k1dBOmOB4oqi7Ump37a1bQ
   port: 8080
   server: 82.38.31.186
   type: ss
 - cipher: chacha20-ietf-poly1305
-  name: 🇬🇧GB-82.38.31.187-0183
+  name: 🇬🇧GB-82.38.31.187-0235
   password: k1dBOmOB4oqi7Ump37a1bQ
   port: 8080
   server: 82.38.31.187
   type: ss
 - cipher: chacha20-ietf-poly1305
-  name: 🇬🇧GB-82.38.31.189-0213
+  name: 🇬🇧GB-82.38.31.189-0236
   password: k1dBOmOB4oqi7Ump37a1bQ
   port: 8080
   server: 82.38.31.189
   type: ss
 - cipher: chacha20-ietf-poly1305
-  name: 🇬🇧GB-82.38.31.190-0222
+  name: 🇬🇧GB-82.38.31.190-0259
   password: k1dBOmOB4oqi7Ump37a1bQ
   port: 8080
   server: 82.38.31.190
   type: ss
 - cipher: chacha20-ietf-poly1305
-  name: 🇬🇧GB-82.38.31.191-0252
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  port: 8080
-  server: 82.38.31.191
-  type: ss
-- cipher: chacha20-ietf-poly1305
-  name: 🇬🇧GB-82.38.31.192-0217
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  port: 8080
-  server: 82.38.31.192
-  type: ss
-- cipher: chacha20-ietf-poly1305
-  name: 🇬🇧GB-82.38.31.193-0214
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  port: 8080
-  server: 82.38.31.193
-  type: ss
-- cipher: chacha20-ietf-poly1305
-  name: 🇬🇧GB-82.38.31.194-0192
+  name: 🇬🇧GB-82.38.31.194-0312
   password: k1dBOmOB4oqi7Ump37a1bQ
   port: 8080
   server: 82.38.31.194
   type: ss
 - cipher: chacha20-ietf-poly1305
-  name: 🇬🇧GB-82.38.31.201-0184
+  name: 🇬🇧GB-82.38.31.201-0199
   password: k1dBOmOB4oqi7Ump37a1bQ
   port: 8080
   server: 82.38.31.201
   type: ss
 - cipher: chacha20-ietf-poly1305
-  name: 🇬🇧GB-82.38.31.202-0198
+  name: 🇬🇧GB-82.38.31.202-0255
   password: k1dBOmOB4oqi7Ump37a1bQ
   port: 8080
   server: 82.38.31.202
   type: ss
 - cipher: chacha20-ietf-poly1305
-  name: 🇬🇧GB-82.38.31.205-0179
+  name: 🇬🇧GB-82.38.31.205-0247
   password: k1dBOmOB4oqi7Ump37a1bQ
   port: 8080
   server: 82.38.31.205
   type: ss
 - cipher: chacha20-ietf-poly1305
-  name: 🇬🇧GB-82.38.31.206-0300
+  name: 🇬🇧GB-82.38.31.206-5765
   password: k1dBOmOB4oqi7Ump37a1bQ
   port: 8080
   server: 82.38.31.206
   type: ss
 - cipher: chacha20-ietf-poly1305
-  name: 🇬🇧GB-82.38.31.208-0302
+  name: 🇬🇧GB-82.38.31.208-0275
   password: k1dBOmOB4oqi7Ump37a1bQ
   port: 8080
   server: 82.38.31.208
   type: ss
 - cipher: chacha20-ietf-poly1305
-  name: 🇬🇧GB-82.38.31.210-0251
+  name: 🇬🇧GB-82.38.31.210-0260
   password: k1dBOmOB4oqi7Ump37a1bQ
   port: 8080
   server: 82.38.31.210
   type: ss
 - cipher: chacha20-ietf-poly1305
-  name: 🇬🇧GB-82.38.31.212-0185
+  name: 🇬🇧GB-82.38.31.212-0262
   password: k1dBOmOB4oqi7Ump37a1bQ
   port: 8080
   server: 82.38.31.212
   type: ss
 - cipher: chacha20-ietf-poly1305
-  name: 🇬🇧GB-82.38.31.214-0234
+  name: 🇬🇧GB-82.38.31.214-0285
   password: k1dBOmOB4oqi7Ump37a1bQ
   port: 8080
   server: 82.38.31.214
+  type: ss
+- cipher: chacha20-ietf-poly1305
+  name: 🇬🇧GB-82.38.31.217-0272
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  port: 8080
+  server: 82.38.31.217
   type: ss
 - cipher: aes-256-gcm
   name: '🇬🇧[www.v2nodes.com] ss-GB-1602... #1'
@@ -233,7 +314,7 @@ proxies:
   server: 38.114.120.221
   type: ss
 - cipher: aes-256-gcm
-  name: '🇬🇧[www.v2nodes.com] ss-GB-1616... #2'
+  name: '🇬🇧[www.v2nodes.com] ss-GB-1616... #1'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 198.244.201.129
@@ -244,23 +325,17 @@ proxies:
   port: 19999
   server: 38.114.120.191
   type: ss
-- cipher: chacha20-ietf-poly1305
-  name: '🇬🇧[www.v2nodes.com] ss-GB-1625... #11'
-  password: n87cM0Lv7Y3T
-  port: 443
-  server: 66.163.117.245
-  type: ss
 - cipher: aes-256-gcm
-  name: '🇬🇧[www.v2nodes.com] ss-GB-1625... #6'
+  name: '🇬🇧[www.v2nodes.com] ss-GB-1625... #7'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 149.7.16.30
   type: ss
 - cipher: aes-256-gcm
-  name: '🇬🇧[www.v2nodes.com] ss-GB-1625... #7'
+  name: '🇬🇧[www.v2nodes.com] ss-GB-1625... #8'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 172.99.190.149
+  server: 149.7.16.66
   type: ss
 - cipher: aes-256-gcm
   name: '🇬🇧[www.v2nodes.com] ss-GB-1625... #9'
@@ -269,26 +344,26 @@ proxies:
   server: 172.99.190.64
   type: ss
 - cipher: aes-256-gcm
-  name: '🇬🇧[www.v2nodes.com] ss-GB-1626... #1'
+  name: '🇬🇧[www.v2nodes.com] ss-GB-1626... #2'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 185.122.130.9
   type: ss
 - cipher: aes-256-gcm
-  name: '🇬🇧[www.v2nodes.com] ss-GB-1626... #2'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 158.173.134.9
-  type: ss
-- cipher: aes-256-gcm
   name: '🏳[www.v2nodes.com] ss- #10'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 172.99.190.13
+  server: 172.99.190.149
+  type: ss
+- cipher: chacha20-ietf-poly1305
+  name: '🏳[www.v2nodes.com] ss- #11'
+  password: n87cM0Lv7Y3T
+  port: 443
+  server: 66.163.117.245
   type: ss
 - cipher: aes-256-gcm
-  name: '🏳[www.v2nodes.com] ss- #12'
+  name: '🏳[www.v2nodes.com] ss- #9'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 198.244.202.215
+  server: 158.173.134.9
   type: ss

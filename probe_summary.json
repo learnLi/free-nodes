@@ -1,18 +1,18 @@
 {
-  "total": 1376,
+  "total": 1381,
   "egress": {
-    "ip": "52.154.133.23",
+    "ip": "20.106.191.56",
     "method": "direct",
     "country": "United States",
-    "city": "Des Moines",
+    "city": "Dulles",
     "org": "Microsoft Corporation"
   },
-  "tcp_applicable": 1330,
-  "tcp_ok": 1209,
-  "tcp_rate": "90.9%",
-  "tls_applicable": 589,
-  "tls_ok": 563,
-  "tls_rate": "95.6%",
+  "tcp_applicable": 1335,
+  "tcp_ok": 1226,
+  "tcp_rate": "91.8%",
+  "tls_applicable": 613,
+  "tls_ok": 591,
+  "tls_rate": "96.4%",
   "quic_applicable": 46,
   "quic_ok": 1,
   "quic_rate": "2.2%",
@@ -22,56 +22,56 @@
       "host": "1.1.1.1",
       "port": 443,
       "ok": true,
-      "ms": 13,
+      "ms": 2,
       "err": ""
     },
     {
       "host": "8.8.8.8",
       "port": 443,
       "ok": true,
-      "ms": 11,
+      "ms": 2,
       "err": ""
     },
     {
       "host": "github.com",
       "port": 443,
       "ok": true,
-      "ms": 30,
+      "ms": 4,
       "err": ""
     }
   ],
   "by_type": {
     "anytls": {
-      "total": 8,
-      "ok": 7
+      "total": 5,
+      "ok": 5
     },
     "http": {
-      "total": 30,
-      "ok": 29
+      "total": 22,
+      "ok": 19
     },
     "hysteria": {
-      "total": 11,
+      "total": 1,
       "ok": 0
+    },
+    "socks5": {
+      "total": 1,
+      "ok": 1
     },
     "ss": {
-      "total": 573,
-      "ok": 540
+      "total": 581,
+      "ok": 548
     },
     "trojan": {
-      "total": 55,
-      "ok": 43
+      "total": 51,
+      "ok": 41
     },
     "vless": {
-      "total": 62,
-      "ok": 61
+      "total": 61,
+      "ok": 60
     },
     "vmess": {
-      "total": 588,
-      "ok": 529
-    },
-    "wireguard": {
-      "total": 3,
-      "ok": 0
+      "total": 613,
+      "ok": 552
     }
   },
   "by_type_quic": {

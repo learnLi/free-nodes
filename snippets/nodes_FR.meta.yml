@@ -1,10 +1,10 @@
 proxies:
 - alterId: 0
   cipher: auto
-  name: FR 🇫🇷 | @Raydikalx | 17F596
+  name: FR 🇫🇷 | @Raydikalx | 809F6D
   network: tcp
   port: 1270
-  server: 87.85.245.8
+  server: leviko-fr6835.shopingggg.ir
   servername: xmfhlpy.com
   tls: true
   type: vmess
@@ -20,6 +20,20 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
+  name: FR 🇫🇷 | @Raydikalx | BB13BB
+  network: ws
+  port: 443
+  server: vspeedfast.org
+  servername: vspeedfast.org
+  tls: true
+  type: vmess
+  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+  ws-opts:
+    headers:
+      Host: vspeedfast.org
+    path: /linkvws
+- alterId: 0
+  cipher: auto
   name: 🇫🇷 FR法国(mibei77.com 米贝节点分享)
   network: tcp
   port: 11371
@@ -27,49 +41,27 @@ proxies:
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alpn:
-  - h2
-  - http/1.1
-  client-fingerprint: firefox
-  name: '🇫🇷 法国 | FRA #3'
-  network: xhttp
-  port: 30001
-  server: 213.152.171.12
-  servername: mama7a.baklajann.ru
+- alterId: 0
+  cipher: auto
+  name: 🇫🇷 法国 | FRA
+  port: 1270
+  server: 178.93.91.17
+  servername: xmfhlpy.com
+  skip-cert-verify: true
   tls: true
-  type: vless
+  type: vmess
   udp: true
-  uuid: 01d94c01-2b35-4449-a374-e4bceb202a3e
-  xhttp-opts:
-    mode: auto
-    path: /
-- client-fingerprint: firefox
-  name: 🇫🇷FR_4|1.3MB/s
-  network: xhttp
-  port: 30001
-  server: 213.152.171.12
-  servername: mama7a.baklajann.ru
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '🇫🇷 法国 | FRA #2'
+  network: tcp
+  port: 1270
+  server: 178.93.91.17
   tls: true
-  type: vless
-  udp: true
-  uuid: 01d94c01-2b35-4449-a374-e4bceb202a3e
-  xhttp-opts:
-    mode: auto
-  xudp: true
-- client-fingerprint: firefox
-  name: 🇫🇷FR_5|1.0MB/s
-  network: xhttp
-  port: 30004
-  server: 188.95.52.5
-  servername: mama6a.baklajann.ru
-  tls: true
-  type: vless
-  udp: true
-  uuid: 01d94c01-2b35-4449-a374-e4bceb202a3e
-  xhttp-opts:
-    mode: auto
-  xudp: true
-- name: '🇫🇷[www.v2nodes.com] vless-FR-1... #4'
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: '🇫🇷[www.v2nodes.com] vless-FR-1... #5'
   network: ws
   port: 80
   server: ov-france1.09vpn.com
@@ -116,16 +108,9 @@ proxies:
   skip-cert-verify: true
   sni: www.ignitelimit.com
   type: trojan
-- name: '🇫🇷FR法國丨yoyapai.com\r #3'
-  password: humanity
-  port: 443
-  server: www.speedtest.org
-  skip-cert-verify: true
-  sni: www.ignitelimit.com
-  type: trojan
 - alpn:
   - http/1.1
-  name: '🇫🇷[www.v2nodes.com] trojan-FR-... #4'
+  name: '🇫🇷[www.v2nodes.com] trojan-FR-... #3'
   network: ws
   password: 790c6741-ea40-4af2-99e5-8eaf193d8acc
   port: 2053
@@ -177,13 +162,13 @@ proxies:
   name: '🇫🇷[www.v2nodes.com] ss-FR-1625... #3'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 38.109.228.144
+  server: 38.109.228.162
   type: ss
 - cipher: aes-256-gcm
   name: '🇫🇷[www.v2nodes.com] ss-FR-1625... #4'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 38.109.228.210
+  server: 38.109.228.144
   type: ss
 - cipher: aes-256-gcm
   name: '🇫🇷[www.v2nodes.com] ss-FR-1626... #2'
@@ -204,40 +189,3 @@ proxies:
   tls: true
   type: http
   udp: true
-- alpn:
-  - h3
-  auth-str: github.com/Alvin9999-newpac/fanqiang
-  down: '20'
-  name: 🇫🇷FR_1|1.0MB/s
-  port: 55668
-  server: 195.154.44.227
-  skip-cert-verify: true
-  type: hysteria
-  up: '20'
-  x-toolall-mihomo: true
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  down: '55'
-  name: 🇫🇷FR_2|1.6MB/s
-  port: 24667
-  protocol: udp
-  server: 62.210.70.191
-  skip-cert-verify: true
-  type: hysteria
-  up: '11'
-  x-toolall-mihomo: true
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  down: '55'
-  name: 🇫🇷FR_3|1.0MB/s
-  password: dongtaiwang.com
-  port: 36699
-  server: 163.172.117.163
-  servername: bing.com
-  skip-cert-verify: true
-  sni: bing.com
-  tls: true
-  type: hysteria
-  up: '11'

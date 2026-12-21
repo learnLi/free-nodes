@@ -3,8 +3,8 @@ proxies:
   cipher: auto
   name: 🇨🇭 瑞士 | CHE
   network: tcp
-  port: 1270
-  server: 82.153.233.35
+  port: 11371
+  server: 178.83.209.24
   servername: xmfhlpy.com
   skip-cert-verify: true
   tls: true
@@ -14,18 +14,8 @@ proxies:
   cipher: auto
   name: '🇨🇭 瑞士 | CHE #1'
   network: tcp
-  port: 11371
-  server: 82.153.233.60
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '🇨🇭 瑞士 | CHE #5'
-  port: 11371
-  server: 178.83.209.132
+  port: 1270
+  server: 82.153.233.35
   servername: xmfhlpy.com
   skip-cert-verify: true
   tls: true
@@ -36,24 +26,16 @@ proxies:
   name: '🇨🇭 瑞士 | CHE #6'
   network: tcp
   port: 11371
-  server: 178.83.209.132
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '🇨🇭 瑞士 | CHE #7'
-  network: tcp
-  port: 11371
-  server: 82.153.233.15
+  server: 178.83.209.141
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
   name: 🇨🇭 瑞士 | CHE 2
+  network: tcp
   port: 11371
-  server: 82.153.233.15
+  server: 178.83.209.6
   servername: xmfhlpy.com
   skip-cert-verify: true
   tls: true
@@ -61,10 +43,20 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: 🇨🇭CH_11|2.2MB/s
+  name: '🇨🇭 瑞士 | CHE 2 #1'
+  port: 11371
+  server: 178.83.209.141
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇨🇭CH_4|1.2MB/s
   network: tcp
-  port: 1270
-  server: 82.153.233.26
+  port: 11371
+  server: 82.153.233.15
   servername: xmfhlpy.com
   skip-cert-verify: false
   tls: true
@@ -72,10 +64,10 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: 🇨🇭CH_4|1.8MB/s
+  name: 🇨🇭CH_5|1.3MB/s
   network: tcp
-  port: 11371
-  server: 82.153.233.33
+  port: 1270
+  server: 82.153.233.17
   servername: xmfhlpy.com
   skip-cert-verify: false
   tls: true
@@ -103,73 +95,79 @@ proxies:
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - cipher: aes-256-gcm
-  name: '🇨🇭 瑞士 | CHE #4'
+  name: '🇨🇭 瑞士 | CHE #2'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 82.153.233.36
   type: ss
 - cipher: aes-256-gcm
-  name: 🇨🇭CH-178.94.213.9-0195
+  name: '🇨🇭 瑞士 | CHE #5'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 134.195.199.25
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇨🇭CH-178.94.213.9-0267
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 178.94.213.9
   type: ss
 - cipher: aes-256-gcm
-  name: 🇨🇭CH-23.166.88.127-0270
+  name: 🇨🇭CH-23.166.88.127-0315
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 23.166.88.127
   type: ss
 - cipher: aes-256-gcm
-  name: 🇨🇭CH_2|1.5MB/s
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 82.153.233.63
-  type: ss
-- cipher: aes-256-gcm
-  name: '🇨🇭[www.v2nodes.com] ss-CH-1625... #2'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 186.190.215.60
-  type: ss
-- cipher: aes-256-gcm
-  name: '🇨🇭[www.v2nodes.com] ss-CH-1625... #3'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 186.190.215.177
-  type: ss
-- cipher: aes-256-gcm
-  name: '🇨🇭[www.v2nodes.com] ss-CH-1625... #4'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 79.127.184.118
-  type: ss
-- cipher: aes-256-gcm
-  name: '🇨🇭[www.v2nodes.com] ss-CH-1625... #5'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 23.166.88.65
-  type: ss
-- cipher: aes-256-gcm
-  name: '🇨🇭[www.v2nodes.com] ss-CH-1625... #6'
+  name: '🇨🇭[www.v2nodes.com] ss-CH-1625... #10'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 23.166.88.63
   type: ss
 - cipher: aes-256-gcm
-  name: '🇨🇭[www.v2nodes.com] ss-CH-1625... #7'
+  name: '🇨🇭[www.v2nodes.com] ss-CH-1625... #11'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 23.166.88.147
   type: ss
 - cipher: aes-256-gcm
+  name: '🇨🇭[www.v2nodes.com] ss-CH-1625... #6'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 186.190.215.60
+  type: ss
+- cipher: aes-256-gcm
+  name: '🇨🇭[www.v2nodes.com] ss-CH-1625... #7'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 186.190.215.177
+  type: ss
+- cipher: aes-256-gcm
+  name: '🇨🇭[www.v2nodes.com] ss-CH-1625... #8'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 79.127.184.118
+  type: ss
+- cipher: aes-256-gcm
+  name: '🇨🇭[www.v2nodes.com] ss-CH-1625... #9'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 23.166.88.65
+  type: ss
+- cipher: aes-256-gcm
   name: '🇨🇭[www.v2nodes.com] ss-CH-1626... #10'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 82.153.233.81
+  type: ss
+- cipher: aes-256-gcm
+  name: '🇨🇭[www.v2nodes.com] ss-CH-1626... #11'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 186.190.215.171
   type: ss
 - cipher: aes-256-gcm
-  name: '🇨🇭[www.v2nodes.com] ss-CH-1626... #2'
+  name: '🇨🇭[www.v2nodes.com] ss-CH-1626... #5'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 82.153.233.54
@@ -184,17 +182,17 @@ proxies:
   name: '🇨🇭[www.v2nodes.com] ss-CH-1626... #7'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 186.190.215.25
+  server: 82.153.233.63
   type: ss
 - cipher: aes-256-gcm
   name: '🇨🇭[www.v2nodes.com] ss-CH-1626... #8'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 178.94.213.18
+  server: 186.190.215.25
   type: ss
 - cipher: aes-256-gcm
   name: '🇨🇭[www.v2nodes.com] ss-CH-1626... #9'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 82.153.233.81
+  server: 178.94.213.18
   type: ss
