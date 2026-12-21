@@ -1,33 +1,27 @@
 proxies:
 - alterId: 0
   cipher: auto
-  name: TW 🇹🇼 | @Raydikalx | DEB5C0
+  name: TW 🇹🇼 | @Raydikalx | C3EB50
   network: ws
   port: 443
-  server: terutrrj.ghmkdty.top
-  servername: terutrrj.ghmkdty.top
+  server: 9641684.sdf65h4.top
+  servername: 9641684.sdf65h4.top
   tls: true
   type: vmess
-  uuid: 42a7cb20-e771-442c-b04e-70bb079d780e
+  uuid: 250c015d-bab0-4ed3-b638-b4eda48f5840
   ws-opts:
     headers:
-      Host: terutrrj.ghmkdty.top
+      Host: 9641684.sdf65h4.top
     path: /
-- alterId: 0
-  cipher: auto
-  name: 🇹🇼TW-36.224.168.226-4953
+- name: TW TROJAN-29 | free-nodes
   network: ws
-  port: 11463
-  server: tw4.594888.xyz
-  servername: ''
-  skip-cert-verify: true
-  tls: false
-  type: vmess
-  uuid: dd7639cf-66dd-3038-ab0e-cefe7e9ef9fb
+  password: 2c366360-0333-4738-9423-6d5b378e3594
+  port: 443
+  server: zephyr-tw2.bpca2026.top
+  sni: zephyr-tw2.bpca2026.top
+  type: trojan
   ws-opts:
-    headers:
-      Host: tw4.594888.xyz
-    path: /v2ray
+    path: '%2Fimages'
 - name: '台湾1|@ripaojiedian #1'
   network: tcp
   password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0

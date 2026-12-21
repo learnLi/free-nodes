@@ -1,7 +1,7 @@
 proxies:
 - alterId: 0
   cipher: auto
-  name: vmess-2170628199
+  name: SG 🇸🇬 | @Raydikalx | 13888E
   network: raw
   port: 11371
   server: 178.83.114.78
@@ -11,31 +11,80 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: 🇸🇬SG-143.198.219.182-2365
-  network: ws
-  port: 80
-  server: 143.198.219.182
-  servername: ''
-  skip-cert-verify: true
+  name: SG 🇸🇬 | @Raydikalx | C76D47
+  network: tcp
+  port: 8443
+  server: awlix4.pcjxq.digital
   tls: false
   type: vmess
-  uuid: e9c4ce52-9a78-4381-b6f8-23350bc4d606
-  ws-opts:
-    path: /v2ray
-- alterId: '0'
+  uuid: 9dcb8d73-cc0b-4fcc-a12d-d7affb56267c
+- alterId: 0
   cipher: auto
-  name: 🇸🇬SG_1|1.4MB/s
+  name: 新加坡2|@ripaojiedian
+  network: tcp
+  port: 1270
+  server: 151.247.107.35
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '新加坡|@ripaojiedian #1'
   network: tcp
   port: 1270
   server: 158.173.142.208
   servername: xmfhlpy.com
-  skip-cert-verify: false
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇸🇬 新加坡2|@ripaojiedian
+  port: 1270
+  server: 151.247.107.35
+  servername: xmfhlpy.com
+  skip-cert-verify: true
   tls: true
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-- name: '🇸🇬[www.v2nodes.com] vless-SG-2... #2'
+- alterId: 0
+  cipher: auto
+  name: 🇸🇬 新加坡|@ripaojiedian
+  port: 1270
+  server: 158.173.142.208
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇸🇬SG-8.219.58.58-4823
+  network: ws
+  port: 443
+  server: 8.219.58.58
+  servername: ''
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 91646f9a-b4e9-4aca-bfe3-8892b3e58fe7
+  ws-opts:
+    path: /ray
+- alterId: 0
+  cipher: auto
+  name: 🇸🇬SG_1|1.1MB/s
+  network: tcp
+  port: 1270
+  server: 155.117.141.17
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: 🇸🇬[www.v2nodes.com] vless-SG
   network: ws
   port: 2052
   server: 104.18.109.147
@@ -46,7 +95,7 @@ proxies:
     headers:
       Host: www.speedtest.net.www.1google.com.bing.com.visa.com.tls.xv98.ip-ddns.com
     path: /Telegram-XV2ry2?ed=2048
-- name: '🇸🇬[www.v2nodes.com] vless-SG-2... #3'
+- name: '🇸🇬[www.v2nodes.com] vless-SG-2... #2'
   network: ws
   port: 8080
   server: 104.26.13.31
@@ -58,7 +107,7 @@ proxies:
     headers:
       Host: bdfba-cool-tree-b580.v8fz4kbv.workers.dev
     path: /
-- name: '🇸🇬[www.v2nodes.com] trojan-SG-... #2'
+- name: '🇸🇬[www.v2nodes.com] trojan-SG-... #3'
   network: ws
   password: ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f
   port: 8443
@@ -81,16 +130,29 @@ proxies:
   tls: false
   type: hysteria2
 - cipher: aes-256-gcm
-  name: '🇸🇬[www.v2nodes.com] ss-SG-1615... #2'
+  name: 新加坡3|@ripaojiedian
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 158.173.142.209
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: '🇸🇬[www.v2nodes.com] ss-SG-1615... #3'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 149.88.106.74
   type: ss
 - cipher: aes-256-gcm
-  name: '🇸🇬[www.v2nodes.com] ss-SG-1615... #3'
+  name: '🇸🇬[www.v2nodes.com] ss-SG-1615... #4'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 149.88.107.74
+  type: ss
+- cipher: aes-256-gcm
+  name: '🇸🇬[www.v2nodes.com] ss-SG-1615... #5'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 149.88.107.47
   type: ss
 - cipher: aes-256-gcm
   name: '🇸🇬[www.v2nodes.com] ss-SG-1626... #1'

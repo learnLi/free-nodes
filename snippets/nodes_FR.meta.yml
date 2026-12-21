@@ -11,24 +11,65 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: FR 🇫🇷 | @Raydikalx | ADB948
+  name: FR 🇫🇷 | @Raydikalx | 836365
   network: tcp
-  port: 1270
-  server: 91.134.54.237
+  port: 11371
+  server: 91.134.35.39
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: FR 🇫🇷 | @Raydikalx | EA2344
+  name: 🇫🇷 FR法国(mibei77.com 米贝节点分享)
   network: tcp
-  port: 1270
-  server: 79.137.99.183
-  servername: xmfhlpy.com
+  port: 11371
+  server: 95.215.201.6
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: '🇫🇷[www.v2nodes.com] vless-FR-1... #3'
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: firefox
+  name: '🇫🇷 法国 | FRA #3'
+  network: xhttp
+  port: 30001
+  server: 213.152.171.12
+  servername: mama7a.baklajann.ru
+  tls: true
+  type: vless
+  udp: true
+  uuid: 01d94c01-2b35-4449-a374-e4bceb202a3e
+  xhttp-opts:
+    mode: auto
+    path: /
+- client-fingerprint: firefox
+  name: 🇫🇷FR_4|1.3MB/s
+  network: xhttp
+  port: 30001
+  server: 213.152.171.12
+  servername: mama7a.baklajann.ru
+  tls: true
+  type: vless
+  udp: true
+  uuid: 01d94c01-2b35-4449-a374-e4bceb202a3e
+  xhttp-opts:
+    mode: auto
+  xudp: true
+- client-fingerprint: firefox
+  name: 🇫🇷FR_5|1.0MB/s
+  network: xhttp
+  port: 30004
+  server: 188.95.52.5
+  servername: mama6a.baklajann.ru
+  tls: true
+  type: vless
+  udp: true
+  uuid: 01d94c01-2b35-4449-a374-e4bceb202a3e
+  xhttp-opts:
+    mode: auto
+  xudp: true
+- name: '🇫🇷[www.v2nodes.com] vless-FR-1... #4'
   network: ws
   port: 80
   server: ov-france1.09vpn.com
@@ -68,6 +109,20 @@ proxies:
   skip-cert-verify: true
   sni: www.ignitelimit.com
   type: trojan
+- name: '🇫🇷FR法國丨yoyapai.com\r #2'
+  password: humanity
+  port: 443
+  server: 104.26.15.137
+  skip-cert-verify: true
+  sni: www.ignitelimit.com
+  type: trojan
+- name: '🇫🇷FR法國丨yoyapai.com\r #3'
+  password: humanity
+  port: 443
+  server: www.speedtest.org
+  skip-cert-verify: true
+  sni: www.ignitelimit.com
+  type: trojan
 - alpn:
   - http/1.1
   name: '🇫🇷[www.v2nodes.com] trojan-FR-... #4'
@@ -83,7 +138,7 @@ proxies:
       Host: wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id
     path: /tr/xgIpW572ghv1vWk0aW9?ed=2560
 - cipher: aes-256-gcm
-  name: '🇫🇷[www.v2nodes.com] ss-FR-1615... #4'
+  name: '🇫🇷[www.v2nodes.com] ss-FR-1615... #5'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 38.109.228.110
@@ -92,16 +147,22 @@ proxies:
   name: '🇫🇷[www.v2nodes.com] ss-FR-1615... #6'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 172.99.189.142
+  server: 167.17.64.27
   type: ss
 - cipher: aes-256-gcm
   name: '🇫🇷[www.v2nodes.com] ss-FR-1615... #7'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 167.17.64.175
+  server: 172.99.189.142
   type: ss
 - cipher: aes-256-gcm
   name: '🇫🇷[www.v2nodes.com] ss-FR-1615... #8'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 167.17.64.175
+  type: ss
+- cipher: aes-256-gcm
+  name: '🇫🇷[www.v2nodes.com] ss-FR-1615... #9'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 167.17.64.22
@@ -136,12 +197,6 @@ proxies:
   port: 19999
   server: 178.92.58.36
   type: ss
-- cipher: aes-256-gcm
-  name: '🏳[www.v2nodes.com] ss- #21'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.109.228.162
-  type: ss
 - name: FR_speednode_0007
   port: 6103
   server: 87.98.174.157
@@ -151,9 +206,20 @@ proxies:
   udp: true
 - alpn:
   - h3
+  auth-str: github.com/Alvin9999-newpac/fanqiang
+  down: '20'
+  name: 🇫🇷FR_1|1.0MB/s
+  port: 55668
+  server: 195.154.44.227
+  skip-cert-verify: true
+  type: hysteria
+  up: '20'
+  x-toolall-mihomo: true
+- alpn:
+  - h3
   auth-str: dongtaiwang.com
   down: '55'
-  name: 🇫🇷FR_1|2.7MB/s
+  name: 🇫🇷FR_2|1.6MB/s
   port: 24667
   protocol: udp
   server: 62.210.70.191
@@ -161,3 +227,17 @@ proxies:
   type: hysteria
   up: '11'
   x-toolall-mihomo: true
+- alpn:
+  - h3
+  auth-str: dongtaiwang.com
+  down: '55'
+  name: 🇫🇷FR_3|1.0MB/s
+  password: dongtaiwang.com
+  port: 36699
+  server: 163.172.117.163
+  servername: bing.com
+  skip-cert-verify: true
+  sni: bing.com
+  tls: true
+  type: hysteria
+  up: '11'

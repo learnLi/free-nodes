@@ -1,19 +1,41 @@
 proxies:
 - alterId: 0
   cipher: auto
-  name: 🇰🇷KR-92.223.61.25-1161
+  name: KR 🇰🇷 | @Raydikalx | 9558E5
   network: ws
-  port: 80
-  server: 92.223.61.25
-  servername: ''
+  port: 16617
+  server: afzuv.xiaoyan.io
   skip-cert-verify: true
   tls: false
   type: vmess
-  uuid: 22aa72b1-605b-4807-8a81-fb414cbb409c
+  uuid: 904f0569-8695-466f-97cf-0de2face1b46
   ws-opts:
     headers:
-      Host: mizban888.servecounterstrike.com
+      Host: f9309cc88637c26f552a1a64fb311cae.mobgslb.tbcache.com
     path: /
+- alterId: 0
+  cipher: auto
+  name: 🇰🇷KR韩国
+  network: ws
+  port: 16616
+  server: dp8yk.xiaoyan.io
+  servername: ''
+  tls: false
+  type: vmess
+  uuid: 904f0569-8695-466f-97cf-0de2face1b46
+  ws-opts:
+    headers:
+      Host: f9309cc88637c26f552a1a64fb311cae.mobgslb.tbcache.com
+    path: /
+- name: 韩国|@ripaojiedian
+  network: tcp
+  password: 5a7a23b9-0699-4bd6-b558-cc57fe3f8ed4
+  port: 27190
+  server: f01.fzvip1.com
+  skip-cert-verify: true
+  sni: www.biliimg.com
+  type: trojan
+  udp: true
 - cipher: chacha20-ietf-poly1305
   name: 🇰🇷[www.v2nodes.com] ss-KR-1126...
   password: '!!str 12242'
