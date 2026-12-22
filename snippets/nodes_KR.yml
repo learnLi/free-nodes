@@ -1,15 +1,29 @@
 proxies:
 - alterId: 0
   cipher: auto
-  name: 🇰🇷KR-150.230.249.15-3188
-  network: http
-  port: 46842
-  server: 150.230.249.15
+  name: vmess-2169848516
+  network: tcp
+  port: 1270
+  server: 141.164.34.105
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 64
+  cipher: auto
+  name: 🇰🇷KR-104.37.215.83-1514
+  network: ws
+  port: 30000
+  server: 104.37.215.83
   servername: ''
   skip-cert-verify: true
-  tls: false
+  tls: true
   type: vmess
-  uuid: 4530b5ee-ced4-4e64-9285-1867fc5df7f8
+  uuid: 418048af-a293-4b99-9b0c-98ca3580dd24
+  ws-opts:
+    headers:
+      Host: www.19289243.xyz
+    path: /path/191019072927
 - name: 韩国|@ripaojiedian
   network: tcp
   password: 5a7a23b9-0699-4bd6-b558-cc57fe3f8ed4

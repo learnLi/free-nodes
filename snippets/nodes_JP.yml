@@ -1,25 +1,94 @@
 proxies:
 - alterId: 1
   cipher: auto
-  name: JP 🇯🇵 | @Raydikalx | 845BD3
+  name: JP 🇯🇵 | @Raydikalx | 34233A
   network: tcp
-  port: 28788
-  server: wo6ah0f-g06.jp06-jz-vm0.entry.fr0528.art
-  servername: wo6ah0f-g06.jp06-jz-vm0.entry.fr0528.art
+  port: 28785
+  server: g03.jp06-jz-vm0.entry.fr0528.art
+  servername: ''
   tls: true
   type: vmess
-  uuid: a3b5a6fc-0b92-3b66-beda-eb2a49361a21
+  uuid: a85150ba-dae3-3055-8984-700faca4d576
+- alterId: 1
+  cipher: auto
+  name: JP 🇯🇵 | @Raydikalx | 4EF764
+  network: tcp
+  port: 21585
+  server: 2kgw7p9-g05.jp03-j7-vm0.entry.fr0528.art
+  servername: ''
+  tls: true
+  type: vmess
+  uuid: 8ba17b4b-600f-34d1-b082-548a7bc05d1e
 - alterId: 0
   cipher: auto
-  name: 🇯🇵JP-103.127.243.60-2399
-  network: http
-  port: 55386
-  server: 103.127.243.60
-  servername: ''
-  skip-cert-verify: true
+  name: JP 🇯🇵 | @Raydikalx | 69948B
+  network: ws
+  port: 62283
+  server: jp.6807251.xyz
   tls: false
   type: vmess
-  uuid: 22d4ef9c-b269-4f82-9f59-6c2c0d8ce16d
+  uuid: 7aa3a024-e333-4b63-99a2-3db9d3b2054e
+  ws-opts:
+    headers:
+      Host: a.189.cn
+    path: /
+- alterId: 0
+  cipher: auto
+  name: JP 🇯🇵 | @Raydikalx | 7B4ED8
+  network: ws
+  port: 80
+  server: 172.111.146.64
+  servername: ''
+  tls: false
+  type: vmess
+  uuid: 05b8c783-7f59-47f9-9923-06a465679f6a
+  ws-opts:
+    path: /vmess/
+- alterId: 1
+  cipher: auto
+  name: JP 🇯🇵 | @Raydikalx | FC23CC
+  network: tcp
+  port: 446
+  server: vlqwhbh-g03.jp04-1d-vm0.entry.fr0528.art
+  servername: ''
+  tls: false
+  type: vmess
+  uuid: 9b46460c-cc69-30a9-be58-73ddd1d9dff9
+- alterId: 0
+  cipher: auto
+  name: vmess-2181972904
+  network: tcp
+  port: 1270
+  server: 82.47.148.8
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: vmess-2182838507
+  network: tcp
+  port: 1270
+  server: 82.47.148.26
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇯🇵JP-92.38.178.93-0844
+  network: ws
+  port: 443
+  server: 92.38.178.93
+  servername: ''
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+  ws-opts:
+    headers:
+      Host: 92.38.178.93
+    path: linkvws
 - cipher: aes-256-gcm
   name: shadowsocks-2170321900
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
