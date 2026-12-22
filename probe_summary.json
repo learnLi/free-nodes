@@ -1,22 +1,22 @@
 {
-  "total": 1511,
+  "total": 1433,
   "egress": {
-    "ip": "172.190.94.97",
+    "ip": "3.41.210.137",
     "method": "direct",
     "country": "United States",
     "city": "Washington",
-    "org": "Microsoft Corporation"
+    "org": "Amazon.com, Inc."
   },
-  "tcp_applicable": 1465,
-  "tcp_ok": 1358,
-  "tcp_rate": "92.7%",
-  "tls_applicable": 697,
-  "tls_ok": 675,
-  "tls_rate": "96.8%",
-  "quic_applicable": 46,
+  "tcp_applicable": 1389,
+  "tcp_ok": 1275,
+  "tcp_rate": "91.8%",
+  "tls_applicable": 595,
+  "tls_ok": 567,
+  "tls_rate": "95.3%",
+  "quic_applicable": 44,
   "quic_ok": 1,
-  "quic_rate": "2.2%",
-  "udp_skipped": 46,
+  "quic_rate": "2.3%",
+  "udp_skipped": 44,
   "refs": [
     {
       "host": "1.1.1.1",
@@ -42,7 +42,7 @@
   ],
   "by_type": {
     "anytls": {
-      "total": 7,
+      "total": 8,
       "ok": 7
     },
     "http": {
@@ -50,7 +50,7 @@
       "ok": 45
     },
     "hysteria": {
-      "total": 5,
+      "total": 7,
       "ok": 0
     },
     "socks5": {
@@ -58,20 +58,20 @@
       "ok": 8
     },
     "ss": {
-      "total": 605,
-      "ok": 580
+      "total": 625,
+      "ok": 600
     },
     "trojan": {
-      "total": 51,
-      "ok": 43
+      "total": 57,
+      "ok": 45
     },
     "vless": {
-      "total": 66,
+      "total": 65,
       "ok": 62
     },
     "vmess": {
-      "total": 670,
-      "ok": 613
+      "total": 566,
+      "ok": 508
     },
     "wireguard": {
       "total": 7,
@@ -80,7 +80,7 @@
   },
   "by_type_quic": {
     "hysteria2": {
-      "total": 46,
+      "total": 44,
       "ok": 1
     }
   }

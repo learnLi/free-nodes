@@ -1,69 +1,22 @@
 proxies:
 - alterId: 0
   cipher: auto
-  name: SE 🇸🇪 | @Raydikalx | 48A2C8
+  name: 🇸🇪 瑞典 | SWE
   network: tcp
-  port: 1270
-  server: 151.247.88.62
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '🇸🇪 瑞典 | SWE #4'
   port: 1270
   server: 151.247.88.89
   servername: xmfhlpy.com
   skip-cert-verify: true
   tls: true
   type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- cipher: aes-256-gcm
+  name: '🇸🇪 瑞典 | SWE #7'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 151.247.88.63
+  type: ss
   udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '🇸🇪 瑞典 | SWE #5'
-  network: tcp
-  port: 1270
-  server: 151.247.88.89
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇸🇪 瑞典 | SWE 2
-  network: tcp
-  port: 11371
-  server: 151.247.88.51
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇸🇪SE_1|1.1MB/s
-  network: tcp
-  port: 1270
-  server: 151.247.88.53
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇸🇪SE_3|1.5MB/s
-  network: tcp
-  port: 11371
-  server: 151.247.88.78
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - cipher: aes-256-gcm
   name: '🇸🇪[www.v2nodes.com] ss-SE-1615... #1'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=

@@ -1,6 +1,36 @@
 proxies:
 - alterId: 0
   cipher: auto
+  name: FR 🇫🇷 | @Raydikalx | 182D09
+  network: tcp
+  port: 1270
+  server: 91.134.35.106
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: FR 🇫🇷 | @Raydikalx | 62B085
+  network: tcp
+  port: 1270
+  server: 167.17.64.193
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: FR 🇫🇷 | @Raydikalx | 6FE6C1
+  network: tcp
+  port: 1270
+  server: leviko-fr6835.shopingggg.ir
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
   name: FR 🇫🇷 | @Raydikalx | 779CB4
   network: tcp
   port: 1270
@@ -11,58 +41,53 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: FR 🇫🇷 | @Raydikalx | E86967
-  network: ws
-  port: 20222
-  server: 51.75.118.5
+  name: FR 🇫🇷 | @Raydikalx | B3799F
+  network: httpupgrade
+  port: 80
+  server: fr3.musktrump.top
   servername: ''
   tls: false
   type: vmess
-  uuid: 418ddc75-aa9c-4e5d-a9a3-82c50a5a02b6
+  uuid: 77e34e38-0ec2-3865-ab0c-2651a83c3c82
+- alterId: 0
+  cipher: auto
+  name: 🇫🇷 法国 | FRA
+  network: tcp
+  port: 1270
+  server: 178.93.91.17
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇫🇷FR-145.239.55.210-1150
+  network: ws
+  port: 80
+  server: 145.239.55.210
+  servername: ''
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  uuid: 2bc80e77-9590-4ded-a48b-0eda493f611b
   ws-opts:
     headers:
-      Host: 51.75.118.5
-    path: /parham-confing-vmess?u=3edbb4f2-65a2-439b-bb98-7d3f8bba62f4-2df79a37dad10ce85be2ddc5
+      Host: google.whatsapp.snapp.torob.basalam.fortresshost.ir.
+    path: /
 - alterId: 0
   cipher: auto
-  name: 🇫🇷 FR法国(mibei77.com 米贝节点分享)
-  network: tcp
-  port: 11371
-  server: 95.215.201.6
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '🇫🇷 法国 | FRA #1'
-  network: tcp
-  port: 1270
-  server: 178.93.91.8
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '🇫🇷 法国 | FRA #2'
-  port: 1270
-  server: 178.93.91.17
-  servername: xmfhlpy.com
+  name: 🇫🇷FR-51.159.2.152-3654
+  network: ws
+  port: 8880
+  server: 51.159.2.152
+  servername: ''
   skip-cert-verify: true
-  tls: true
+  tls: false
   type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '🇫🇷 法国 | FRA #3'
-  network: tcp
-  port: 1270
-  server: 178.93.91.17
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  uuid: a2ecce43-c6fb-4978-8b1d-8018ddd9faf4
+  ws-opts:
+    path: /
 - name: FR法国丨yoyapai.com\r
   password: humanity
   port: 443
@@ -70,6 +95,14 @@ proxies:
   skip-cert-verify: true
   sni: www.ignitelimit.com
   type: trojan
+- name: '🇫🇷 法国 | FRA #2'
+  password: ca51d8ac-3ad4-4266-b038-bfc478c068d5
+  port: 55619
+  server: 152.175.12.244
+  skip-cert-verify: true
+  sni: www.biliimg.com
+  type: trojan
+  udp: true
 - name: 🇫🇷FR法国丨yoyapai.com\r
   password: humanity
   port: 443
@@ -171,10 +204,4 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 178.92.58.36
-  type: ss
-- cipher: aes-256-gcm
-  name: '🏳[www.v2nodes.com] ss- #17'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 23.162.152.22
   type: ss

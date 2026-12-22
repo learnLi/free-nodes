@@ -1,27 +1,27 @@
 ```
 指标 | 数值
 --- | ---
-探测出口 | 172.190.94.97 United States Washington（直连）
-总节点数 | 1511
-TCP 可探测（已剔除 QUIC/UDP） | 1465
-TCP 连通 | 1358（92.7%）
-TLS 握手成功 | 675（96.8%）
-QUIC 可探测（hysteria2/tuic 等 UDP） | 46
-QUIC 有响应 | 1（2.2%）
-QUIC/UDP 跳过 | 46
+探测出口 | 3.41.210.137 United States Washington（直连）
+总节点数 | 1433
+TCP 可探测（已剔除 QUIC/UDP） | 1389
+TCP 连通 | 1275（91.8%）
+TLS 握手成功 | 567（95.3%）
+QUIC 可探测（hysteria2/tuic 等 UDP） | 44
+QUIC 有响应 | 1（2.3%）
+QUIC/UDP 跳过 | 44
 
 按协议 TCP 连通率：
 
 | 协议 | 连通/总数 | 连通率 |
 | :- | :-: | :-: |
-| anytls | 7/7 | 100.0% |
+| anytls | 7/8 | 87.5% |
 | http | 45/46 | 97.8% |
-| hysteria | 0/5 | 0.0% |
+| hysteria | 0/7 | 0.0% |
 | socks5 | 8/8 | 100.0% |
-| ss | 580/605 | 95.9% |
-| trojan | 43/51 | 84.3% |
-| vless | 62/66 | 93.9% |
-| vmess | 613/670 | 91.5% |
+| ss | 600/625 | 96.0% |
+| trojan | 45/57 | 78.9% |
+| vless | 62/65 | 95.4% |
+| vmess | 508/566 | 89.8% |
 | wireguard | 0/7 | 0.0% |
 
 对照探测（验证 runner 网络本身是否正常）：
