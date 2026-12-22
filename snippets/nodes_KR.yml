@@ -1,18 +1,16 @@
 proxies:
 - alterId: 0
   cipher: auto
-  name: KR 🇰🇷 | @Raydikalx | 1642FE
-  network: ws
-  port: 443
-  server: 152.67.218.38
+  name: 🇰🇷KR-150.230.249.15-3188
+  network: http
+  port: 46842
+  server: 150.230.249.15
+  servername: ''
+  skip-cert-verify: true
   tls: false
   type: vmess
-  uuid: b5e9480a-b7aa-40a4-f9a7-5299b5e363b4
-  ws-opts:
-    headers:
-      Host: 152.67.218.38
-    path: /
-- name: '韩国|@ripaojiedian #1'
+  uuid: 4530b5ee-ced4-4e64-9285-1867fc5df7f8
+- name: 韩国|@ripaojiedian
   network: tcp
   password: 5a7a23b9-0699-4bd6-b558-cc57fe3f8ed4
   port: 27190
@@ -22,7 +20,7 @@ proxies:
   type: trojan
   udp: true
 - cipher: chacha20-ietf-poly1305
-  name: 🇰🇷[www.v2nodes.com] ss-KR-1126...
+  name: '🇰🇷[www.v2nodes.com] ss-KR-1126... #1'
   password: '!!str 12242'
   port: 10099
   server: 115.161.136.145
