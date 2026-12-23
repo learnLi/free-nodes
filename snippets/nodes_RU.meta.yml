@@ -1,4 +1,33 @@
 proxies:
+- alterId: 0
+  cipher: auto
+  name: RU 🇷🇺 | @Raydikalx | 876A78
+  network: ws
+  port: 443
+  server: YyYYuUI.iRAn1912.dpDNs.oRG
+  servername: ''
+  tls: true
+  type: vmess
+  uuid: 4a7baca1-8048-4a91-8316-595b36657a54
+  ws-opts:
+    headers:
+      Host: YYyYUui.iran1912.dpdNS.OrG
+    path: /TaBvkrUbsyvsvinsGGg
+- alterId: 64
+  cipher: auto
+  name: 🇷🇺RU-185.173.94.1-1445
+  network: ws
+  port: 30002
+  server: 185.173.94.1
+  servername: ''
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 418048af-a293-4b99-9b0c-98ca3580dd24
+  ws-opts:
+    headers:
+      Host: www.17336793.xyz
+    path: /path/191019072927
 - alpn:
   - h2
   - http/1.1
@@ -42,3 +71,10 @@ proxies:
     x-padding-method: tokenish
     x-padding-obfs-mode: true
     x-padding-placement: queryInHeader
+- name: 🇷🇺[www.v2nodes.com] trojan-RU-...
+  password: ec372a36-5e22-4901-84dc-a1b1f68bcb20
+  port: 55619
+  server: 152.175.12.244
+  skip-cert-verify: true
+  sni: www.biliimg.com
+  type: trojan
