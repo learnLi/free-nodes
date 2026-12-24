@@ -1,21 +1,7 @@
 proxies:
 - alterId: 0
   cipher: auto
-  name: SG 🇸🇬 | @Raydikalx | 3577BA
-  network: ws
-  port: 55002
-  server: 45.127.32.220
-  servername: ''
-  tls: false
-  type: vmess
-  uuid: b25731af-0428-4274-be5d-31a273a8d632
-  ws-opts:
-    headers:
-      Host: www.bing.com
-    path: b25731af-0428-4274-be5d-31a273a8d632-vm
-- alterId: 0
-  cipher: auto
-  name: 'SG 🇸🇬 | @Raydikalx | 4979E9 #1'
+  name: SG 🇸🇬 | @Raydikalx | 4979E9
   network: tcp
   port: 1270
   server: 178.83.114.80
@@ -25,21 +11,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: SG 🇸🇬 | @Raydikalx | 5C6FF1
-  network: ws
-  port: 443
-  server: K5DYRTmkNsLnAj8V.v.3dns.vip
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: b89b702b-31ef-4f6a-85df-c264795a987b
-  ws-opts:
-    headers:
-      Host: K5DYRTmkNsLnAj8V.v.3dns.vip
-    path: /ws-vmess
-- alterId: 0
-  cipher: auto
-  name: 'SG 🇸🇬 | @Raydikalx | F79334 #1'
+  name: SG 🇸🇬 | @Raydikalx | F79334
   network: tcp
   port: 1270
   server: 178.83.114.17
@@ -49,7 +21,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: 'SG 🇸🇬 | @Raydikalx | FC8A36 #1'
+  name: SG 🇸🇬 | @Raydikalx | FC8A36
   network: tcp
   port: 1270
   server: 158.173.142.8
@@ -57,6 +29,96 @@ proxies:
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- client-fingerprint: firefox
+  name: '🇸🇬 新加坡 | SGP #2'
+  network: ws
+  port: 443
+  server: www.shopify.com
+  servername: djdjdj-7wo.pages.dev
+  tls: true
+  type: vless
+  udp: true
+  uuid: f0ebd662-288e-42cd-b679-87c4b4f587e4
+  ws-opts:
+    headers:
+      Host: djdjdj-7wo.pages.dev
+    path: /?ed=2560
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  name: '🇸🇬 新加坡 | SGP #3'
+  network: ws
+  port: 443
+  server: 188.164.248.143
+  servername: xx.jimobenpao.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  ws-opts:
+    headers:
+      Host: xx.jimobenpao.com
+    path: /
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  name: '🇸🇬 新加坡 | SGP #4'
+  network: ws
+  port: 443
+  server: 104.18.37.154
+  servername: xx.jimobenpao.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  ws-opts:
+    headers:
+      Host: xx.jimobenpao.com
+    path: /
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  name: '🇸🇬 新加坡 | SGP #5'
+  network: ws
+  port: 443
+  server: 172.64.150.17
+  servername: xx.jimobenpao.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  ws-opts:
+    headers:
+      Host: xx.jimobenpao.com
+    path: /
+- client-fingerprint: firefox
+  name: '🇸🇬 新加坡 | SGP #6'
+  network: ws
+  port: 443
+  server: cdns.doon.eu.org
+  servername: djdjdj-7wo.pages.dev
+  tls: true
+  type: vless
+  udp: true
+  uuid: f0ebd662-288e-42cd-b679-87c4b4f587e4
+  ws-opts:
+    headers:
+      Host: djdjdj-7wo.pages.dev
+    path: /?ed=2560
+- client-fingerprint: chrome
+  name: '🇸🇬 新加坡 | SGP #7'
+  network: ws
+  port: 443
+  server: 104.18.40.199
+  servername: xx.jimobenpao.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  ws-opts:
+    headers:
+      Host: xx.jimobenpao.com
+    path: /
 - name: 🇸🇬[www.v2nodes.com] vless-SG
   network: ws
   port: 443
@@ -118,12 +180,6 @@ proxies:
   tls: false
   type: vless
   uuid: 999ccd5a-7f5d-4cd2-8686-176bb0dc507b
-- name: '🇸🇬[www.v2nodes.com] vless-SG-1... #6'
-  port: 23576
-  server: 62.210.91.10
-  tls: false
-  type: vless
-  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
 - name: '🇸🇬[www.v2nodes.com] vless-SG-1... #7'
   port: 52014
   server: 149.88.106.72
@@ -154,7 +210,60 @@ proxies:
     headers:
       Host: bdfba-cool-tree-b580.v8fz4kbv.workers.dev
     path: /
-- name: '🇸🇬[www.v2nodes.com] trojan-SG-... #3'
+- encryption: none
+  name: 🇸🇬[www.v2nodes.com] vless-SG-4...
+  network: ws
+  port: 8080
+  server: 104.21.70.21
+  servername: xstack.mahanfixe.workers.dev
+  tls: false
+  type: vless
+  uuid: a8b1d666-d3ba-4b17-90c4-ba7514c74f78
+  ws-opts:
+    headers:
+      Host: xstack.mahanfixe.workers.dev
+    path: /xiron
+- name: 🇸🇬 新加坡 | SGP
+  network: ws
+  password: f0ebd662-288e-42cd-b679-87c4b4f587e4
+  port: 443
+  server: cdns.doon.eu.org
+  skip-cert-verify: true
+  sni: djdjdj-7wo.pages.dev
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      Host: djdjdj-7wo.pages.dev
+    path: /?ed=2560
+- name: '🇸🇬 新加坡 | SGP #1'
+  password: f0ebd662-288e-42cd-b679-87c4b4f587e4
+  port: 443
+  server: cdns.doon.eu.org
+  skip-cert-verify: true
+  sni: djdjdj-7wo.pages.dev
+  type: trojan
+- name: '🇸🇬 新加坡 | SGP #8'
+  password: f0ebd662-288e-42cd-b679-87c4b4f587e4
+  port: 443
+  server: www.nexusmods.com
+  skip-cert-verify: true
+  sni: djdjdj-7wo.pages.dev
+  type: trojan
+- name: 🇸🇬 新加坡 | SGP 8
+  network: ws
+  password: f0ebd662-288e-42cd-b679-87c4b4f587e4
+  port: 443
+  server: www.nexusmods.com
+  skip-cert-verify: true
+  sni: djdjdj-7wo.pages.dev
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      Host: djdjdj-7wo.pages.dev
+    path: /?ed=2560
+- name: '🇸🇬[www.v2nodes.com] trojan-SG-... #4'
   network: ws
   password: ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f
   port: 8443
@@ -166,13 +275,6 @@ proxies:
     headers:
       Host: jiangjc.pages.dev
     path: /
-- cipher: chacha20-ietf-poly1305
-  name: 🇸🇬 新加坡 | SGP
-  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
-  port: 8443
-  server: 13.228.168.206
-  type: ss
-  udp: true
 - cipher: aes-256-gcm
   name: '🇸🇬[www.v2nodes.com] ss-SG-1615... #3'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=

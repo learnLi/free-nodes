@@ -1,7 +1,46 @@
 proxies:
 - alterId: 0
   cipher: auto
-  name: 'CA 🇨🇦 | @Raydikalx | A18C2A #1'
+  name: CA 🇨🇦 | @Raydikalx | 127F02
+  network: ws
+  port: 443
+  server: mix2.998998.best
+  servername: ''
+  tls: true
+  type: vmess
+  uuid: 5504eaa8-1395-402f-8e0e-75ecd762e627
+  ws-opts:
+    headers:
+      Host: server10.9966338.xyz
+    path: /rthiugoyretdsuigg
+- alterId: 0
+  cipher: auto
+  name: CA 🇨🇦 | @Raydikalx | 54B689
+  network: ws
+  port: 443
+  server: rush-w1niu.teeopp.online
+  servername: rush-w1niu.teeopp.online
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+  ws-opts:
+    headers:
+      Host: rush-w1niu.teeopp.online
+    path: /
+- alterId: 0
+  cipher: auto
+  name: CA 🇨🇦 | @Raydikalx | 8390DF
+  network: tcp
+  port: 11371
+  server: 178.93.212.159
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: CA 🇨🇦 | @Raydikalx | A18C2A
   network: ws
   port: 80
   server: 188.114.96.19
@@ -14,17 +53,42 @@ proxies:
     path: /
 - alterId: 0
   cipher: auto
-  name: 🇨🇦CA-158.51.121.36-2732
+  name: CA 🇨🇦 | @Raydikalx | A81306
   network: ws
   port: 443
-  server: 158.51.121.36
-  servername: ''
-  skip-cert-verify: true
+  server: 188.114.98.121
+  servername: day16.lfebdxj3mh.workers.dev
   tls: true
   type: vmess
   uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
   ws-opts:
-    path: /linkvws
+    headers:
+      Host: day16.lfebdxj3mh.workers.dev
+    path: /rush-6it6b.teeopp.quest/
+- alterId: 0
+  cipher: auto
+  name: CA 🇨🇦 | @Raydikalx | EB1E3E
+  network: ws
+  port: 443
+  server: sticks-military-buildings-fence.trycloudflare.com
+  servername: sticks-military-buildings-fence.trycloudflare.com
+  tls: true
+  type: vmess
+  uuid: 2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea
+  ws-opts:
+    headers:
+      Host: sticks-military-buildings-fence.trycloudflare.com
+    path: /2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea-vm
+- alterId: 0
+  cipher: auto
+  name: CA 🇨🇦 | @Raydikalx | F3AADA
+  network: tcp
+  port: 1270
+  server: 178.93.212.44
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
   name: 🇨🇦CA加拿大
@@ -104,6 +168,12 @@ proxies:
   server: 178.93.212.126
   type: ss
 - cipher: aes-256-gcm
+  name: '🇨🇦 加拿大 | CAN #1'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 178.93.212.144
+  type: ss
+- cipher: aes-256-gcm
   name: 🇨🇦CA-158.173.16.9-0198
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
@@ -120,12 +190,6 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 178.93.212.135
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇨🇦CA-178.93.212.144-0148
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 178.93.212.144
   type: ss
 - cipher: aes-256-gcm
   name: 🇨🇦CA-178.93.212.162-0151
@@ -209,7 +273,7 @@ proxies:
   name: '🇨🇦[www.v2nodes.com] ss-CA-1625... #7'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 178.93.212.27
+  server: 178.93.212.198
   type: ss
 - cipher: aes-256-gcm
   name: '🇨🇦[www.v2nodes.com] ss-CA-1625... #8'
@@ -236,8 +300,8 @@ proxies:
   server: 178.93.212.63
   type: ss
 - cipher: aes-256-gcm
-  name: '🏳[www.v2nodes.com] ss- #3'
+  name: '🏳[www.v2nodes.com] ss- #4'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 178.93.212.198
+  server: 178.93.212.27
   type: ss

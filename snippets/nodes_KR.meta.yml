@@ -1,7 +1,19 @@
 proxies:
+- alterId: 0
+  cipher: auto
+  name: KR 🇰🇷 | @Raydikalx | 6C9897
+  network: ws
+  port: 20086
+  server: 183.109.131.75
+  servername: ''
+  tls: false
+  type: vmess
+  uuid: b26c4803-0bca-467c-a245-c9a80bdd72ec
+  ws-opts:
+    path: /?ed=2048@HiByeVPNN--@HiByeVPNN--@HiByeVPNN--@HiByeVPNN--@HiByeVPNN--@HiByeVPNN--@HiByeVPNN--@HiByeVPNN--@HiByeVPNN--@HiByeVPNN--@HiByeVPNN--@HiByeVPNN--@HiByeVPNN
 - alterId: 64
   cipher: auto
-  name: 'KR 🇰🇷 | @Raydikalx | AF447B #1'
+  name: KR 🇰🇷 | @Raydikalx | AF447B
   network: ws
   port: 30004
   server: 104.37.215.74
@@ -10,20 +22,31 @@ proxies:
   uuid: 418048af-a293-4b99-9b0c-98ca3580dd24
   ws-opts:
     path: /path/191019072927
-- alterId: 64
+- alterId: 0
   cipher: auto
-  name: 🇰🇷KR-27.124.8.141-1964
+  name: KR 🇰🇷 | @Raydikalx | E9BB1E
   network: ws
-  port: 443
-  server: 27.124.8.141
+  port: 16648
+  server: afzuv.xiaoyan.io
   servername: ''
-  skip-cert-verify: true
+  tls: false
+  type: vmess
+  uuid: 904f0569-8695-466f-97cf-0de2face1b46
+  ws-opts:
+    headers:
+      Host: f9309cc88637c26f552a1a64fb311cae.mobgslb.tbcache.com
+    path: /
+- alterId: 0
+  cipher: auto
+  name: vmess-2173871770
+  network: tcp
+  port: 1270
+  server: 141.164.34.105
+  servername: xmfhlpy.com
   tls: true
   type: vmess
-  uuid: c7e645be-1704-4f0a-afe9-8b21f9c711d6
-  ws-opts:
-    path: /path/220128071100
-- name: '🏳[www.v2nodes.com] vless- #9'
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: '🇰🇷[www.v2nodes.com] vless-KR-1... #1'
   network: ws
   port: 25555
   server: 152.69.226.63
@@ -33,10 +56,10 @@ proxies:
   ws-opts:
     path: /
 - cipher: chacha20-ietf-poly1305
-  name: 🇰🇷 韩国 | KOR
+  name: '🇰🇷 韩国 | KOR #1'
   password: 7e68e32f-8015-4f37-9082-70e8b0b58043
   port: 8443
-  server: 52.79.221.119
+  server: 43.203.181.82
   type: ss
   udp: true
 - cipher: chacha20-ietf-poly1305
@@ -45,3 +68,7 @@ proxies:
   port: 10099
   server: 115.161.136.145
   type: ss
+- name: 🇰🇷KR_1|3.1MB/s
+  port: 1080
+  server: 183.106.215.208
+  type: socks5

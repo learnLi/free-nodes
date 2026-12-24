@@ -1,11 +1,11 @@
 proxies:
 - alterId: 0
   cipher: auto
-  name: TW 🇹🇼 | @Raydikalx | 53691C
+  name: TW 🇹🇼 | @Raydikalx | B86E69
   network: ws
-  port: 55386
+  port: 53437
   server: az-1.linkaa.xyz
-  servername: null
+  servername: az-1.linkaa.xyz
   tls: false
   type: vmess
   uuid: 6E571484-4166-4699-8F58-B34A1823691F
@@ -13,33 +13,6 @@ proxies:
     headers:
       Host: az-1.linkaa.xyz
     path: /game/resources
-- alterId: 0
-  cipher: auto
-  name: TW 🇹🇼 | @Raydikalx | C3EB50
-  network: ws
-  port: 443
-  server: 9641684.sdf65h4.top
-  servername: 9641684.sdf65h4.top
-  tls: true
-  type: vmess
-  uuid: 250c015d-bab0-4ed3-b638-b4eda48f5840
-  ws-opts:
-    headers:
-      Host: 9641684.sdf65h4.top
-    path: /
-- alterId: 0
-  cipher: auto
-  name: 🇹🇼TW-165.154.226.45-4983
-  network: ws
-  port: 80
-  server: 165.154.226.45
-  servername: ''
-  skip-cert-verify: true
-  tls: false
-  type: vmess
-  uuid: fa0702f4-8ec9-48e5-9b53-a0afb7c3717e
-  ws-opts:
-    path: /
 - name: TW TROJAN-29 | free-nodes
   network: ws
   password: 2c366360-0333-4738-9423-6d5b378e3594
@@ -58,6 +31,15 @@ proxies:
   sni: zhilegelian444.bpca2026.top
   type: trojan
   udp: true
+- client-fingerprint: chrome
+  name: 🇹🇼 台湾2|@ripaojiedian
+  password: 0324fbc29561
+  port: 443
+  server: a54ge.df6h451rh.xin
+  skip-cert-verify: true
+  sni: docs.microsoft.com
+  type: anytls
+  udp: true
 - name: 🇹🇼 台湾3|@ripaojiedian
   password: 2902c46c8493
   port: 443
@@ -67,21 +49,12 @@ proxies:
   type: anytls
   udp: true
 - client-fingerprint: chrome
-  name: 🇹🇼 🇨🇳 台湾 | TWN
+  name: 🇹🇼 台湾|@ripaojiedian
   password: 0324fbc29561
   port: 443
   server: mfjh645drfj1dr6j5.df6h451rh.xin
   skip-cert-verify: true
   sni: px.ads.linkedin.com
-  type: anytls
-  udp: true
-- client-fingerprint: chrome
-  name: 🇹🇼 🇨🇳 台湾 | TWN 2
-  password: 0324fbc29561
-  port: 443
-  server: a54ge.df6h451rh.xin
-  skip-cert-verify: true
-  sni: docs.microsoft.com
   type: anytls
   udp: true
 - cipher: aes-256-gcm
@@ -90,7 +63,7 @@ proxies:
   port: 19999
   server: 136.176.200.18
   type: ss
-- name: 🇹🇼TW_1|2.7MB/s
+- name: 🇹🇼TW_1|1.1MB/s
   password: exaxgqkKkd0TAMrCxeonWg==
   port: 1443
   server: twmoon1-cdn-route.couldflare-cdn.com
