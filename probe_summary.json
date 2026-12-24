@@ -1,28 +1,28 @@
 {
-  "total": 1310,
+  "total": 1356,
   "egress": {
-    "ip": "172.175.69.216",
+    "ip": "128.24.161.199",
     "method": "direct",
     "country": "United States",
-    "city": "Chase City",
+    "city": "Cheyenne",
     "org": "Microsoft Corporation"
   },
-  "tcp_applicable": 1267,
-  "tcp_ok": 1164,
+  "tcp_applicable": 1312,
+  "tcp_ok": 1206,
   "tcp_rate": "91.9%",
-  "tls_applicable": 515,
+  "tls_applicable": 518,
   "tls_ok": 500,
-  "tls_rate": "97.1%",
-  "quic_applicable": 43,
+  "tls_rate": "96.5%",
+  "quic_applicable": 44,
   "quic_ok": 0,
   "quic_rate": "0.0%",
-  "udp_skipped": 43,
+  "udp_skipped": 44,
   "refs": [
     {
       "host": "1.1.1.1",
       "port": 443,
       "ok": true,
-      "ms": 7,
+      "ms": 18,
       "err": ""
     },
     {
@@ -36,7 +36,7 @@
       "host": "github.com",
       "port": 443,
       "ok": true,
-      "ms": 11,
+      "ms": 45,
       "err": ""
     }
   ],
@@ -47,32 +47,32 @@
     },
     "http": {
       "total": 26,
-      "ok": 25
+      "ok": 17
     },
     "hysteria": {
-      "total": 6,
+      "total": 5,
       "ok": 0
     },
     "ss": {
-      "total": 605,
-      "ok": 578
+      "total": 632,
+      "ok": 612
     },
     "trojan": {
-      "total": 57,
-      "ok": 50
+      "total": 63,
+      "ok": 51
     },
     "vless": {
-      "total": 79,
-      "ok": 79
+      "total": 87,
+      "ok": 82
     },
     "vmess": {
-      "total": 489,
-      "ok": 427
+      "total": 494,
+      "ok": 439
     }
   },
   "by_type_quic": {
     "hysteria2": {
-      "total": 43,
+      "total": 44,
       "ok": 0
     }
   }

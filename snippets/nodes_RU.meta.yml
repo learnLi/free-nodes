@@ -1,4 +1,14 @@
 proxies:
+- alterId: 0
+  cipher: auto
+  name: RU 🇷🇺 | @Raydikalx | 945FCC
+  network: tcp
+  port: 24212
+  server: 158.160.180.165
+  servername: 158.160.180.165
+  tls: true
+  type: vmess
+  uuid: c58c1205-b308-416f-8503-c04557abf93d
 - alpn:
   - h2
   - http/1.1
@@ -16,16 +26,6 @@ proxies:
     headers:
       Host: 5k7bjl.edge-assets.ru
     path: /api/v1/4x3hls9l/sync/
-- alpn:
-  - h2
-  client-fingerprint: chrome
-  name: 🇷🇺RU_1|1.0MB/s
-  port: 443
-  server: 82.147.74.6
-  servername: cdn-3.musicboss.eu
-  tls: true
-  type: vless
-  uuid: 126e2c5f-20ab-4d85-8255-0dc90a39a08d
 - name: 🇷🇺[www.v2nodes.com] trojan-RU-...
   password: ec372a36-5e22-4901-84dc-a1b1f68bcb20
   port: 55619
@@ -33,13 +33,3 @@ proxies:
   skip-cert-verify: true
   sni: www.biliimg.com
   type: trojan
-- name: '@meliproxyy #2'
-  obfs: salamander
-  obfs-password: fbc3a41c559ee748addc954c9528734684c2235f486fed5d
-  password: '!!str 1798449136'
-  port: 443
-  server: 84.38.185.57
-  skip-cert-verify: true
-  sni: us3.lumacache.com
-  tls: false
-  type: hysteria2

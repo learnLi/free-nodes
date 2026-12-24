@@ -1,24 +1,17 @@
 proxies:
 - alterId: 0
   cipher: auto
-  name: 🇸🇪 瑞典 | SWE
-  network: tcp
-  port: 11371
-  server: 138.199.55.236
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇸🇪 瑞典 | SWE 2
-  network: tcp
-  port: 11371
-  server: 151.247.88.15
-  servername: xmfhlpy.com
+  name: 🇸🇪SE-13.50.153.230-3370
+  network: ws
+  port: 25289
+  server: 13.50.153.230
+  servername: ''
   skip-cert-verify: true
-  tls: true
+  tls: false
   type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  uuid: fe2bd77d-312e-4ac0-defe-afdb279528a0
+  ws-opts:
+    path: /
 - client-fingerprint: firefox
   grpc-opts:
     grpc-service-name: 138-124-86-230-sslip-io
@@ -37,14 +30,26 @@ proxies:
   server: 138.199.55.243
   type: ss
 - cipher: aes-256-gcm
-  name: '🇸🇪[www.v2nodes.com] ss-SE-1626... #2'
+  name: '🇸🇪[www.v2nodes.com] ss-SE-1625... #1'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 151.247.88.9
+  server: 45.159.13.9
   type: ss
 - cipher: aes-256-gcm
   name: '🇸🇪[www.v2nodes.com] ss-SE-1626... #3'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
+  server: 151.247.88.9
+  type: ss
+- cipher: aes-256-gcm
+  name: '🇸🇪[www.v2nodes.com] ss-SE-1626... #4'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
   server: 151.247.88.63
+  type: ss
+- cipher: aes-256-gcm
+  name: '🇸🇪[www.v2nodes.com] ss-SE-1626... #5'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 151.247.88.27
   type: ss
