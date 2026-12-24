@@ -1,25 +1,6 @@
 proxies:
 - alterId: 0
   cipher: auto
-  name: SE 🇸🇪 | @Raydikalx | 107E8F
-  network: tcp
-  port: 11371
-  server: 151.247.88.33
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: SE 🇸🇪 | @Raydikalx | BCC710
-  network: httpupgrade
-  port: 443
-  server: defe.sync-bridge.ir
-  servername: defe.sync-bridge.ir
-  tls: true
-  type: vmess
-  uuid: 386c5322-48aa-4fc1-814f-2ff6c34d77e0
-- alterId: 0
-  cipher: auto
   name: 🇸🇪 瑞典 | SWE
   network: tcp
   port: 11371
@@ -56,20 +37,14 @@ proxies:
   server: 138.199.55.243
   type: ss
 - cipher: aes-256-gcm
+  name: '🇸🇪[www.v2nodes.com] ss-SE-1626... #2'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 151.247.88.9
+  type: ss
+- cipher: aes-256-gcm
   name: '🇸🇪[www.v2nodes.com] ss-SE-1626... #3'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 151.247.88.63
-  type: ss
-- cipher: aes-256-gcm
-  name: '🏳[www.v2nodes.com] ss- #29'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 151.247.88.27
-  type: ss
-- cipher: aes-256-gcm
-  name: '🏳[www.v2nodes.com] ss- #30'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 45.159.13.9
   type: ss

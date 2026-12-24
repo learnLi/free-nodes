@@ -1,48 +1,66 @@
 proxies:
 - alterId: 0
   cipher: auto
-  name: SG 🇸🇬 | @Raydikalx | 07505A
-  network: tcp
-  port: 1270
-  server: 15.235.144.92
-  servername: 15.235.144.92
+  name: SG 🇸🇬 | @Raydikalx | 1735A6
+  network: ws
+  port: 443
+  server: 2nj8qyoHuZwgCP8J.v.3dns.vip
+  servername: 2nj8qyoHuZwgCP8J.v.3dns.vip
   tls: true
   type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  uuid: 9b31490d-190e-4ef1-af0a-7ccab3e7c3b5
+  ws-opts:
+    headers:
+      Host: 2nj8qyoHuZwgCP8J.v.3dns.vip
+    path: /ws-vmess
 - alterId: 0
   cipher: auto
-  name: SG 🇸🇬 | @Raydikalx | 9442D3
-  network: ws
-  port: 80
-  server: 13.140.68.94
+  name: SG 🇸🇬 | @Raydikalx | A5D8F4
+  network: tcp
+  port: 52364
+  server: fin-5.povrak.ir
   servername: ''
   tls: false
   type: vmess
-  uuid: 32adde06-2036-416a-de77-2665d5205883
-  ws-opts:
-    path: /@nkka404
+  uuid: 06e769f1-96f8-4071-8910-b8f81b25d724
 - alterId: 0
   cipher: auto
-  name: SG 🇸🇬 | @Raydikalx | F0FF0E
-  network: ws
-  port: 8443
-  server: 206.238.238.222
-  tls: true
-  type: vmess
-  uuid: f5f0babe-aea2-4f07-a1fc-3c9820253f49
-  ws-opts:
-    headers:
-      Host: uk.frnhk.xyz
-    path: /London31
-- alterId: 0
-  cipher: auto
-  name: 🇸🇬 SG新加坡(mibei77.com 米贝节点分享)
-  network: tcp
-  port: 1270
-  server: 158.173.142.8
+  name: 'SG 🇸🇬 | @Raydikalx | F82A33 #1'
+  network: raw
+  port: 11371
+  server: 178.83.114.15
+  servername: xmfhlpy.com
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 4
+  cipher: auto
+  name: 🇸🇬SG-103.253.26.20-5134
+  network: ws
+  port: 443
+  server: 103.253.26.20
+  servername: zecjk.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  uuid: aba50dd4-5484-3b05-b14a-4661caf862d5
+  ws-opts:
+    headers:
+      Host: zecjk.com
+    path: /ws
+- alterId: 0
+  cipher: auto
+  name: 🇸🇬SG-8.219.214.221-7401
+  network: ws
+  port: 443
+  server: 8.219.214.221
+  servername: p3.chigua.tk
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  uuid: ffffffff-ffff-ffff-ffff-ffffffffffff
+  ws-opts:
+    path: /vmess
 - name: '🇸🇬[www.v2nodes.com] trojan-SG-... #4'
   network: ws
   password: ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f
@@ -55,12 +73,6 @@ proxies:
     headers:
       Host: jiangjc.pages.dev
     path: /
-- cipher: aes-256-gcm
-  name: shadowsocks-2174909885
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 158.173.142.209
-  type: ss
 - cipher: aes-256-gcm
   name: '🇸🇬[www.v2nodes.com] ss-SG-1615... #3'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=

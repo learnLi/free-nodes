@@ -1,20 +1,24 @@
 proxies:
 - alterId: 0
   cipher: auto
-  name: LV 🇱🇻 | @Raydikalx | 9EE900
-  network: tcp
-  port: 51401
-  server: lito.1.povrak.ir
+  name: 'NL 🇳🇱 | @Raydikalx | 5EE977 #1'
+  network: ws
+  port: 80
+  server: 45.15.170.237
   servername: ''
   tls: false
   type: vmess
-  uuid: 29c6f854-2068-4899-8d68-7a5f0ffb92d1
+  uuid: 820d4b4f-3357-4dc7-9381-6e5fd52b5f39
+  ws-opts:
+    headers:
+      Host: pelang.org
+    path: /vmess/
 - alpn:
   - h2
   client-fingerprint: chrome
   grpc-opts:
     grpc-service-name: grpc
-  name: 🇪🇪[www.v2nodes.com] vless-EE-1...
+  name: '🇪🇪[www.v2nodes.com] vless-EE-1... #1'
   network: grpc
   port: 25012
   server: daa92e0e9a3f276b529e6a07.excloud.fun

@@ -1,14 +1,18 @@
 proxies:
 - alterId: 0
   cipher: auto
-  name: LV 🇱🇻 | @Raydikalx | 9EE900
-  network: tcp
-  port: 51401
-  server: lito.1.povrak.ir
+  name: 'NL 🇳🇱 | @Raydikalx | 5EE977 #1'
+  network: ws
+  port: 80
+  server: 45.15.170.237
   servername: ''
   tls: false
   type: vmess
-  uuid: 29c6f854-2068-4899-8d68-7a5f0ffb92d1
+  uuid: 820d4b4f-3357-4dc7-9381-6e5fd52b5f39
+  ws-opts:
+    headers:
+      Host: pelang.org
+    path: /vmess/
 - cipher: aes-256-gcm
   name: '🇪🇪[www.v2nodes.com] ss-EE-1626... #1'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
