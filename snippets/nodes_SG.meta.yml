@@ -1,42 +1,25 @@
 proxies:
 - alterId: 0
   cipher: auto
-  name: SG 🇸🇬 | @Raydikalx | 09AA26
-  network: ws
-  port: 443
-  server: singapore01.zgjok.com
-  tls: true
-  type: vmess
-  uuid: 9469bf84-6e2a-4cc2-84e9-f334161a9e94
-  ws-opts:
-    headers:
-      Host: singapore01.zgjok.com
-    path: /
-- alterId: 0
-  cipher: auto
-  name: SG 🇸🇬 | @Raydikalx | 9442D3
-  network: ws
-  port: 80
-  server: 13.140.68.94
-  servername: ''
+  name: SG 🇸🇬 | @Raydikalx | 9E4ECB
+  network: tcp
+  port: 53385
+  server: x-ui.zxhh.top
   tls: false
   type: vmess
-  uuid: 32adde06-2036-416a-de77-2665d5205883
-  ws-opts:
-    path: /@nkka404
+  uuid: 6aac0241-0c66-4bec-942d-e8a8d9b11a3a
 - alterId: 0
   cipher: auto
-  name: '新加坡|@ripaojiedian #1'
-  network: tcp
-  port: 11371
-  server: 91.124.168.6
-  servername: xmfhlpy.com
-  tls: true
+  name: SG 🇸🇬 | @Raydikalx | C8F906
+  network: raw
+  port: 22324
+  server: 172.237.70.226
+  tls: false
   type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  uuid: 04621bae-ab36-11ec-b909-0242ac120002
 - alterId: 0
   cipher: auto
-  name: 🇸🇬 新加坡|@ripaojiedian 2
+  name: 🇸🇬 新加坡 | SGP
   port: 11371
   server: 91.124.168.6
   servername: xmfhlpy.com
@@ -45,111 +28,149 @@ proxies:
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- client-fingerprint: chrome
-  name: '🇸🇬 新加坡 | SGP #10'
+- alterId: 0
+  cipher: auto
+  name: '🇸🇬 新加坡 | SGP #14'
+  network: tcp
+  port: 1270
+  server: 91.124.168.8
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '🇸🇬 新加坡 | SGP #16'
+  network: tcp
+  port: 1270
+  server: 91.124.168.17
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '🇸🇬 新加坡 | SGP #2'
+  network: tcp
+  port: 11371
+  server: 91.124.168.6
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '🇸🇬 新加坡 | SGP #6'
+  network: tcp
+  port: 11371
+  server: 91.124.168.15
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇸🇬 新加坡 | SGP 2
+  port: 11371
+  server: 91.124.168.15
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇸🇬 新加坡 | SGP 7
+  port: 1270
+  server: 91.124.168.8
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇸🇬 新加坡 | SGP 9
+  port: 1270
+  server: 91.124.168.17
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 64
+  cipher: auto
+  name: 🇸🇬SG-103.254.152.82-1451
+  network: ws
+  port: 30010
+  server: 103.254.152.82
+  servername: ''
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 418048af-a293-4b99-9b0c-98ca3580dd24
+  ws-opts:
+    headers:
+      Host: www.47876202.xyz
+    path: /path/191019072927
+- alterId: 0
+  cipher: auto
+  name: 🇸🇬SG-139.99.61.53-0387
+  network: ws
+  port: 80
+  server: 139.99.61.53
+  servername: 139.99.61.53
+  skip-cert-verify: false
+  tls: false
+  type: vmess
+  uuid: 60f30e26-0af7-4b64-ba94-71450ed77e23
+  ws-opts:
+    path: /vmess
+- alterId: 0
+  cipher: auto
+  name: 🇸🇬SG-15.235.202.196-1602
+  network: ws
+  port: 80
+  server: 15.235.202.196
+  servername: ''
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  uuid: 66f7af16-9d20-4df2-9849-0f65a8bb5527
+  ws-opts:
+    headers:
+      Host: 15.235.202.196
+    path: /
+- alpn:
+  - http/1.1
+  name: '🇸🇬 新加坡 | SGP #1'
+  network: ws
+  port: 443
+  server: 172.64.152.138
+  servername: xx.jimobenpao.com
+  tls: true
+  type: vless
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  ws-opts:
+    headers:
+      Host: xx.jimobenpao.com
+    path: /fp=chrome
+- name: '🇸🇬 新加坡 | SGP #3'
   network: ws
   port: 443
   server: 188.164.248.18
   servername: xx.jimobenpao.com
   tls: true
   type: vless
-  udp: true
   uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   ws-opts:
     headers:
       Host: xx.jimobenpao.com
-    path: /
+    path: /fp=chrome
 - alpn:
   - http/1.1
-  client-fingerprint: chrome
-  name: '🇸🇬 新加坡 | SGP #11'
-  network: ws
-  port: 443
-  server: www.wto.org
-  servername: xx.jimobenpao.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  ws-opts:
-    headers:
-      Host: xx.jimobenpao.com
-    path: /
-- client-fingerprint: chrome
-  name: '🇸🇬 新加坡 | SGP #12'
-  network: ws
-  port: 443
-  server: 172.64.151.178
-  servername: xx.jimobenpao.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  ws-opts:
-    headers:
-      Host: xx.jimobenpao.com
-    path: /
-- alpn:
-  - http/1.1
-  client-fingerprint: chrome
-  name: '🇸🇬 新加坡 | SGP #14'
-  network: ws
-  port: 443
-  server: 104.18.37.154
-  servername: xx.jimobenpao.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  ws-opts:
-    headers:
-      Host: xx.jimobenpao.com
-    path: /
-- client-fingerprint: chrome
-  name: '🇸🇬 新加坡 | SGP #15'
-  network: ws
-  port: 443
-  server: 104.18.40.199
-  servername: xx.jimobenpao.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  ws-opts:
-    headers:
-      Host: xx.jimobenpao.com
-    path: /
-- alpn:
-  - http/1.1
-  client-fingerprint: chrome
-  name: '🇸🇬 新加坡 | SGP #16'
-  network: ws
-  port: 443
-  server: cu.877774.xyz
-  servername: xx.jimobenpao.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  ws-opts:
-    headers:
-      Host: xx.jimobenpao.com
-    path: /
-- name: '🇸🇬 新加坡 | SGP #2'
-  network: ws
-  port: 443
-  server: www.shopify.com
-  servername: djdjdj-7wo.pages.dev
-  tls: true
-  type: vless
-  uuid: f0ebd662-288e-42cd-b679-87c4b4f587e4
-  ws-opts:
-    headers:
-      Host: djdjdj-7wo.pages.dev
-    path: /?ed=2560fp=firefox
-- alpn:
-  - http/1.1
-  name: '🇸🇬 新加坡 | SGP #3'
+  name: '🇸🇬 新加坡 | SGP #3 #1'
   network: ws
   port: 443
   server: 188.164.248.143
@@ -166,7 +187,19 @@ proxies:
   name: '🇸🇬 新加坡 | SGP #4'
   network: ws
   port: 443
-  server: 104.18.37.154
+  server: www.wto.org
+  servername: xx.jimobenpao.com
+  tls: true
+  type: vless
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  ws-opts:
+    headers:
+      Host: xx.jimobenpao.com
+    path: /fp=chrome
+- name: '🇸🇬 新加坡 | SGP #5'
+  network: ws
+  port: 443
+  server: 172.64.151.178
   servername: xx.jimobenpao.com
   tls: true
   type: vless
@@ -177,7 +210,7 @@ proxies:
     path: /fp=chrome
 - alpn:
   - http/1.1
-  name: '🇸🇬 新加坡 | SGP #5'
+  name: '🇸🇬 新加坡 | SGP #5 #1'
   network: ws
   port: 443
   server: 172.64.150.17
@@ -189,19 +222,21 @@ proxies:
     headers:
       Host: xx.jimobenpao.com
     path: /fp=chrome
-- name: '🇸🇬 新加坡 | SGP #6'
+- alpn:
+  - http/1.1
+  name: '🇸🇬 新加坡 | SGP #7'
   network: ws
   port: 443
-  server: cdns.doon.eu.org
-  servername: djdjdj-7wo.pages.dev
+  server: 104.18.37.154
+  servername: xx.jimobenpao.com
   tls: true
   type: vless
-  uuid: f0ebd662-288e-42cd-b679-87c4b4f587e4
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   ws-opts:
     headers:
-      Host: djdjdj-7wo.pages.dev
-    path: /?ed=2560fp=firefox
-- name: '🇸🇬 新加坡 | SGP #7'
+      Host: xx.jimobenpao.com
+    path: /fp=chrome
+- name: '🇸🇬 新加坡 | SGP #8'
   network: ws
   port: 443
   server: 104.18.40.199
@@ -215,20 +250,18 @@ proxies:
     path: /fp=chrome
 - alpn:
   - http/1.1
-  client-fingerprint: chrome
-  name: '🇸🇬 新加坡 | SGP #8'
+  name: '🇸🇬 新加坡 | SGP #9'
   network: ws
   port: 443
-  server: 172.64.152.138
+  server: cu.877774.xyz
   servername: xx.jimobenpao.com
   tls: true
   type: vless
-  udp: true
   uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   ws-opts:
     headers:
       Host: xx.jimobenpao.com
-    path: /
+    path: /fp=chrome
 - name: 🇸🇬[www.v2nodes.com] vless-SG
   network: ws
   port: 443
@@ -278,19 +311,62 @@ proxies:
     headers:
       Host: orc.a56.me
     path: /cdnwssecurity=tls
-- name: '🇸🇬[www.v2nodes.com] vless-SG-1... #5'
+- client-fingerprint: chrome
+  name: '🇸🇬[www.v2nodes.com] vless-SG-1... #10'
+  network: ws
+  port: 443
+  server: www.garmin.com
+  servername: xx.jimobenpao.com
+  tls: true
+  type: vless
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  ws-opts:
+    headers:
+      Host: xx.jimobenpao.com
+    path: /
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  name: '🇸🇬[www.v2nodes.com] vless-SG-1... #11'
+  network: ws
+  port: 443
+  server: www.hltv.org
+  servername: xx.jimobenpao.com
+  tls: true
+  type: vless
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  ws-opts:
+    headers:
+      Host: xx.jimobenpao.com
+    path: /
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  name: '🇸🇬[www.v2nodes.com] vless-SG-1... #12'
+  network: ws
+  port: 443
+  server: 162.159.153.209
+  servername: xx.jimobenpao.com
+  tls: true
+  type: vless
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  ws-opts:
+    headers:
+      Host: xx.jimobenpao.com
+    path: /
+- name: '🇸🇬[www.v2nodes.com] vless-SG-1... #13'
   port: 23576
   server: 62.210.91.10
   tls: false
   type: vless
   uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
-- name: '🇸🇬[www.v2nodes.com] vless-SG-1... #6'
+- name: '🇸🇬[www.v2nodes.com] vless-SG-1... #14'
   port: 52014
   server: 149.88.106.72
   tls: false
   type: vless
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- name: '🇸🇬[www.v2nodes.com] vless-SG-1... #7'
+- name: '🇸🇬[www.v2nodes.com] vless-SG-1... #15'
   network: ws
   port: 443
   server: 104.19.0.1
@@ -302,13 +378,88 @@ proxies:
     headers:
       Host: orc.a56.me
     path: /cdnws
-- name: '🇸🇬[www.v2nodes.com] vless-SG-1... #9'
+- name: '🇸🇬[www.v2nodes.com] vless-SG-1... #4'
   port: 443
   server: 5.34.177.164
   tls: false
   type: vless
   uuid: ca678d26-5435-4d13-b378-06c4c3b070ff
-- name: '🇸🇬[www.v2nodes.com] vless-SG-3... #1'
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  name: '🇸🇬[www.v2nodes.com] vless-SG-1... #5'
+  network: ws
+  port: 443
+  server: cu.877774.xyz
+  servername: xx.jimobenpao.com
+  tls: true
+  type: vless
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  ws-opts:
+    headers:
+      Host: xx.jimobenpao.com
+    path: /
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  name: '🇸🇬[www.v2nodes.com] vless-SG-1... #6'
+  network: ws
+  port: 443
+  server: 172.64.150.17
+  servername: xx.jimobenpao.com
+  tls: true
+  type: vless
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  ws-opts:
+    headers:
+      Host: xx.jimobenpao.com
+    path: /
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  name: '🇸🇬[www.v2nodes.com] vless-SG-1... #7'
+  network: ws
+  port: 443
+  server: 172.66.0.172
+  servername: xx.jimobenpao.com
+  tls: true
+  type: vless
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  ws-opts:
+    headers:
+      Host: xx.jimobenpao.com
+    path: /
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  name: '🇸🇬[www.v2nodes.com] vless-SG-1... #8'
+  network: ws
+  port: 443
+  server: icook.hk
+  servername: xx.jimobenpao.com
+  tls: true
+  type: vless
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  ws-opts:
+    headers:
+      Host: xx.jimobenpao.com
+    path: /
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  name: '🇸🇬[www.v2nodes.com] vless-SG-1... #9'
+  network: ws
+  port: 443
+  server: 104.18.37.154
+  servername: xx.jimobenpao.com
+  tls: true
+  type: vless
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  ws-opts:
+    headers:
+      Host: xx.jimobenpao.com
+    path: /
+- name: 🇸🇬[www.v2nodes.com] vless-SG-3...
   network: ws
   port: 8080
   server: 104.26.13.31
@@ -320,8 +471,7 @@ proxies:
     headers:
       Host: bdfba-cool-tree-b580.v8fz4kbv.workers.dev
     path: /
-- encryption: none
-  name: '🇸🇬[www.v2nodes.com] vless-SG-4... #1'
+- name: 🇸🇬[www.v2nodes.com] vless-SG-4...
   network: ws
   port: 8080
   server: 104.21.70.21
@@ -333,31 +483,7 @@ proxies:
     headers:
       Host: xstack.mahanfixe.workers.dev
     path: /xiron
-- name: 🇸🇬 新加坡 | SGP
-  network: ws
-  password: f0ebd662-288e-42cd-b679-87c4b4f587e4
-  port: 443
-  server: cdns.doon.eu.org
-  skip-cert-verify: true
-  sni: djdjdj-7wo.pages.dev
-  type: trojan
-  ws-opts:
-    headers:
-      Host: djdjdj-7wo.pages.dev
-    path: /?ed=2560
-- name: 🇸🇬 新加坡 | SGP 8
-  network: ws
-  password: f0ebd662-288e-42cd-b679-87c4b4f587e4
-  port: 443
-  server: www.nexusmods.com
-  skip-cert-verify: true
-  sni: djdjdj-7wo.pages.dev
-  type: trojan
-  ws-opts:
-    headers:
-      Host: djdjdj-7wo.pages.dev
-    path: /?ed=2560
-- name: '🇸🇬[www.v2nodes.com] trojan-SG-... #4'
+- name: '🇸🇬[www.v2nodes.com] trojan-SG-... #2'
   network: ws
   password: ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f
   port: 8443
@@ -369,9 +495,7 @@ proxies:
     headers:
       Host: jiangjc.pages.dev
     path: /
-- auth: 7e68e32f-8015-4f37-9082-70e8b0b58043
-  fingerprint: C1:FD:40:94:1F:91:9B:5C:78:96:24:40:97:F2:2D:9D:95:8E:62:5C:D9:58:B7:5F:34:CC:FA:42:18:1F:50:B2
-  name: '🇸🇬 新加坡 | SGP #13'
+- name: 🇸🇬SG-🚀@VPNine1
   password: 7e68e32f-8015-4f37-9082-70e8b0b58043
   port: 443
   server: 13.229.94.83
@@ -379,18 +503,25 @@ proxies:
   sni: www.bing.com
   tls: false
   type: hysteria2
+- cipher: chacha20-ietf-poly1305
+  name: '🇸🇬 新加坡 | SGP #10'
+  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  port: 8443
+  server: 56.10.64.180
+  type: ss
+  udp: true
 - cipher: aes-256-gcm
-  name: 新加坡2|@ripaojiedian
+  name: '🇸🇬 新加坡 | SGP #12'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 91.124.168.18
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: '🇸🇬 新加坡 | SGP #15'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 91.124.168.9
-  type: ss
-  udp: true
-- cipher: chacha20-ietf-poly1305
-  name: '🇸🇬 新加坡 | SGP #9'
-  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
-  port: 8443
-  server: 13.229.94.83
   type: ss
   udp: true
 - cipher: aes-256-gcm
@@ -417,11 +548,171 @@ proxies:
   port: 19999
   server: 158.173.142.9
   type: ss
-- multiplexing: MULTIPLEXING_LOW
-  name: '🇸🇬 新加坡 | SGP 8 #1'
-  password: f90461e2-72e5-475c-8271-0b87d98697ae
-  port: 41000
-  server: 19d890a5d83dfffreeeee.bigbit.ccwu.cc
-  transport: TCP
-  type: mieru
-  username: f90461e2-72e5-475c-8271-0b87d98697ae
+- name: SG_speednode_0125
+  port: 443
+  server: 185.250.38.137
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: SG_speednode_0126
+  port: 443
+  server: 154.26.139.29
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: SG_speednode_0127
+  port: 443
+  server: 154.26.138.157
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: SG_speednode_0128
+  port: 443
+  server: 154.26.138.241
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: SG_speednode_0129
+  port: 443
+  server: 185.250.38.135
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: SG_speednode_0130
+  port: 443
+  server: 154.26.139.24
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: SG_speednode_0131
+  port: 443
+  server: 194.233.73.140
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: SG_speednode_0132
+  port: 443
+  server: 154.26.138.248
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: SG_speednode_0133
+  port: 443
+  server: 154.26.138.166
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: SG_speednode_0134
+  port: 443
+  server: 154.26.138.253
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: SG_speednode_0135
+  port: 443
+  server: 154.26.138.244
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: SG_speednode_0136
+  port: 443
+  server: 154.26.139.14
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: SG_speednode_0137
+  port: 443
+  server: 154.26.139.7
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: SG_speednode_0138
+  port: 443
+  server: 154.26.138.236
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: SG_speednode_0139
+  port: 443
+  server: 154.26.138.186
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: SG_speednode_0140
+  port: 443
+  server: 154.26.139.23
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: SG_speednode_0141
+  port: 443
+  server: 154.26.138.240
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: SG_speednode_0142
+  port: 443
+  server: 154.26.138.78
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: SG_speednode_0143
+  port: 443
+  server: 154.26.138.246
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: SG_speednode_0144
+  port: 443
+  server: 154.26.138.229
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: SG_speednode_0145
+  port: 443
+  server: 154.26.139.27
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: SG_speednode_0146
+  port: 443
+  server: 154.26.138.233
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: SG_speednode_0147
+  port: 443
+  server: 154.26.138.249
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: SG_speednode_0149
+  port: 443
+  server: 154.26.138.216
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true

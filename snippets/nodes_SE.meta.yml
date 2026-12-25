@@ -1,14 +1,21 @@
 proxies:
 - alterId: 0
   cipher: auto
-  name: SE 🇸🇪 | @Raydikalx | 3837CE
+  name: SE 🇸🇪 | @Raydikalx | 5F374A
   network: tcp
-  port: 11371
-  server: 151.247.88.78
-  servername: xmfhlpy.com
-  tls: true
+  port: 10045
+  server: family.bucket.x9.kfc-520.com
+  tls: false
   type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  uuid: 1dc73529-f030-3ac5-ad64-f7666b9a51bc
+- client-fingerprint: random
+  name: '🇸🇪 瑞典 | SWE #1'
+  port: 443
+  server: 153.56.231.178
+  servername: 6d0d3ct.se5.h1clayd.shop
+  tls: true
+  type: vless
+  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
 - client-fingerprint: firefox
   grpc-opts:
     grpc-service-name: 138-124-86-230-sslip-io
@@ -33,7 +40,7 @@ proxies:
   server: 45.159.13.9
   type: ss
 - cipher: aes-256-gcm
-  name: '🇸🇪[www.v2nodes.com] ss-SE-1626... #2'
+  name: '🇸🇪[www.v2nodes.com] ss-SE-1626... #3'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 151.247.88.9
@@ -42,5 +49,18 @@ proxies:
   name: '🇸🇪[www.v2nodes.com] ss-SE-1626... #4'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
+  server: 151.247.88.63
+  type: ss
+- cipher: aes-256-gcm
+  name: '🇸🇪[www.v2nodes.com] ss-SE-1626... #5'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
   server: 151.247.88.27
   type: ss
+- name: SE_speednode_0124
+  port: 8443
+  server: 77.221.136.60
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
