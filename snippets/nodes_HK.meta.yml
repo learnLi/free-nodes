@@ -1,18 +1,18 @@
 proxies:
 - alterId: 0
   cipher: auto
-  name: HK 🇭🇰 | @Raydikalx | 0B095D
+  name: HK 🇭🇰 | @Raydikalx | 2CE2A8
   network: ws
   port: 443
-  server: 47.83.19.148
-  servername: 6JDvArazgU3qQR6Q.v.3dns.vip
+  server: location-firewire-arizona-capabilities.trycloudflare.com
+  skip-cert-verify: true
   tls: true
   type: vmess
-  uuid: f23bb427-c1f9-4373-876c-2f43e9f790f3
+  uuid: 2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea
   ws-opts:
     headers:
-      Host: 6JDvArazgU3qQR6Q.v.3dns.vip
-    path: /ws-vmess
+      Host: location-firewire-arizona-capabilities.trycloudflare.com
+    path: /2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea-vm
 - alterId: 0
   cipher: auto
   name: 'HK 🇭🇰 | @Raydikalx | 2DD3FF #1'
@@ -29,47 +29,34 @@ proxies:
     path: /ws-vmess
 - alterId: 0
   cipher: auto
-  name: HK 🇭🇰 | @Raydikalx | 809228
+  name: HK 🇭🇰 | @Raydikalx | 3539F5
   network: ws
   port: 443
-  server: u2frxj0g13vdi0wo.v.3dns.vip
-  servername: U2FRxj0G13vDI0Wo.v.3dns.vip
+  server: 47.243.65.243
+  servername: lcv8v9l7oyamxxfz.v.3dns.vip
+  skip-cert-verify: true
   tls: true
   type: vmess
   uuid: f23bb427-c1f9-4373-876c-2f43e9f790f3
   ws-opts:
     headers:
-      Host: U2FRxj0G13vDI0Wo.v.3dns.vip
+      Host: lcv8v9l7oyamxxfz.v.3dns.vip
     path: /ws-vmess
 - alterId: 0
   cipher: auto
-  name: HK 🇭🇰 | @Raydikalx | 85A6BE
-  network: ws
-  port: 666
-  server: 0:0:0:0:0:ffff:8d0b:9561
-  servername: ''
-  tls: false
-  type: vmess
-  uuid: 88888888-8888-8888-8888-888888888888
-  ws-opts:
-    path: /tg@rootface
-- alterId: 0
-  cipher: auto
-  name: HK 🇭🇰 | @Raydikalx | D2C524
+  name: HK 🇭🇰 | @Raydikalx | C37023
   network: ws
   port: 443
-  server: wwafj5lhl6bi8au9.v.3dns.vip
-  skip-cert-verify: true
+  server: euu1yalfmcqvljex.v.3dns.vip
+  servername: euu1yalfmcqvljex.v.3dns.vip
   tls: true
   type: vmess
-  uuid: 88888888-8888-8888-8888-888888888888
+  uuid: d237ab38-1974-4b36-94a3-0665ce8587b9
   ws-opts:
-    headers:
-      Host: wwafj5LHl6bI8aU9.v.3dns.vip
     path: /ws-vmess
 - alterId: 0
   cipher: auto
-  name: 'HK 🇭🇰 | @Raydikalx | F5E9FC #1'
+  name: HK 🇭🇰 | @Raydikalx | F5E9FC
   network: tcp
   port: 1270
   server: 151.247.44.8
@@ -79,33 +66,15 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: 🇭🇰HK-47.242.61.125-1786
+  name: 🇭🇰HK-47.242.69.124-1619
   network: http
-  port: 51784
-  server: 47.242.61.125
+  port: 54620
+  server: 47.242.69.124
   servername: ''
   skip-cert-verify: true
   tls: false
   type: vmess
-  uuid: 431c4c01-b596-4d12-a9e6-4f7f21fe82ba
-- alterId: 0
-  cipher: auto
-  name: 🇭🇰HK-8.210.236.45-1642
-  network: http
-  port: 61228
-  server: 8.210.236.45
-  servername: ''
-  skip-cert-verify: true
-  tls: false
-  type: vmess
-  uuid: 7e0ee5c7-46ff-42f8-ab7c-06d8227da454
-- name: 🇭🇰 香港 | HKG
-  password: 2902c46c8493
-  port: 443
-  server: 56481.df6h451rh.xin
-  skip-cert-verify: true
-  sni: images.ctfassets.net
-  type: anytls
+  uuid: 7c3008e5-9665-4319-a2b9-ac7370665f1a
 - client-fingerprint: chrome
   name: 🇭🇰 香港2|@ripaojiedian
   password: f3153267-c42e-44fc-ae94-b625701af006

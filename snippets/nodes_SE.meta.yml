@@ -1,13 +1,13 @@
 proxies:
 - alterId: 0
   cipher: auto
-  name: SE 🇸🇪 | @Raydikalx | 5F374A
+  name: SE 🇸🇪 | @Raydikalx | CD2072
   network: tcp
-  port: 10045
-  server: family.bucket.x9.kfc-520.com
-  tls: false
+  port: 41353
+  server: 77.221.141.134
+  tls: true
   type: vmess
-  uuid: 1dc73529-f030-3ac5-ad64-f7666b9a51bc
+  uuid: 655f6f7a-a288-39e1-9e82-b60cd4e81529
 - client-fingerprint: random
   name: '🇸🇪 瑞典 | SWE #1'
   port: 443
@@ -57,10 +57,3 @@ proxies:
   port: 19999
   server: 151.247.88.27
   type: ss
-- name: SE_speednode_0124
-  port: 8443
-  server: 77.221.136.60
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true

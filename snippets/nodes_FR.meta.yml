@@ -1,7 +1,7 @@
 proxies:
 - alterId: 0
   cipher: auto
-  name: 'FR 🇫🇷 | @Raydikalx | 0D0265 #1'
+  name: FR 🇫🇷 | @Raydikalx | 0D0265
   network: tcp
   port: 1270
   server: 46.105.222.156
@@ -11,30 +11,28 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: FR 🇫🇷 | @Raydikalx | 9A012B
-  network: ws
-  port: 443
-  server: 193.160.130.117
+  name: FR 🇫🇷 | @Raydikalx | 1C47D3
+  network: tcp
+  port: 1270
+  server: 162.19.82.57
+  servername: 162.19.82.57
   tls: true
   type: vmess
-  uuid: 9b456c2a-f2c1-45e1-87a9-b7628b04bb24
-  ws-opts:
-    headers:
-      Host: beyonddsz.cfd
-    path: /linkws
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: FR 🇫🇷 | @Raydikalx | C13A9E
-  network: tcp
-  port: 37703
-  server: nnfr.sublinkplas.ir
-  servername: ''
+  name: FR 🇫🇷 | @Raydikalx | 24D78E
+  network: ws
+  port: 20287
+  server: 147.135.213.72
   tls: false
   type: vmess
-  uuid: ac75919a-1334-4f80-9c80-52d4ec57c252
+  uuid: dcbb251a-90f2-454d-bf54-fc5efa789dbd
+  ws-opts:
+    path: /bp-vmess
 - alterId: 0
   cipher: auto
-  name: 'FR 🇫🇷 | @Raydikalx | EA2344 #1'
+  name: FR 🇫🇷 | @Raydikalx | EA2344
   network: tcp
   port: 1270
   server: 79.137.99.183
@@ -44,17 +42,14 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: 🇫🇷FR-172.232.44.160-8595
-  network: ws
-  port: 443
-  server: 172.232.44.160
+  name: FR 🇫🇷 | @Raydikalx | FC3EC2
+  network: tcp
+  port: 2053
+  server: fr.connfull.org
   servername: ''
-  skip-cert-verify: true
   tls: true
   type: vmess
-  uuid: cae7fe63-6ff7-4443-b532-019fee32a119
-  ws-opts:
-    path: /vmess
+  uuid: 500e29aa-c40b-43e1-905c-e6e7ac4a5b83
 - name: '🇫🇷[www.v2nodes.com] vless-FR-1... #2'
   network: ws
   port: 80
@@ -108,16 +103,9 @@ proxies:
   skip-cert-verify: true
   sni: www.ignitelimit.com
   type: trojan
-- name: '🇫🇷[www.v2nodes.com] trojan-FR-... #1'
-  password: ca51d8ac-3ad4-4266-b038-bfc478c068d5
-  port: 55619
-  server: 152.175.12.244
-  skip-cert-verify: true
-  sni: www.biliimg.com
-  type: trojan
 - alpn:
   - http/1.1
-  name: '🇫🇷[www.v2nodes.com] trojan-FR-... #4'
+  name: '🇫🇷[www.v2nodes.com] trojan-FR-... #3'
   network: ws
   password: 790c6741-ea40-4af2-99e5-8eaf193d8acc
   port: 2053
@@ -129,14 +117,6 @@ proxies:
     headers:
       Host: wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id
     path: /tr/xgIpW572ghv1vWk0aW9?ed=2560
-- name: 🇫🇷 法国 | FRA 2
-  password: dongtaiwang.com
-  port: 45550
-  server: ip5.934618.xyz
-  skip-cert-verify: true
-  sni: ip5.934618.xyz
-  type: anytls
-  udp: true
 - cipher: aes-256-gcm
   name: '🇫🇷[www.v2nodes.com] ss-FR-1615... #5'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -153,19 +133,19 @@ proxies:
   name: '🇫🇷[www.v2nodes.com] ss-FR-1615... #7'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 172.99.189.142
+  server: 167.17.64.175
   type: ss
 - cipher: aes-256-gcm
   name: '🇫🇷[www.v2nodes.com] ss-FR-1615... #8'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 167.17.64.175
+  server: 167.17.64.22
   type: ss
 - cipher: aes-256-gcm
-  name: '🇫🇷[www.v2nodes.com] ss-FR-1615... #9'
+  name: '🇫🇷[www.v2nodes.com] ss-FR-1625... #3'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 167.17.64.22
+  server: 38.109.228.162
   type: ss
 - cipher: aes-256-gcm
   name: '🇫🇷[www.v2nodes.com] ss-FR-1625... #4'
@@ -183,29 +163,27 @@ proxies:
   name: '🇫🇷[www.v2nodes.com] ss-FR-1626... #2'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 167.17.64.87
-  type: ss
-- cipher: aes-256-gcm
-  name: '🇫🇷[www.v2nodes.com] ss-FR-1626... #3'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
   server: 178.92.58.36
   type: ss
 - cipher: aes-256-gcm
-  name: '🏳[www.v2nodes.com] ss- #5'
+  name: '🏳[www.v2nodes.com] ss- #14'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 167.17.64.87
+  type: ss
+- cipher: aes-256-gcm
+  name: '🏳[www.v2nodes.com] ss- #15'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 23.162.152.22
   type: ss
+- cipher: aes-256-gcm
+  name: '🏳[www.v2nodes.com] ss- #16'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 172.99.189.142
+  type: ss
 - name: FR_speednode_0016
-  port: 23856
-  server: 51.159.225.196
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: FR_speednode_0017
-  password: None
   port: 23856
   server: 51.159.225.196
   skip-cert-verify: true
@@ -243,9 +221,15 @@ proxies:
   type: http
   udp: true
   username: 0720c874-35e8-11ef-aa88-f23c913c8d2b
-- name: 🇫🇷FR_2|2.8MB/s
+- name: 🇫🇷FR_3|1.7MB/s
   port: 9443
   server: 213.139.9.142
+  skip-cert-verify: true
+  tls: true
+  type: http
+- name: 🇫🇷FR_5|2.1MB/s
+  port: 443
+  server: 149.102.245.65
   skip-cert-verify: true
   tls: true
   type: http
@@ -259,5 +243,18 @@ proxies:
   protocol: udp
   server: 163.172.117.163
   skip-cert-verify: true
+  sni: bing.com
   type: hysteria
   up: 11
+  x-toolall-mihomo: true
+- alpn:
+  - h3
+  auth-str: github.com/Alvin9999-newpac/fanqiang
+  auth_str: github.com/Alvin9999-newpac/fanqiang
+  down: 20
+  name: 🇫🇷 法国 | FRA 2
+  port: 55668
+  server: 195.154.44.227
+  skip-cert-verify: true
+  type: hysteria
+  up: 20

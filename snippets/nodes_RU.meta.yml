@@ -1,4 +1,17 @@
 proxies:
+- alterId: 0
+  cipher: auto
+  name: 🇷🇺RU-45.129.2.237-2766
+  network: ws
+  port: 10258
+  server: 45.129.2.237
+  servername: ''
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  uuid: add194d6-192c-4ea3-a5af-eea994390831
+  ws-opts:
+    path: /
 - alpn:
   - h2
   - http/1.1
@@ -16,10 +29,3 @@ proxies:
     headers:
       Host: 5k7bjl.edge-assets.ru
     path: /api/v1/4x3hls9l/sync/
-- name: 🇷🇺[www.v2nodes.com] trojan-RU-...
-  password: ec372a36-5e22-4901-84dc-a1b1f68bcb20
-  port: 55619
-  server: 152.175.12.244
-  skip-cert-verify: true
-  sni: www.biliimg.com
-  type: trojan

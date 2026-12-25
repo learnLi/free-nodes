@@ -1,19 +1,7 @@
 proxies:
 - alterId: 0
   cipher: auto
-  name: CA 🇨🇦 | @Raydikalx | 2D895E
-  network: ws
-  port: 443
-  server: 158.51.123.34
-  servername: avgobeat.org
-  tls: true
-  type: vmess
-  uuid: ee716238-0808-4db5-a6be-145dab475114
-  ws-opts:
-    path: /linkvws
-- alterId: 0
-  cipher: auto
-  name: 'CA 🇨🇦 | @Raydikalx | 3BC288 #1'
+  name: CA 🇨🇦 | @Raydikalx | 3BC288
   network: tcp
   port: 11371
   server: 178.93.212.168
@@ -23,7 +11,35 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: 'CA 🇨🇦 | @Raydikalx | 9FB60E #1'
+  name: CA 🇨🇦 | @Raydikalx | 795581
+  network: ws
+  port: 2083
+  server: 162.159.135.234
+  servername: or3.sfacg.uk
+  tls: true
+  type: vmess
+  uuid: ac251237-576f-40c8-a543-554960c958b1
+  ws-opts:
+    headers:
+      Host: or3.sfacg.uk
+    path: /or3
+- alterId: 0
+  cipher: auto
+  name: CA 🇨🇦 | @Raydikalx | 9C03C7
+  network: ws
+  port: 80
+  server: saas.sin.fan
+  servername: cf5.634193.xyz
+  tls: false
+  type: vmess
+  uuid: 08d8a02f-115b-484b-8055-14983e4add13
+  ws-opts:
+    headers:
+      Host: cf5.634193.xyz
+    path: 08d8a02f-115b-484b-8055-14983e4add13-vm
+- alterId: 0
+  cipher: auto
+  name: CA 🇨🇦 | @Raydikalx | 9FB60E
   network: raw
   port: 11371
   server: 178.93.212.24
@@ -32,7 +48,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: 'CA 🇨🇦 | @Raydikalx | D3F0F3 #1'
+  name: CA 🇨🇦 | @Raydikalx | D3F0F3
   network: raw
   port: 1270
   server: 178.93.212.143
@@ -40,6 +56,40 @@ proxies:
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: CA 🇨🇦 | @Raydikalx | DCF207
+  network: ws
+  port: 443
+  server: 666.cf.cname.vvhan.com
+  servername: ''
+  tls: true
+  type: vmess
+  uuid: 5504eaa8-1395-402f-8e0e-75ecd762e627
+  ws-opts:
+    headers:
+      Host: server7.9966338.xyz
+    path: /sssssw
+- alterId: 0
+  cipher: auto
+  name: CA 🇨🇦 | @Raydikalx | F36A1B
+  network: httpupgrade
+  port: 80
+  server: bmi.ir.kolman.com.de
+  servername: ''
+  tls: false
+  type: vmess
+  uuid: 581cab3e-5641-46f4-b460-3dd3cd254146
+- alterId: 0
+  cipher: auto
+  name: NL 🇳🇱 | @Raydikalx | 70DCA9
+  network: tcp
+  port: 13668
+  server: 185.19.33.15
+  servername: ''
+  tls: false
+  type: vmess
+  uuid: a1c64895-9e2d-4e78-b4b1-252050b8f2db
 - alterId: 0
   cipher: auto
   name: 🇨🇦CA加拿大
@@ -250,12 +300,6 @@ proxies:
   name: '🇨🇦[www.v2nodes.com] ss-CA-1625... #10'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 178.93.212.153
-  type: ss
-- cipher: aes-256-gcm
-  name: '🇨🇦[www.v2nodes.com] ss-CA-1625... #11'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
   server: 178.93.212.72
   type: ss
 - cipher: aes-256-gcm
@@ -274,25 +318,31 @@ proxies:
   name: '🇨🇦[www.v2nodes.com] ss-CA-1625... #8'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 178.93.212.198
+  server: 178.93.212.117
   type: ss
 - cipher: aes-256-gcm
   name: '🇨🇦[www.v2nodes.com] ss-CA-1625... #9'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 178.93.212.117
+  server: 178.93.212.153
   type: ss
 - cipher: aes-256-gcm
   name: '🇨🇦[www.v2nodes.com] ss-CA-1626... #2'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
+  server: 178.93.212.63
+  type: ss
+- cipher: aes-256-gcm
+  name: '🏳[www.v2nodes.com] ss- #4'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
   server: 178.93.212.18
   type: ss
 - cipher: aes-256-gcm
-  name: '🇨🇦[www.v2nodes.com] ss-CA-1626... #3'
+  name: '🏳[www.v2nodes.com] ss- #5'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 178.93.212.63
+  server: 178.93.212.198
   type: ss
 - name: CA_speednode_0001
   port: 443
@@ -301,3 +351,15 @@ proxies:
   tls: true
   type: http
   udp: true
+- name: 🇨🇦CA_1|1.0MB/s
+  port: 443
+  server: 206.223.183.21
+  skip-cert-verify: true
+  tls: true
+  type: http
+- name: 🇨🇦CA_2|2.0MB/s
+  port: 9443
+  server: 23.169.224.34
+  skip-cert-verify: true
+  tls: true
+  type: http
