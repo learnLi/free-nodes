@@ -1,82 +1,90 @@
 {
-  "total": 1439,
+  "total": 1531,
   "egress": {
-    "ip": "3.42.157.141",
+    "ip": "20.175.60.54",
     "method": "direct",
-    "country": "United States",
-    "city": "Boardman",
-    "org": "Amazon.com, Inc."
+    "country": "Canada",
+    "city": "Quebec",
+    "org": "Microsoft Corporation"
   },
-  "tcp_applicable": 1395,
-  "tcp_ok": 1290,
-  "tcp_rate": "92.5%",
-  "tls_applicable": 594,
-  "tls_ok": 550,
-  "tls_rate": "92.6%",
-  "quic_applicable": 44,
+  "tcp_applicable": 1484,
+  "tcp_ok": 1362,
+  "tcp_rate": "91.8%",
+  "tls_applicable": 653,
+  "tls_ok": 612,
+  "tls_rate": "93.7%",
+  "quic_applicable": 47,
   "quic_ok": 0,
   "quic_rate": "0.0%",
-  "udp_skipped": 44,
+  "udp_skipped": 47,
   "refs": [
     {
       "host": "1.1.1.1",
       "port": 443,
       "ok": true,
-      "ms": 6,
+      "ms": 9,
       "err": ""
     },
     {
       "host": "8.8.8.8",
       "port": 443,
       "ok": true,
-      "ms": 13,
+      "ms": 9,
       "err": ""
     },
     {
       "host": "github.com",
       "port": 443,
       "ok": true,
-      "ms": 15,
+      "ms": 32,
       "err": ""
     }
   ],
   "by_type": {
     "anytls": {
-      "total": 5,
-      "ok": 4
+      "total": 10,
+      "ok": 10
     },
     "http": {
-      "total": 27,
-      "ok": 25
+      "total": 60,
+      "ok": 58
     },
     "hysteria": {
-      "total": 6,
+      "total": 8,
       "ok": 0
     },
+    "mieru": {
+      "total": 4,
+      "ok": 4
+    },
     "socks5": {
-      "total": 1,
-      "ok": 1
+      "total": 5,
+      "ok": 5
     },
     "ss": {
-      "total": 635,
-      "ok": 606
+      "total": 646,
+      "ok": 609
     },
     "trojan": {
-      "total": 69,
-      "ok": 60
+      "total": 66,
+      "ok": 52
     },
     "vless": {
-      "total": 93,
-      "ok": 89
+      "total": 124,
+      "ok": 121
     },
     "vmess": {
-      "total": 559,
-      "ok": 505
+      "total": 558,
+      "ok": 503
+    },
+    "wireguard": {
+      "total": 3,
+      "ok": 0
     }
   },
   "by_type_quic": {
     "hysteria2": {
-      "total": 44,
+      "total": 47,
       "ok": 0
     }
   }

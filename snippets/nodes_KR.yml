@@ -1,44 +1,21 @@
 proxies:
 - alterId: 0
   cipher: auto
-  name: KR 🇰🇷 | @Raydikalx | 6C9897
+  name: KR 🇰🇷 | @Raydikalx | 21E816
   network: ws
-  port: 20086
-  server: 183.109.131.75
-  servername: ''
-  tls: false
-  type: vmess
-  uuid: b26c4803-0bca-467c-a245-c9a80bdd72ec
-  ws-opts:
-    path: /?ed=2048@HiByeVPNN--@HiByeVPNN--@HiByeVPNN--@HiByeVPNN--@HiByeVPNN--@HiByeVPNN--@HiByeVPNN--@HiByeVPNN--@HiByeVPNN--@HiByeVPNN--@HiByeVPNN--@HiByeVPNN--@HiByeVPNN
-- alterId: 64
-  cipher: auto
-  name: KR 🇰🇷 | @Raydikalx | AF447B
-  network: ws
-  port: 30004
-  server: 104.37.215.74
+  port: 443
+  server: JBQ4dPDPuJFzj4KV.v.3dns.vip
+  skip-cert-verify: true
   tls: true
   type: vmess
-  uuid: 418048af-a293-4b99-9b0c-98ca3580dd24
-  ws-opts:
-    path: /path/191019072927
-- alterId: 0
-  cipher: auto
-  name: KR 🇰🇷 | @Raydikalx | E9BB1E
-  network: ws
-  port: 16648
-  server: afzuv.xiaoyan.io
-  servername: ''
-  tls: false
-  type: vmess
-  uuid: 904f0569-8695-466f-97cf-0de2face1b46
+  uuid: 1d84e480-8fd2-4fae-96de-e46fe36ffe86
   ws-opts:
     headers:
-      Host: f9309cc88637c26f552a1a64fb311cae.mobgslb.tbcache.com
-    path: /
+      Host: JBQ4dPDPuJFzj4KV.v.3dns.vip
+    path: /ws-vmess
 - alterId: 0
   cipher: auto
-  name: vmess-2173871770
+  name: KR 🇰🇷 | @Raydikalx | 76EBAB
   network: tcp
   port: 1270
   server: 141.164.34.105
@@ -46,13 +23,25 @@ proxies:
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇰🇷KR-152.67.218.38-3226
+  network: ws
+  port: 443
+  server: 152.67.218.38
+  servername: ''
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  uuid: b5e9480a-b7aa-40a4-f9a7-5299b5e363b4
+  ws-opts:
+    path: /
 - cipher: chacha20-ietf-poly1305
   name: '🇰🇷 韩国 | KOR #1'
   password: 7e68e32f-8015-4f37-9082-70e8b0b58043
   port: 8443
   server: 43.203.181.82
   type: ss
-  udp: true
 - cipher: chacha20-ietf-poly1305
   name: 🇰🇷[www.v2nodes.com] ss-KR-1126...
   password: '!!str 12242'

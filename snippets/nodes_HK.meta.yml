@@ -1,108 +1,75 @@
 proxies:
 - alterId: 0
   cipher: auto
-  name: HK 🇭🇰 | @Raydikalx | 1ACC52
-  network: tcp
-  port: 16308
-  server: zfd-boardv2.kunlun01dns.com
-  servername: ''
-  tls: false
-  type: vmess
-  uuid: 0802ac03-7973-39ef-a019-ba02de6c01e1
-- alterId: 0
-  cipher: auto
-  name: HK 🇭🇰 | @Raydikalx | 720FA2
-  network: tcp
-  port: 16305
-  server: zfd-boardv2.kunlun01dns.com
-  servername: ''
-  tls: false
-  type: vmess
-  uuid: 0802ac03-7973-39ef-a019-ba02de6c01e1
-- alterId: 0
-  cipher: auto
-  name: HK 🇭🇰 | @Raydikalx | 83346D
-  network: tcp
-  port: 16314
-  server: zfd-boardv2.kunlun01dns.com
-  servername: ''
-  tls: false
-  type: vmess
-  uuid: 0802ac03-7973-39ef-a019-ba02de6c01e1
-- alterId: 0
-  cipher: auto
-  name: HK 🇭🇰 | @Raydikalx | 9BA0D0
+  name: HK 🇭🇰 | @Raydikalx | 812E02
   network: ws
   port: 443
-  server: u2frxj0g13vdi0wo.v.3dns.vip
-  servername: null
+  server: 47.243.194.125
+  servername: nycqg19zkwacpm1b.v.3dns.vip
   tls: true
   type: vmess
   uuid: 88888888-8888-8888-8888-888888888888
   ws-opts:
     headers:
-      Host: U2FRxj0G13vDI0Wo.v.3dns.vip
+      Host: nycqg19zkwacpm1b.v.3dns.vip
     path: /ws-vmess
 - alterId: 0
   cipher: auto
-  name: HK 🇭🇰 | @Raydikalx | A9E951
+  name: HK 🇭🇰 | @Raydikalx | 8818D4
   network: ws
   port: 443
-  server: mtckundigepwu3up.v.3dns.vip
-  servername: null
+  server: dee2309db4944c248b6d4672c6641e25.oylfmxz.cn
+  servername: ''
   tls: true
   type: vmess
-  uuid: 88888888-8888-8888-8888-888888888888
+  uuid: d90e4077-bc7e-414d-a650-70bf1baae4d6
   ws-opts:
-    headers:
-      Host: mTCKUNDiGePwU3uP.v.3dns.vip
-    path: /ws-vmess
-- alterId: 0
+    path: /
+- alterId: 64
   cipher: auto
-  name: HK 🇭🇰 | @Raydikalx | AB08B5
+  name: 🇭🇰HK-156.225.67.81-8640
   network: ws
   port: 443
-  server: m01c7b2z26dtqgee.v.3dns.vip
-  servername: null
+  server: 156.225.67.81
+  servername: ''
+  skip-cert-verify: true
   tls: true
   type: vmess
-  uuid: 88888888-8888-8888-8888-888888888888
+  uuid: 3fd637ad-46fe-4f85-a6e8-86b00bca1122
   ws-opts:
-    headers:
-      Host: m01c7b2z26dtqgee.v.3dns.vip
-    path: /ws-vmess
+    path: /path/1689767805929
 - alterId: 0
   cipher: auto
-  name: HK 🇭🇰 | @Raydikalx | E5C65E
-  network: tcp
-  port: 16280
-  server: zfd-boardv2.kunlun01dns.com
+  name: 🇭🇰HK-18.167.121.42-5251
+  network: ws
+  port: 35781
+  server: 18.167.121.42
+  servername: ''
+  skip-cert-verify: true
   tls: false
   type: vmess
-  uuid: 0802ac03-7973-39ef-a019-ba02de6c01e1
-- alterId: 0
-  cipher: auto
-  name: HK 🇭🇰 | @Raydikalx | E68C8B
-  network: ws
-  port: 443
-  server: 2b9hwy8ocx7q74nm.v.3dns.vip
-  servername: 2b9hwy8ocx7q74nm.v.3dns.vip
-  tls: true
-  type: vmess
-  uuid: 88888888-8888-8888-8888-888888888888
+  uuid: d3978bd0-dade-4181-81de-bae3091339f1
   ws-opts:
-    path: /ws-vmess
-- name: 香港|@ripaojiedian
-  network: tcp
-  password: dd2f6b2f-2813-4670-8019-dc557bec628e
-  port: 36778
-  server: 177.2.20.83
+    path: /hk.wumaojichang.ml
+- name: '🇭🇰 香港 | HKG #1'
+  password: 0c89122e-8757-4e76-bae2-c3b47d581b53
+  port: 8443
+  server: 204.115.18.151
+  skip-cert-verify: true
+  sni: hk01.static-s3.org
+  tls: false
+  type: hysteria2
+- client-fingerprint: chrome
+  name: 🇭🇰 香港2|@ripaojiedian
+  password: f3153267-c42e-44fc-ae94-b625701af006
+  port: 35754
+  server: 177.2.20.245
   skip-cert-verify: true
   sni: www.lamer.com
-  type: trojan
+  type: anytls
   udp: true
 - client-fingerprint: chrome
-  name: 🇭🇰 香港3|@ripaojiedian
+  name: 🇭🇰HK_1|2.3MB/s
   password: 2902c46c8493
   port: 443
   server: ibsdsf.df6h451rh.xin
@@ -121,10 +88,4 @@ proxies:
   password: DdJqjGAQ8QZzgSOn4rU/KG3zsNm+SVrDE3wMWxVlHt8=
   port: 10612
   server: 47.242.116.137
-  type: ss
-- cipher: aes-256-gcm
-  name: '🏳[www.v2nodes.com] ss- #9'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 151.247.44.9
   type: ss
