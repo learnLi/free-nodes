@@ -1,19 +1,24 @@
 proxies:
 - alterId: 0
   cipher: auto
-  name: KR 🇰🇷 | @Raydikalx | 5D260D
-  network: tcp
-  port: 80
-  server: 43.155.199.22
-  tls: false
+  name: KR 🇰🇷 | @Raydikalx | 86E5FC
+  network: ws
+  port: 443
+  server: ISroIsuAGFSTPkPJ.v.3dns.vip
+  servername: ISroIsuAGFSTPkPJ.v.3dns.vip
+  tls: true
   type: vmess
-  uuid: 3722ad16-f3e1-4406-b04a-929b529d8e0d
+  uuid: a263bd66-828f-45ee-9197-ffc801ab019c
+  ws-opts:
+    headers:
+      Host: ISroIsuAGFSTPkPJ.v.3dns.vip
+    path: /ws-vmess
 - alterId: 0
   cipher: auto
-  name: KR 🇰🇷 | @Raydikalx | E9BB1E
+  name: 🇰🇷KR韩国
   network: ws
-  port: 16648
-  server: afzuv.xiaoyan.io
+  port: 16616
+  server: dp8yk.xiaoyan.io
   servername: ''
   tls: false
   type: vmess
@@ -31,14 +36,6 @@ proxies:
   uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
   ws-opts:
     path: /
-- name: 🇰🇷KR-🚀@VPNine1
-  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
-  port: 443
-  server: 52.79.200.27
-  skip-cert-verify: true
-  sni: www.bing.com
-  tls: false
-  type: hysteria2
 - client-fingerprint: random
   name: 🇰🇷 韩国|@ripaojiedian
   password: 47f74d8a-31f4-40fa-bea1-7a4643fd77ca
@@ -48,9 +45,3 @@ proxies:
   sni: www.lamer.com
   type: anytls
   udp: true
-- cipher: chacha20-ietf-poly1305
-  name: 🇰🇷[www.v2nodes.com] ss-KR-1126...
-  password: '!!str 12242'
-  port: 10099
-  server: 115.161.136.145
-  type: ss

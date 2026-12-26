@@ -1,21 +1,19 @@
 proxies:
 - alterId: 0
   cipher: auto
-  name: HK 🇭🇰 | @Raydikalx | 2CE2A8
+  name: HK 🇭🇰 | @Raydikalx | 128B4D
   network: ws
-  port: 443
-  server: location-firewire-arizona-capabilities.trycloudflare.com
-  skip-cert-verify: true
-  tls: true
+  port: 54809
+  server: 8.210.140.23
+  servername: ''
+  tls: false
   type: vmess
-  uuid: 2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea
+  uuid: fde73daf-cc67-42f3-9935-35b132b01abd
   ws-opts:
-    headers:
-      Host: location-firewire-arizona-capabilities.trycloudflare.com
-    path: /2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea-vm
+    path: /arki?ed=2048
 - alterId: 0
   cipher: auto
-  name: 'HK 🇭🇰 | @Raydikalx | 2DD3FF #1'
+  name: HK 🇭🇰 | @Raydikalx | 2DD3FF
   network: ws
   port: 443
   server: 47.243.80.106
@@ -44,37 +42,57 @@ proxies:
     path: /ws-vmess
 - alterId: 0
   cipher: auto
-  name: HK 🇭🇰 | @Raydikalx | C37023
+  name: HK 🇭🇰 | @Raydikalx | 8FE905
+  network: tcp
+  port: 16298
+  server: zfd-boardv2.kunlun01dns.com
+  tls: false
+  type: vmess
+  uuid: 0802ac03-7973-39ef-a019-ba02de6c01e1
+- alterId: 0
+  cipher: auto
+  name: HK 🇭🇰 | @Raydikalx | 9E7195
   network: ws
   port: 443
-  server: euu1yalfmcqvljex.v.3dns.vip
-  servername: euu1yalfmcqvljex.v.3dns.vip
+  server: 2b9hwy8ocx7q74nm.v.3dns.vip
+  servername: null
   tls: true
   type: vmess
-  uuid: d237ab38-1974-4b36-94a3-0665ce8587b9
+  uuid: 88888888-8888-8888-8888-888888888888
   ws-opts:
     path: /ws-vmess
 - alterId: 0
   cipher: auto
-  name: HK 🇭🇰 | @Raydikalx | F5E9FC
+  name: HK 🇭🇰 | @Raydikalx | A40F38
   network: tcp
-  port: 1270
-  server: 151.247.44.8
+  port: 16284
+  server: zfd-boardv2.kunlun01dns.com
   servername: ''
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇭🇰HK-47.242.69.124-1619
-  network: http
-  port: 54620
-  server: 47.242.69.124
-  servername: ''
-  skip-cert-verify: true
   tls: false
   type: vmess
-  uuid: 7c3008e5-9665-4319-a2b9-ac7370665f1a
+  uuid: 0802ac03-7973-39ef-a019-ba02de6c01e1
+- alterId: 0
+  cipher: auto
+  name: HK 🇭🇰 | @Raydikalx | F1EA52
+  network: tcp
+  port: 6004
+  server: gtm-sg-cc54q7d1q01.365cloud0285.com
+  tls: false
+  type: vmess
+  uuid: a030842a-d29a-4ea9-a776-14fc4b9e102d
+- cipher: chacha20-ietf-poly1305
+  name: 🇭🇰HK_2|4.4MB/s
+  password: aqfNMqGyxRTHwXOy
+  port: 26899
+  server: e.node001.download
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: '🇭🇰[www.v2nodes.com] ss-HK-1625... #2'
+  password: DdJqjGAQ8QZzgSOn4rU/KG3zsNm+SVrDE3wMWxVlHt8=
+  port: 10612
+  server: 47.242.116.137
+  type: ss
 - cipher: aes-256-gcm
   name: '🇭🇰[www.v2nodes.com] ss-HK-1625... #3'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -86,10 +104,4 @@ proxies:
   password: woHsND8gRnonokyrw9G0NjfOvmd5IWpsEZZWKfHY2jM
   port: 3443
   server: 38.207.142.92
-  type: ss
-- cipher: aes-256-gcm
-  name: '🇭🇰[www.v2nodes.com] ss-HK-1625... #5'
-  password: DdJqjGAQ8QZzgSOn4rU/KG3zsNm+SVrDE3wMWxVlHt8=
-  port: 10612
-  server: 47.242.116.137
   type: ss

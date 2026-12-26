@@ -1,19 +1,24 @@
 proxies:
 - alterId: 0
   cipher: auto
-  name: KR 🇰🇷 | @Raydikalx | 5D260D
-  network: tcp
-  port: 80
-  server: 43.155.199.22
-  tls: false
+  name: KR 🇰🇷 | @Raydikalx | 86E5FC
+  network: ws
+  port: 443
+  server: ISroIsuAGFSTPkPJ.v.3dns.vip
+  servername: ISroIsuAGFSTPkPJ.v.3dns.vip
+  tls: true
   type: vmess
-  uuid: 3722ad16-f3e1-4406-b04a-929b529d8e0d
+  uuid: a263bd66-828f-45ee-9197-ffc801ab019c
+  ws-opts:
+    headers:
+      Host: ISroIsuAGFSTPkPJ.v.3dns.vip
+    path: /ws-vmess
 - alterId: 0
   cipher: auto
-  name: KR 🇰🇷 | @Raydikalx | E9BB1E
+  name: 🇰🇷KR韩国
   network: ws
-  port: 16648
-  server: afzuv.xiaoyan.io
+  port: 16616
+  server: dp8yk.xiaoyan.io
   servername: ''
   tls: false
   type: vmess
@@ -22,9 +27,3 @@ proxies:
     headers:
       Host: f9309cc88637c26f552a1a64fb311cae.mobgslb.tbcache.com
     path: /
-- cipher: chacha20-ietf-poly1305
-  name: 🇰🇷[www.v2nodes.com] ss-KR-1126...
-  password: '!!str 12242'
-  port: 10099
-  server: 115.161.136.145
-  type: ss

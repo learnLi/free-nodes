@@ -1,14 +1,18 @@
 proxies:
 - alterId: 0
   cipher: auto
-  name: 🇷🇺RU-45.129.2.237-2766
-  network: ws
-  port: 10258
-  server: 45.129.2.237
+  name: RU 🇷🇺 | @Raydikalx | 9B9CD3
+  network: tcp
+  port: 11556
+  server: 158.160.211.200
   servername: ''
-  skip-cert-verify: true
-  tls: false
+  tls: true
   type: vmess
-  uuid: add194d6-192c-4ea3-a5af-eea994390831
-  ws-opts:
-    path: /
+  uuid: e2733dbc-1bc6-4835-b90a-447806f9efcd
+- cipher: chacha20-ietf-poly1305
+  name: 🇷🇺RU_1|1.4MB/s
+  password: wVLeGJNfDXwqQflLCSryq2
+  port: 41697
+  server: 31.77.143.194
+  type: ss
+  udp: true

@@ -1,14 +1,16 @@
 proxies:
 - alterId: 0
   cipher: auto
-  name: FR 🇫🇷 | @Raydikalx | 0D0265
-  network: tcp
-  port: 1270
-  server: 46.105.222.156
-  servername: xmfhlpy.com
-  tls: true
+  name: FR 🇫🇷 | @Raydikalx | 058A0B
+  network: ws
+  port: 80
+  server: google.whatsapp.snapp.torob.basalam.fortresshost.ir.
+  servername: null
+  tls: false
   type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  uuid: 479526cd-5011-43cf-a788-504da95e07c2
+  ws-opts:
+    path: /
 - alterId: 0
   cipher: auto
   name: FR 🇫🇷 | @Raydikalx | 1C47D3
@@ -30,26 +32,24 @@ proxies:
   uuid: dcbb251a-90f2-454d-bf54-fc5efa789dbd
   ws-opts:
     path: /bp-vmess
-- alterId: 0
-  cipher: auto
-  name: FR 🇫🇷 | @Raydikalx | EA2344
-  network: tcp
-  port: 1270
-  server: 79.137.99.183
-  servername: xmfhlpy.com
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: chrome
+  name: '🇫🇷 法国 | FRA #1'
+  network: xhttp
+  port: 443
+  server: 193.148.253.228
+  servername: mama7a.baklajann.ru
   tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: FR 🇫🇷 | @Raydikalx | FC3EC2
-  network: tcp
-  port: 2053
-  server: fr.connfull.org
-  servername: ''
-  tls: true
-  type: vmess
-  uuid: 500e29aa-c40b-43e1-905c-e6e7ac4a5b83
+  type: vless
+  udp: true
+  uuid: bfa64ad8-5318-405f-a715-06d5b3479681
+  xhttp-opts:
+    host: mama7a.baklajann.ru
+    mode: auto
+    path: /
+    sc-max-each-post-bytes: 524288
 - name: '🇫🇷[www.v2nodes.com] vless-FR-1... #2'
   network: ws
   port: 80
@@ -85,14 +85,14 @@ proxies:
 - name: 🇫🇷FR法國丨yoyapai.com\r
   password: humanity
   port: 443
-  server: 104.18.152.50
+  server: 104.18.152.77
   skip-cert-verify: true
   sni: www.ignitelimit.com
   type: trojan
 - name: '🇫🇷FR法國丨yoyapai.com\r #1'
   password: humanity
   port: 443
-  server: 104.18.152.77
+  server: 104.18.152.50
   skip-cert-verify: true
   sni: www.ignitelimit.com
   type: trojan
@@ -103,9 +103,23 @@ proxies:
   skip-cert-verify: true
   sni: www.ignitelimit.com
   type: trojan
+- name: '🇫🇷FR法國丨yoyapai.com\r #3'
+  password: humanity
+  port: 443
+  server: www.speedtest.org
+  skip-cert-verify: true
+  sni: www.ignitelimit.com
+  type: trojan
+- name: '🇫🇷[www.v2nodes.com] trojan-FR-... #1'
+  password: ca51d8ac-3ad4-4266-b038-bfc478c068d5
+  port: 55619
+  server: 152.175.12.244
+  skip-cert-verify: true
+  sni: www.biliimg.com
+  type: trojan
 - alpn:
   - http/1.1
-  name: '🇫🇷[www.v2nodes.com] trojan-FR-... #3'
+  name: '🇫🇷[www.v2nodes.com] trojan-FR-... #4'
   network: ws
   password: 790c6741-ea40-4af2-99e5-8eaf193d8acc
   port: 2053
@@ -118,13 +132,13 @@ proxies:
       Host: wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id
     path: /tr/xgIpW572ghv1vWk0aW9?ed=2560
 - cipher: aes-256-gcm
-  name: '🇫🇷[www.v2nodes.com] ss-FR-1615... #5'
+  name: '🇫🇷[www.v2nodes.com] ss-FR-1615... #4'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 38.109.228.110
   type: ss
 - cipher: aes-256-gcm
-  name: '🇫🇷[www.v2nodes.com] ss-FR-1615... #6'
+  name: '🇫🇷[www.v2nodes.com] ss-FR-1615... #5'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 167.17.64.27
@@ -165,24 +179,6 @@ proxies:
   port: 19999
   server: 178.92.58.36
   type: ss
-- cipher: aes-256-gcm
-  name: '🏳[www.v2nodes.com] ss- #14'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 167.17.64.87
-  type: ss
-- cipher: aes-256-gcm
-  name: '🏳[www.v2nodes.com] ss- #15'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 23.162.152.22
-  type: ss
-- cipher: aes-256-gcm
-  name: '🏳[www.v2nodes.com] ss- #16'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 172.99.189.142
-  type: ss
 - name: FR_speednode_0016
   port: 23856
   server: 51.159.225.196
@@ -190,15 +186,14 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: FR_speednode_0018
-  password: 'null'
+- name: FR_speednode_0017
+  password: None
   port: 23856
   server: 51.159.225.196
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-  username: 'null'
 - name: FR_speednode_0019
   port: 19362
   server: 51.159.225.197
@@ -221,15 +216,9 @@ proxies:
   type: http
   udp: true
   username: 0720c874-35e8-11ef-aa88-f23c913c8d2b
-- name: 🇫🇷FR_3|1.7MB/s
+- name: 🇫🇷FR_1|3.3MB/s
   port: 9443
   server: 213.139.9.142
-  skip-cert-verify: true
-  tls: true
-  type: http
-- name: 🇫🇷FR_5|2.1MB/s
-  port: 443
-  server: 149.102.245.65
   skip-cert-verify: true
   tls: true
   type: http
@@ -238,7 +227,7 @@ proxies:
   auth-str: dongtaiwang.com
   auth_str: dongtaiwang.com
   down: 55
-  name: 🇫🇷 法国 | FRA
+  name: 🇫🇷 法国 | FRA 2
   port: 36699
   protocol: udp
   server: 163.172.117.163
@@ -252,7 +241,7 @@ proxies:
   auth-str: github.com/Alvin9999-newpac/fanqiang
   auth_str: github.com/Alvin9999-newpac/fanqiang
   down: 20
-  name: 🇫🇷 法国 | FRA 2
+  name: 🇫🇷 法国 | FRA 3
   port: 55668
   server: 195.154.44.227
   skip-cert-verify: true
