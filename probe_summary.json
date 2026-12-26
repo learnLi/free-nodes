@@ -1,78 +1,86 @@
 {
-  "total": 1337,
+  "total": 1572,
   "egress": {
-    "ip": "20.163.39.246",
+    "ip": "172.179.12.132",
     "method": "direct",
     "country": "United States",
-    "city": "Phoenix",
+    "city": "Quincy",
     "org": "Microsoft Corporation"
   },
-  "tcp_applicable": 1292,
-  "tcp_ok": 1287,
-  "tcp_rate": "99.6%",
-  "tls_applicable": 681,
-  "tls_ok": 664,
-  "tls_rate": "97.5%",
-  "quic_applicable": 45,
+  "tcp_applicable": 1528,
+  "tcp_ok": 1418,
+  "tcp_rate": "92.8%",
+  "tls_applicable": 773,
+  "tls_ok": 738,
+  "tls_rate": "95.5%",
+  "quic_applicable": 44,
   "quic_ok": 0,
   "quic_rate": "0.0%",
-  "udp_skipped": 45,
+  "udp_skipped": 44,
   "refs": [
     {
       "host": "1.1.1.1",
       "port": 443,
       "ok": true,
-      "ms": 10,
+      "ms": 14,
       "err": ""
     },
     {
       "host": "8.8.8.8",
       "port": 443,
       "ok": true,
-      "ms": 4,
+      "ms": 14,
       "err": ""
     },
     {
       "host": "github.com",
       "port": 443,
       "ok": true,
-      "ms": 62,
+      "ms": 12,
       "err": ""
     }
   ],
   "by_type": {
+    "anytls": {
+      "total": 6,
+      "ok": 0
+    },
     "http": {
-      "total": 196,
-      "ok": 196
+      "total": 206,
+      "ok": 206
     },
     "hysteria": {
-      "total": 3,
+      "total": 14,
       "ok": 0
     },
     "socks5": {
-      "total": 1,
-      "ok": 1
+      "total": 8,
+      "ok": 8
     },
     "ss": {
-      "total": 540,
-      "ok": 539
+      "total": 593,
+      "ok": 550
     },
     "trojan": {
-      "total": 39,
-      "ok": 39
+      "total": 65,
+      "ok": 51
     },
     "vless": {
-      "total": 84,
-      "ok": 83
+      "total": 103,
+      "ok": 99
     },
     "vmess": {
-      "total": 429,
-      "ok": 429
+      "total": 530,
+      "ok": 504
+    },
+    "wireguard": {
+      "total": 3,
+      "ok": 0
     }
   },
   "by_type_quic": {
     "hysteria2": {
-      "total": 45,
+      "total": 44,
       "ok": 0
     }
   }
