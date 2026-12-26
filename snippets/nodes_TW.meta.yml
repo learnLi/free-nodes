@@ -1,18 +1,27 @@
 proxies:
 - alterId: 0
   cipher: auto
-  name: TW 🇹🇼 | @Raydikalx | 21FA39
-  network: ws
-  port: 53110
-  server: az-1.linkaa.xyz
-  servername: null
+  name: TW 🇹🇼 | @Raydikalx | 1D48F9
+  network: none
+  port: 31172
+  server: 202.153.4.171
   tls: false
   type: vmess
-  uuid: 6E571484-4166-4699-8F58-B34A1823691F
+  uuid: 2bb735a0-b26e-4628-9f1a-23a6661b1275
+- alterId: 0
+  cipher: auto
+  name: TW 🇹🇼 | @Raydikalx | DEB5C0
+  network: ws
+  port: 443
+  server: terutrrj.ghmkdty.top
+  servername: terutrrj.ghmkdty.top
+  tls: true
+  type: vmess
+  uuid: 42a7cb20-e771-442c-b04e-70bb079d780e
   ws-opts:
     headers:
-      Host: az-1.linkaa.xyz
-    path: /game/resources
+      Host: terutrrj.ghmkdty.top
+    path: /
 - name: TW TROJAN-29 | free-nodes
   network: ws
   password: 2c366360-0333-4738-9423-6d5b378e3594
@@ -57,12 +66,15 @@ proxies:
   sni: px.ads.linkedin.com
   type: anytls
   udp: true
-- name: 🇹🇼TW_1|1.6MB/s
-  password: exaxgqkKkd0TAMrCxeonWg==
-  port: 1443
-  server: twmoon1-cdn-route.couldflare-cdn.com
-  skip-cert-verify: false
-  sni: twmoon1-cdn-route.couldflare-cdn.com
-  tls: true
-  type: http
-  username: mrwdfNTD8M79LCukCieldrqZWqs=
+- cipher: aes-256-gcm
+  name: shadowsocks-2169787297
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 136.176.200.9
+  type: ss
+- cipher: aes-256-gcm
+  name: shadowsocks-2174909785
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 136.176.200.18
+  type: ss

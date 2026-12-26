@@ -1,14 +1,32 @@
 proxies:
 - alterId: 0
   cipher: auto
-  name: RU 🇷🇺 | @Raydikalx | 9B9CD3
-  network: tcp
-  port: 11556
-  server: 158.160.211.200
-  servername: ''
+  name: RU 🇷🇺 | @Raydikalx | 5A2815
+  network: ws
+  port: 443
+  server: renderer-stream-2-114.mirra.now
+  skip-cert-verify: true
   tls: true
   type: vmess
-  uuid: e2733dbc-1bc6-4835-b90a-447806f9efcd
+  uuid: 8ffa41d4-e6b5-4af5-a8a9-69e26bec75f5
+  ws-opts:
+    headers:
+      Host: renderer-stream-2-114.mirra.now
+    path: /api/v1/gpu-stream/socket
+- alterId: 0
+  cipher: auto
+  name: 'RU 🇷🇺 | @Raydikalx | B26166 #1'
+  network: ws
+  port: 443
+  server: 37.220.161.247
+  servername: renderer-stream-2-129.mirra.now
+  tls: true
+  type: vmess
+  uuid: 27653b37-603c-4c90-b1f5-25c4d23f8932
+  ws-opts:
+    headers:
+      Host: renderer-stream-2-129.mirra.now
+    path: /api/v1/gpu-stream/socket
 - alpn:
   - h2
   - http/1.1
@@ -27,7 +45,7 @@ proxies:
       Host: 5k7bjl.edge-assets.ru
     path: /api/v1/4x3hls9l/sync/
 - cipher: chacha20-ietf-poly1305
-  name: 🇷🇺RU_1|1.4MB/s
+  name: '🇷🇺 俄罗斯 | RUS #1'
   password: wVLeGJNfDXwqQflLCSryq2
   port: 41697
   server: 31.77.143.194

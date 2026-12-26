@@ -1,29 +1,22 @@
 proxies:
-- alterId: 0
+- alterId: 64
   cipher: auto
-  name: KR 🇰🇷 | @Raydikalx | 86E5FC
+  name: 'KR 🇰🇷 | @Raydikalx | 9F13DD #1'
   network: ws
-  port: 443
-  server: ISroIsuAGFSTPkPJ.v.3dns.vip
-  servername: ISroIsuAGFSTPkPJ.v.3dns.vip
+  port: 30002
+  server: 107.148.70.79
+  servername: www.91397592.xyz
   tls: true
   type: vmess
-  uuid: a263bd66-828f-45ee-9197-ffc801ab019c
+  uuid: 418048af-a293-4b99-9b0c-98ca3580dd24
   ws-opts:
     headers:
-      Host: ISroIsuAGFSTPkPJ.v.3dns.vip
-    path: /ws-vmess
-- alterId: 0
-  cipher: auto
-  name: 🇰🇷KR韩国
-  network: ws
-  port: 16616
-  server: dp8yk.xiaoyan.io
-  servername: ''
-  tls: false
-  type: vmess
-  uuid: 904f0569-8695-466f-97cf-0de2face1b46
-  ws-opts:
-    headers:
-      Host: f9309cc88637c26f552a1a64fb311cae.mobgslb.tbcache.com
-    path: /
+      Host: www.91397592.xyz
+    path: /path/351212081517
+- cipher: chacha20-ietf-poly1305
+  name: '🇰🇷 韩国 | KOR #3'
+  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  port: 8443
+  server: 3.35.55.153
+  type: ss
+  udp: true
