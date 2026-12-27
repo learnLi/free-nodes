@@ -1,82 +1,86 @@
 {
-  "total": 1587,
+  "total": 1436,
   "egress": {
-    "ip": "135.233.118.88",
+    "ip": "20.169.65.17",
     "method": "direct",
     "country": "United States",
-    "city": "Des Moines",
+    "city": "Phoenix",
     "org": "Microsoft Corporation"
   },
-  "tcp_applicable": 1545,
-  "tcp_ok": 1424,
-  "tcp_rate": "92.2%",
-  "tls_applicable": 761,
-  "tls_ok": 741,
-  "tls_rate": "97.4%",
-  "quic_applicable": 42,
+  "tcp_applicable": 1391,
+  "tcp_ok": 1349,
+  "tcp_rate": "97.0%",
+  "tls_applicable": 706,
+  "tls_ok": 697,
+  "tls_rate": "98.7%",
+  "quic_applicable": 45,
   "quic_ok": 0,
   "quic_rate": "0.0%",
-  "udp_skipped": 42,
+  "udp_skipped": 45,
   "refs": [
     {
       "host": "1.1.1.1",
       "port": 443,
       "ok": true,
-      "ms": 8,
+      "ms": 9,
       "err": ""
     },
     {
       "host": "8.8.8.8",
       "port": 443,
       "ok": true,
-      "ms": 19,
+      "ms": 3,
       "err": ""
     },
     {
       "host": "github.com",
       "port": 443,
       "ok": true,
-      "ms": 7,
+      "ms": 56,
       "err": ""
     }
   ],
   "by_type": {
     "anytls": {
-      "total": 7,
-      "ok": 1
+      "total": 6,
+      "ok": 0
     },
     "http": {
-      "total": 198,
-      "ok": 197
+      "total": 207,
+      "ok": 207
     },
     "hysteria": {
-      "total": 5,
+      "total": 17,
       "ok": 0
     },
     "socks5": {
-      "total": 1,
-      "ok": 1
+      "total": 4,
+      "ok": 4
     },
     "ss": {
-      "total": 654,
-      "ok": 585
+      "total": 588,
+      "ok": 584
     },
     "trojan": {
-      "total": 44,
-      "ok": 33
+      "total": 31,
+      "ok": 29
     },
     "vless": {
-      "total": 117,
-      "ok": 112
+      "total": 88,
+      "ok": 84
     },
     "vmess": {
-      "total": 519,
-      "ok": 495
+      "total": 443,
+      "ok": 441
+    },
+    "wireguard": {
+      "total": 7,
+      "ok": 0
     }
   },
   "by_type_quic": {
     "hysteria2": {
-      "total": 42,
+      "total": 45,
       "ok": 0
     }
   }
