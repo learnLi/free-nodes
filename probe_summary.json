@@ -1,56 +1,56 @@
 {
-  "total": 1579,
+  "total": 1587,
   "egress": {
-    "ip": "3.42.157.125",
+    "ip": "135.233.118.88",
     "method": "direct",
     "country": "United States",
-    "city": "Boardman",
-    "org": "Amazon.com, Inc."
+    "city": "Des Moines",
+    "org": "Microsoft Corporation"
   },
-  "tcp_applicable": 1536,
-  "tcp_ok": 1415,
-  "tcp_rate": "92.1%",
-  "tls_applicable": 748,
-  "tls_ok": 707,
-  "tls_rate": "94.5%",
-  "quic_applicable": 43,
+  "tcp_applicable": 1545,
+  "tcp_ok": 1424,
+  "tcp_rate": "92.2%",
+  "tls_applicable": 761,
+  "tls_ok": 741,
+  "tls_rate": "97.4%",
+  "quic_applicable": 42,
   "quic_ok": 0,
   "quic_rate": "0.0%",
-  "udp_skipped": 43,
+  "udp_skipped": 42,
   "refs": [
     {
       "host": "1.1.1.1",
-      "port": 443,
-      "ok": true,
-      "ms": 7,
-      "err": ""
-    },
-    {
-      "host": "8.8.8.8",
       "port": 443,
       "ok": true,
       "ms": 8,
       "err": ""
     },
     {
+      "host": "8.8.8.8",
+      "port": 443,
+      "ok": true,
+      "ms": 19,
+      "err": ""
+    },
+    {
       "host": "github.com",
       "port": 443,
       "ok": true,
-      "ms": 17,
+      "ms": 7,
       "err": ""
     }
   ],
   "by_type": {
     "anytls": {
-      "total": 6,
-      "ok": 0
+      "total": 7,
+      "ok": 1
     },
     "http": {
-      "total": 202,
-      "ok": 202
+      "total": 198,
+      "ok": 197
     },
     "hysteria": {
-      "total": 6,
+      "total": 5,
       "ok": 0
     },
     "socks5": {
@@ -58,29 +58,25 @@
       "ok": 1
     },
     "ss": {
-      "total": 645,
-      "ok": 586
+      "total": 654,
+      "ok": 585
     },
     "trojan": {
-      "total": 25,
-      "ok": 18
+      "total": 44,
+      "ok": 33
     },
     "vless": {
-      "total": 115,
-      "ok": 109
+      "total": 117,
+      "ok": 112
     },
     "vmess": {
-      "total": 535,
-      "ok": 499
-    },
-    "wireguard": {
-      "total": 1,
-      "ok": 0
+      "total": 519,
+      "ok": 495
     }
   },
   "by_type_quic": {
     "hysteria2": {
-      "total": 43,
+      "total": 42,
       "ok": 0
     }
   }
