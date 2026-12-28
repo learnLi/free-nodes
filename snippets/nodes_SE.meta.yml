@@ -1,32 +1,12 @@
 proxies:
-- alterId: 0
-  cipher: auto
-  name: SE 🇸🇪 | @Raydikalx | 28B28E
-  network: tcp
-  port: 11371
-  server: 151.247.88.69
+- client-fingerprint: chrome
+  name: '🇸🇪 瑞典 | SWE #1'
+  port: 443
+  server: 6d0d3ct.se5.h1clayd.shop
+  servername: 6d0d3ct.se5.h1clayd.shop
   tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: SE 🇸🇪 | @Raydikalx | 6518A4
-  network: tcp
-  port: 1270
-  server: 151.247.88.62
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: SE 🇸🇪 | @Raydikalx | DC5298
-  network: tcp
-  port: 11371
-  server: 151.247.88.6
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  type: vless
+  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
 - client-fingerprint: chrome
   name: '🇸🇪 瑞典 | SWE #2'
   port: 443
@@ -46,23 +26,17 @@ proxies:
   tls: true
   type: vless
   uuid: b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b
-- down: ''
-  fingerprint: ''
-  name: 🇸🇪SE_1|2.9MB/s
-  obfs: salamander
-  obfs-password: 6fVTIiYlXO9n11yNt-VhOa6lRTcIoplD
-  password: 2d2548a46099c0f2c968954c4c0a8fea7705068ef989160005c6cc47d295de07
-  port: 31443
-  server: 172.232.149.212
-  skip-cert-verify: true
-  sni: api.push.apple.com
-  type: hysteria2
-  up: ''
 - cipher: aes-256-gcm
   name: '🇸🇪[www.v2nodes.com] ss-SE-1615... #1'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 138.199.55.243
+  type: ss
+- cipher: aes-256-gcm
+  name: '🇸🇪[www.v2nodes.com] ss-SE-1625... #1'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 45.159.13.9
   type: ss
 - cipher: aes-256-gcm
   name: '🇸🇪[www.v2nodes.com] ss-SE-1626... #3'
@@ -74,13 +48,13 @@ proxies:
   name: '🇸🇪[www.v2nodes.com] ss-SE-1626... #4'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 151.247.88.63
+  server: 151.247.88.27
   type: ss
 - cipher: aes-256-gcm
-  name: '🇸🇪[www.v2nodes.com] ss-SE-1626... #5'
+  name: '🏳[www.v2nodes.com] ss- #21'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 151.247.88.27
+  server: 151.247.88.63
   type: ss
 - name: SE_speednode_0124
   port: 8443

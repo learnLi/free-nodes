@@ -1,4 +1,27 @@
 proxies:
+- alterId: 0
+  cipher: auto
+  name: 'TW 🇹🇼 | @Raydikalx | 595414 #1'
+  network: raw
+  port: 1270
+  server: 136.176.200.17
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇹🇼TW-165.154.226.45-3417
+  network: ws
+  port: 80
+  server: 165.154.226.45
+  servername: ''
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  uuid: fa0702f4-8ec9-48e5-9b53-a0afb7c3717e
+  ws-opts:
+    path: /
 - name: TW TROJAN-29 | free-nodes
   network: ws
   password: 2c366360-0333-4738-9423-6d5b378e3594
@@ -9,23 +32,9 @@ proxies:
   ws-opts:
     path: '%2Fimages'
 - name: 台湾1|@ripaojiedian
-  network: tcp
   password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
   port: 443
   server: zhilegelian444.bpca2026.top
   skip-cert-verify: true
   sni: zhilegelian444.bpca2026.top
   type: trojan
-  udp: true
-- cipher: aes-256-gcm
-  name: shadowsocks-2174909785
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 136.176.200.18
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇹🇼TW-136.176.200.9-3774
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 136.176.200.9
-  type: ss
