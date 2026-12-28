@@ -1,21 +1,40 @@
 proxies:
+- alterId: 0
+  cipher: auto
+  name: EE 🇪🇪 | @Raydikalx | 1F3954
+  network: tcp
+  port: 11371
+  server: 158.173.197.15
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: EE 🇪🇪 | @Raydikalx | 733C1C
+  network: tcp
+  port: 1270
+  server: 158.173.197.8
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- client-fingerprint: firefox
+  name: '🇪🇪 爱沙尼亚 | EST #1'
+  port: 8443
+  server: 132.243.65.76
+  servername: ee2.relaysurf.icu
+  tls: true
+  type: vless
+  uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
 - alpn:
   - h2
   - http/1.1
   client-fingerprint: chrome
-  name: '🇪🇪 爱沙尼亚 | EST #1'
+  name: 🇪🇪EE_1|1.0MB/s
+  network: xhttp
   port: 8443
   server: 132.243.65.220
   servername: ee3.relayhub.icu
-  tls: true
-  type: vless
-  uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
-- client-fingerprint: firefox
-  name: '🇪🇪 爱沙尼亚 | EST #3'
-  network: xhttp
-  port: 8443
-  server: 132.243.65.76
-  servername: ee2.relaysurf.icu
   tls: true
   type: vless
   udp: true

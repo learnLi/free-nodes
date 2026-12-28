@@ -1,86 +1,86 @@
 {
-  "total": 1436,
+  "total": 1552,
   "egress": {
-    "ip": "20.169.65.17",
+    "ip": "20.98.23.163",
     "method": "direct",
     "country": "United States",
-    "city": "Phoenix",
+    "city": "Chicago",
     "org": "Microsoft Corporation"
   },
-  "tcp_applicable": 1391,
-  "tcp_ok": 1349,
-  "tcp_rate": "97.0%",
-  "tls_applicable": 706,
-  "tls_ok": 697,
-  "tls_rate": "98.7%",
-  "quic_applicable": 45,
+  "tcp_applicable": 1504,
+  "tcp_ok": 1428,
+  "tcp_rate": "94.9%",
+  "tls_applicable": 828,
+  "tls_ok": 802,
+  "tls_rate": "96.9%",
+  "quic_applicable": 48,
   "quic_ok": 0,
   "quic_rate": "0.0%",
-  "udp_skipped": 45,
+  "udp_skipped": 48,
   "refs": [
     {
       "host": "1.1.1.1",
       "port": 443,
       "ok": true,
-      "ms": 9,
+      "ms": 4,
       "err": ""
     },
     {
       "host": "8.8.8.8",
       "port": 443,
       "ok": true,
-      "ms": 3,
+      "ms": 2,
       "err": ""
     },
     {
       "host": "github.com",
       "port": 443,
       "ok": true,
-      "ms": 56,
+      "ms": 22,
       "err": ""
     }
   ],
   "by_type": {
     "anytls": {
-      "total": 6,
-      "ok": 0
+      "total": 15,
+      "ok": 9
     },
     "http": {
-      "total": 207,
-      "ok": 207
+      "total": 206,
+      "ok": 206
     },
     "hysteria": {
-      "total": 17,
+      "total": 9,
       "ok": 0
     },
     "socks5": {
-      "total": 4,
-      "ok": 4
+      "total": 3,
+      "ok": 3
     },
     "ss": {
-      "total": 588,
-      "ok": 584
+      "total": 541,
+      "ok": 522
     },
     "trojan": {
-      "total": 31,
-      "ok": 29
+      "total": 45,
+      "ok": 36
     },
     "vless": {
-      "total": 88,
-      "ok": 84
+      "total": 154,
+      "ok": 148
     },
     "vmess": {
-      "total": 443,
-      "ok": 441
+      "total": 527,
+      "ok": 504
     },
     "wireguard": {
-      "total": 7,
+      "total": 4,
       "ok": 0
     }
   },
   "by_type_quic": {
     "hysteria2": {
-      "total": 45,
+      "total": 48,
       "ok": 0
     }
   }

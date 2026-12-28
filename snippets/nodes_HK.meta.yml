@@ -1,6 +1,28 @@
 proxies:
 - alterId: 0
   cipher: auto
+  name: HK 🇭🇰 | @Raydikalx | 41D581
+  network: ws
+  port: 36968
+  server: 47.83.18.10
+  servername: ''
+  tls: false
+  type: vmess
+  uuid: 176bf1dd-647f-4c09-892e-5f9223dc8617
+  ws-opts:
+    path: /arki?ed=2048
+- alterId: 0
+  cipher: auto
+  name: vmess-2168967990
+  network: tcp
+  port: 11371
+  server: 151.247.44.6
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
   name: 🇭🇰 香港 | HKG 2
   network: tcp
   port: 1270
@@ -10,9 +32,49 @@ proxies:
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- client-fingerprint: random
+- alterId: 0
+  cipher: auto
+  name: 🇭🇰HK-18.167.121.42-3348
+  network: ws
+  port: 35781
+  server: 18.167.121.42
+  servername: ''
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  uuid: d3978bd0-dade-4181-81de-bae3091339f1
+  ws-opts:
+    path: /hk.wumaojichang.ml
+- alterId: 0
+  cipher: auto
+  name: 🇭🇰HK-47.243.187.171-0817
+  network: http
+  port: 60808
+  server: 47.243.187.171
+  servername: ''
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  uuid: 99c3c1c3-c27c-49a0-9c2c-7c77c3d92bf6
+- client-fingerprint: chrome
+  name: '🇭🇰 香港 | HKG #1'
+  port: 21003
+  server: 103.238.227.211
+  servername: www.cloudflare.com
+  tls: true
+  type: vless
+  uuid: 52d2187c-34e1-40fd-a6f5-0a74ff7d3e9a
+- client-fingerprint: chrome
+  name: '🇭🇰 香港 | HKG #2'
+  port: 21004
+  server: 103.238.227.211
+  servername: www.cloudflare.com
+  tls: true
+  type: vless
+  uuid: 52d2187c-34e1-40fd-a6f5-0a74ff7d3e9a
+- client-fingerprint: chrome
   name: '🇭🇰 香港 | HKG #3'
-  port: 21002
+  port: 21001
   server: 103.238.227.211
   servername: www.cloudflare.com
   tls: true
@@ -48,3 +110,14 @@ proxies:
   port: 19999
   server: 151.247.44.9
   type: ss
+- name: 🇭🇰HK_2|5.0MB/s
+  port: 8080
+  server: 34.96.238.40
+  skip-cert-verify: true
+  type: http
+- name: 🇭🇰HK_1|2.1MB/s
+  password: pLBgZ2mOWDopvTI6CUWu5ZkI
+  port: 31003
+  server: 2.26.204.46
+  type: socks5
+  username: socks
