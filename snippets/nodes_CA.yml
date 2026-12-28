@@ -1,7 +1,7 @@
 proxies:
 - alterId: 0
   cipher: auto
-  name: 'CA 🇨🇦 | @Raydikalx | 042562 #1'
+  name: CA 🇨🇦 | @Raydikalx | 042562
   network: tcp
   port: 1270
   server: 178.93.212.206
@@ -10,7 +10,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: 'CA 🇨🇦 | @Raydikalx | 20FAC2 #1'
+  name: CA 🇨🇦 | @Raydikalx | 20FAC2
   network: raw
   port: 11371
   server: 178.93.212.168
@@ -19,7 +19,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: 'CA 🇨🇦 | @Raydikalx | 2C782A #1'
+  name: CA 🇨🇦 | @Raydikalx | 2C782A
   network: tcp
   port: 1270
   server: 178.93.212.125
@@ -28,7 +28,36 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: 'CA 🇨🇦 | @Raydikalx | 92100D #1'
+  name: CA 🇨🇦 | @Raydikalx | 482644
+  network: tcp
+  port: 1270
+  server: 178.93.212.197
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: CA 🇨🇦 | @Raydikalx | 7FA9DD
+  network: tcp
+  port: 1270
+  server: 178.93.212.107
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: CA 🇨🇦 | @Raydikalx | 8F7F3B
+  network: tcp
+  port: 1270
+  server: 178.93.212.98
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: CA 🇨🇦 | @Raydikalx | 92100D
   network: raw
   port: 11371
   server: 178.93.212.159
@@ -37,7 +66,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: 'CA 🇨🇦 | @Raydikalx | 92FF0F #1'
+  name: CA 🇨🇦 | @Raydikalx | 92FF0F
   network: raw
   port: 1270
   server: 178.93.212.224
@@ -46,7 +75,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: 'CA 🇨🇦 | @Raydikalx | C33D91 #1'
+  name: CA 🇨🇦 | @Raydikalx | C33D91
   network: ws
   port: 443
   server: 188.114.96.2
@@ -60,7 +89,16 @@ proxies:
     path: /truth
 - alterId: 0
   cipher: auto
-  name: 'NL 🇳🇱 | @Raydikalx | FCDBCA #1'
+  name: CA 🇨🇦 | @Raydikalx | E79778
+  network: tcp
+  port: 11371
+  server: 178.93.212.213
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: NL 🇳🇱 | @Raydikalx | FCDBCA
   network: tcp
   port: 1270
   server: 147.90.31.17
@@ -68,6 +106,19 @@ proxies:
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇨🇦CA-192.99.8.99-0889
+  network: ws
+  port: 36005
+  server: 192.99.8.99
+  servername: ''
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 05c38399-5296-4bf2-a606-1cec3b71c942
+  ws-opts:
+    path: /
 - alterId: 0
   cipher: auto
   name: 🇨🇦CA加拿大
@@ -251,6 +302,12 @@ proxies:
   server: 178.93.212.99
   type: ss
 - cipher: aes-256-gcm
+  name: '🇨🇦[www.v2nodes.com] ss-CA-1538... #1'
+  password: zDNVedRFPQexG9v
+  port: 445
+  server: 51.222.12.127
+  type: ss
+- cipher: aes-256-gcm
   name: '🇨🇦[www.v2nodes.com] ss-CA-1559... #1'
   password: cdBIDV42DCwnfIN
   port: 8118
@@ -279,6 +336,12 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 178.93.212.27
+  type: ss
+- cipher: aes-256-gcm
+  name: '🇨🇦[www.v2nodes.com] ss-CA-1625... #8'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 178.93.212.198
   type: ss
 - cipher: aes-256-gcm
   name: '🇨🇦[www.v2nodes.com] ss-CA-1625... #9'

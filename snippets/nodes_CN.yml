@@ -1,14 +1,15 @@
 proxies:
 - alterId: 0
   cipher: auto
-  name: 🇨🇳CN-153.101.64.221-0697
+  name: CN 🇨🇳 | @Raydikalx | A792A6
   network: ws
-  port: 40013
-  server: 153.101.64.221
+  port: 16928
+  server: 120.232.240.56
   servername: ''
-  skip-cert-verify: true
   tls: false
   type: vmess
-  uuid: 5716c1b4-c2d3-4a9d-a9a8-5d9919d0ed8f
+  uuid: 5f6b3c3f-b0a8-33f5-95c6-371f8c6af973
   ws-opts:
-    path: /qwe123321ewq
+    headers:
+      Host: '%7B%22Host%22:%22193.25.215.160%22%7D'
+    path: /v2ray

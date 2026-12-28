@@ -1,7 +1,7 @@
 proxies:
 - alterId: 0
   cipher: auto
-  name: 'KR 🇰🇷 | @Raydikalx | 8D5E00 #1'
+  name: KR 🇰🇷 | @Raydikalx | 8D5E00
   network: ws
   port: 39892
   server: 140.238.2.81
@@ -12,6 +12,19 @@ proxies:
     headers:
       Host: www.bing.com
     path: /2f05e358-0758-45ef-98c0-23e975ad2c46-vm
+- alterId: 64
+  cipher: auto
+  name: 🇰🇷KR-27.124.8.141-0611
+  network: ws
+  port: 443
+  server: 27.124.8.141
+  servername: ''
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: c7e645be-1704-4f0a-afe9-8b21f9c711d6
+  ws-opts:
+    path: /path/220128071100
 - name: '🇰🇷 韩国 | KOR #1'
   password: 31591f6d-a620-4d78-80c1-a2c1625f8192
   port: 443
@@ -19,9 +32,3 @@ proxies:
   skip-cert-verify: true
   sni: 3.38.185.207
   type: trojan
-- cipher: chacha20-ietf-poly1305
-  name: 🇰🇷[www.v2nodes.com] ss-KR-1126...
-  password: '!!str 12242'
-  port: 10099
-  server: 115.161.136.145
-  type: ss

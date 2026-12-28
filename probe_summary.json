@@ -1,86 +1,86 @@
 {
-  "total": 1589,
+  "total": 1653,
   "egress": {
-    "ip": "40.124.102.132",
+    "ip": "3.42.157.19",
     "method": "direct",
     "country": "United States",
-    "city": "San Antonio",
-    "org": "Microsoft Corporation"
+    "city": "Boardman",
+    "org": "Amazon.com, Inc."
   },
-  "tcp_applicable": 1534,
-  "tcp_ok": 1441,
-  "tcp_rate": "93.9%",
-  "tls_applicable": 783,
-  "tls_ok": 773,
-  "tls_rate": "98.7%",
-  "quic_applicable": 55,
+  "tcp_applicable": 1600,
+  "tcp_ok": 1510,
+  "tcp_rate": "94.4%",
+  "tls_applicable": 853,
+  "tls_ok": 830,
+  "tls_rate": "97.3%",
+  "quic_applicable": 53,
   "quic_ok": 0,
   "quic_rate": "0.0%",
-  "udp_skipped": 55,
+  "udp_skipped": 53,
   "refs": [
     {
       "host": "1.1.1.1",
       "port": 443,
       "ok": true,
-      "ms": 18,
+      "ms": 6,
       "err": ""
     },
     {
       "host": "8.8.8.8",
       "port": 443,
       "ok": true,
-      "ms": 20,
+      "ms": 6,
       "err": ""
     },
     {
       "host": "github.com",
       "port": 443,
       "ok": true,
-      "ms": 44,
+      "ms": 15,
       "err": ""
     }
   ],
   "by_type": {
     "anytls": {
-      "total": 4,
-      "ok": 3
+      "total": 3,
+      "ok": 2
     },
     "http": {
-      "total": 207,
-      "ok": 206
+      "total": 214,
+      "ok": 213
     },
     "hysteria": {
-      "total": 13,
+      "total": 17,
       "ok": 0
     },
     "socks5": {
-      "total": 1,
-      "ok": 1
+      "total": 5,
+      "ok": 5
     },
     "ss": {
-      "total": 628,
-      "ok": 598
+      "total": 615,
+      "ok": 588
     },
     "trojan": {
-      "total": 44,
+      "total": 41,
       "ok": 33
     },
     "vless": {
-      "total": 122,
-      "ok": 110
+      "total": 112,
+      "ok": 105
     },
     "vmess": {
-      "total": 511,
-      "ok": 490
+      "total": 586,
+      "ok": 564
     },
     "wireguard": {
-      "total": 4,
+      "total": 7,
       "ok": 0
     }
   },
   "by_type_quic": {
     "hysteria2": {
-      "total": 55,
+      "total": 53,
       "ok": 0
     }
   }
