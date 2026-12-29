@@ -1,31 +1,66 @@
 proxies:
 - alterId: 0
   cipher: auto
-  name: HK 🇭🇰 | @Raydikalx | 049278
+  name: HK 🇭🇰 | @Raydikalx | 77DB66
   network: tcp
-  port: 21018
-  server: dog-hk.kunlun01dns.com
-  servername: ''
+  port: 21010
+  server: dog-us.kunlun01dns.com
   tls: false
   type: vmess
   uuid: 9464ca40-dd75-3742-a628-d931a9f413b2
 - alterId: 0
   cipher: auto
-  name: HK4
-  network: tcp
-  port: 22324
-  server: 89.223.95.77
-  servername: ''
-  tls: false
-  type: vmess
-  uuid: 04621bae-ab36-11ec-b909-0242ac120002
-- alterId: 0
-  cipher: auto
-  name: vmess-2168967984
+  name: HK 🇭🇰 | @Raydikalx | A8587E
   network: tcp
   port: 1270
   server: 151.247.44.8
   servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: HK 🇭🇰 | @Raydikalx | FEFA4C
+  network: ws
+  port: 2082
+  server: 38.55.96.246
+  servername: null
+  tls: false
+  type: vmess
+  uuid: e8d0f1ad-1b9c-4d92-a334-449dc4c38ff8
+  ws-opts:
+    path: /vmess
+- alterId: 0
+  cipher: auto
+  name: HK5
+  network: ws
+  port: 54809
+  server: 8.210.140.23
+  servername: ''
+  tls: false
+  type: vmess
+  uuid: fde73daf-cc67-42f3-9935-35b132b01abd
+  ws-opts:
+    path: /arki?ed=2048
+- alterId: 0
+  cipher: auto
+  name: 🇭🇰 香港 | HKG 2
+  network: tcp
+  port: 11371
+  server: 157.254.25.15
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇭🇰 香港 | HKG 4
+  network: tcp
+  port: 1270
+  server: 157.254.25.17
+  servername: xmfhlpy.com
+  skip-cert-verify: true
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735

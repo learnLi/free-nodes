@@ -1,17 +1,7 @@
 proxies:
 - alterId: 0
   cipher: auto
-  name: JP 🇯🇵 | @Raydikalx | 4F96DD
-  network: tcp
-  port: 11371
-  server: 82.47.148.15
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: vmess-2193757719
+  name: 'JP 🇯🇵 | @Raydikalx | 553B41 #1'
   network: tcp
   port: 11371
   server: 82.47.148.6
@@ -19,32 +9,6 @@ proxies:
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇯🇵JP-138.2.49.230-2019
-  network: ws
-  port: 10021
-  server: 138.2.49.230
-  servername: ''
-  skip-cert-verify: true
-  tls: false
-  type: vmess
-  uuid: a12e496e-f89a-434a-8011-108846f0e412
-  ws-opts:
-    path: /
-- alterId: 0
-  cipher: auto
-  name: 🇯🇵JP-168.110.63.247-3856
-  network: ws
-  port: 8081
-  server: 168.110.63.247
-  servername: ''
-  skip-cert-verify: true
-  tls: false
-  type: vmess
-  uuid: c3bde296-8e44-4b8c-a325-577d5b3cc7c8
-  ws-opts:
-    path: /vless
 - alterId: 0
   cipher: auto
   name: 🇯🇵JP-172.104.78.98-0924
@@ -68,6 +32,14 @@ proxies:
   tls: false
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: JP_speednode_0046
+  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
+  port: 20003
+  server: sclass-c2.catcat321.com
+  skip-cert-verify: false
+  sni: hk.catxstar.com
+  type: trojan
+  udp: true
 - name: JP_speednode_0047
   password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
   port: 20003
@@ -76,76 +48,70 @@ proxies:
   type: trojan
   udp: true
 - cipher: aes-256-gcm
-  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #23'
-  password: '!!str 123456'
-  port: 5555
-  server: 8.211.174.60
-  type: ss
-- cipher: aes-256-gcm
   name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #24'
   password: '!!str 123456'
   port: 5555
-  server: 8.209.245.25
+  server: 8.209.236.2
   type: ss
 - cipher: aes-256-gcm
   name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #25'
   password: '!!str 123456'
   port: 5555
-  server: 8.216.16.102
+  server: 8.211.174.60
   type: ss
 - cipher: aes-256-gcm
   name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #26'
   password: '!!str 123456'
   port: 5555
-  server: 8.216.9.151
+  server: 8.209.245.25
   type: ss
 - cipher: aes-256-gcm
   name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #27'
   password: '!!str 123456'
   port: 5555
-  server: 8.216.18.167
+  server: 8.216.9.151
   type: ss
 - cipher: aes-256-gcm
   name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #28'
   password: '!!str 123456'
   port: 5555
-  server: 8.216.14.14
+  server: 8.216.18.167
   type: ss
 - cipher: aes-256-gcm
   name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #29'
   password: '!!str 123456'
   port: 5555
-  server: 8.216.17.52
+  server: 8.216.14.14
   type: ss
 - cipher: aes-256-gcm
   name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #30'
   password: '!!str 123456'
   port: 5555
-  server: 8.216.9.154
+  server: 8.216.17.52
   type: ss
 - cipher: aes-256-gcm
   name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #31'
   password: '!!str 123456'
   port: 5555
-  server: 8.216.18.189
+  server: 8.216.9.154
   type: ss
 - cipher: aes-256-gcm
   name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #32'
   password: '!!str 123456'
   port: 5555
-  server: 8.216.9.42
+  server: 8.216.18.189
   type: ss
 - cipher: aes-256-gcm
   name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #33'
   password: '!!str 123456'
   port: 5555
-  server: 8.216.15.30
+  server: 8.216.9.42
   type: ss
 - cipher: aes-256-gcm
   name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #34'
   password: '!!str 123456'
   port: 5555
-  server: 8.216.6.19
+  server: 8.216.15.30
   type: ss
 - cipher: aes-256-gcm
   name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #35'
@@ -196,6 +162,12 @@ proxies:
   server: 47.74.18.249
   type: ss
 - cipher: aes-256-gcm
+  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #43'
+  password: '!!str 123456'
+  port: 5555
+  server: 8.209.249.190
+  type: ss
+- cipher: aes-256-gcm
   name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #44'
   password: '!!str 123456'
   port: 5555
@@ -212,4 +184,16 @@ proxies:
   password: '!!str 123456'
   port: 5555
   server: 8.209.253.213
+  type: ss
+- cipher: aes-256-gcm
+  name: '🏳[www.v2nodes.com] ss- #5'
+  password: '!!str 123456'
+  port: 5555
+  server: 8.216.16.102
+  type: ss
+- cipher: aes-256-gcm
+  name: '🏳[www.v2nodes.com] ss- #6'
+  password: '!!str 123456'
+  port: 5555
+  server: 8.216.6.19
   type: ss

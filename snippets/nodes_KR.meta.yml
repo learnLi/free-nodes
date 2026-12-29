@@ -1,30 +1,4 @@
 proxies:
-- alterId: 0
-  cipher: auto
-  name: KR 🇰🇷 | @Raydikalx | 8D5E00
-  network: ws
-  port: 39892
-  server: 140.238.2.81
-  tls: false
-  type: vmess
-  uuid: 2f05e358-0758-45ef-98c0-23e975ad2c46
-  ws-opts:
-    headers:
-      Host: www.bing.com
-    path: /2f05e358-0758-45ef-98c0-23e975ad2c46-vm
-- alterId: 64
-  cipher: auto
-  name: 🇰🇷KR-27.124.8.141-0611
-  network: ws
-  port: 443
-  server: 27.124.8.141
-  servername: ''
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: c7e645be-1704-4f0a-afe9-8b21f9c711d6
-  ws-opts:
-    path: /path/220128071100
 - name: 🇰🇷[www.v2nodes.com] vless-KR-1...
   network: ws
   port: 25555
@@ -34,16 +8,7 @@ proxies:
   uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
   ws-opts:
     path: /
-- name: '🇰🇷 韩国 | KOR #1'
-  password: 31591f6d-a620-4d78-80c1-a2c1625f8192
-  port: 443
-  server: 3.38.185.207
-  skip-cert-verify: true
-  sni: 3.38.185.207
-  type: trojan
-- down: ''
-  fingerprint: ''
-  name: 🇰🇷KR_1|3.1MB/s
+- name: 🇰🇷KR_1|3.1MB/s
   obfs: ''
   obfs-password: ''
   password: f6207505171a5f7e7cb36ae9
@@ -51,14 +16,5 @@ proxies:
   server: 158.180.78.108
   skip-cert-verify: true
   sni: www.bing.com
+  tls: false
   type: hysteria2
-  up: ''
-- client-fingerprint: random
-  name: 🇰🇷 韩国2|@ripaojiedian
-  password: 47f74d8a-31f4-40fa-bea1-7a4643fd77ca
-  port: 36779
-  server: 177.2.20.241
-  skip-cert-verify: true
-  sni: www.lamer.com
-  type: anytls
-  udp: true

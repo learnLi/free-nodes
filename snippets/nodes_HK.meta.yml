@@ -1,27 +1,16 @@
 proxies:
 - alterId: 0
   cipher: auto
-  name: HK 🇭🇰 | @Raydikalx | 049278
+  name: HK 🇭🇰 | @Raydikalx | 77DB66
   network: tcp
-  port: 21018
-  server: dog-hk.kunlun01dns.com
-  servername: ''
+  port: 21010
+  server: dog-us.kunlun01dns.com
   tls: false
   type: vmess
   uuid: 9464ca40-dd75-3742-a628-d931a9f413b2
 - alterId: 0
   cipher: auto
-  name: HK4
-  network: tcp
-  port: 22324
-  server: 89.223.95.77
-  servername: ''
-  tls: false
-  type: vmess
-  uuid: 04621bae-ab36-11ec-b909-0242ac120002
-- alterId: 0
-  cipher: auto
-  name: vmess-2168967984
+  name: HK 🇭🇰 | @Raydikalx | A8587E
   network: tcp
   port: 1270
   server: 151.247.44.8
@@ -29,44 +18,133 @@ proxies:
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- client-fingerprint: chrome
-  name: '🇭🇰 香港 | HKG #1'
-  port: 21003
-  server: 103.238.227.211
-  servername: www.cloudflare.com
+- alterId: 0
+  cipher: auto
+  name: HK 🇭🇰 | @Raydikalx | FEFA4C
+  network: ws
+  port: 2082
+  server: 38.55.96.246
+  servername: null
+  tls: false
+  type: vmess
+  uuid: e8d0f1ad-1b9c-4d92-a334-449dc4c38ff8
+  ws-opts:
+    path: /vmess
+- alterId: 0
+  cipher: auto
+  name: HK5
+  network: ws
+  port: 54809
+  server: 8.210.140.23
+  servername: ''
+  tls: false
+  type: vmess
+  uuid: fde73daf-cc67-42f3-9935-35b132b01abd
+  ws-opts:
+    path: /arki?ed=2048
+- alterId: 0
+  cipher: auto
+  name: 🇭🇰 香港 | HKG 2
+  network: tcp
+  port: 11371
+  server: 157.254.25.15
+  servername: xmfhlpy.com
+  skip-cert-verify: true
   tls: true
-  type: vless
-  uuid: 52d2187c-34e1-40fd-a6f5-0a74ff7d3e9a
-- client-fingerprint: chrome
-  name: '🇭🇰 香港 | HKG #2'
-  port: 21004
-  server: 103.238.227.211
-  servername: www.cloudflare.com
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇭🇰 香港 | HKG 4
+  network: tcp
+  port: 1270
+  server: 157.254.25.17
+  servername: xmfhlpy.com
+  skip-cert-verify: true
   tls: true
-  type: vless
-  uuid: 52d2187c-34e1-40fd-a6f5-0a74ff7d3e9a
-- client-fingerprint: chrome
-  name: '🇭🇰 香港 | HKG #3'
-  port: 21001
-  server: 103.238.227.211
-  servername: www.cloudflare.com
-  tls: true
-  type: vless
-  uuid: 52d2187c-34e1-40fd-a6f5-0a74ff7d3e9a
-- client-fingerprint: chrome
-  name: '🇭🇰 香港 | HKG #4'
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: '🇭🇰 香港 | HKG #1'
   network: ws
   port: 48826
   server: 202.85.53.7
   servername: 202.85.53.7
   tls: false
   type: vless
-  udp: true
   uuid: c190fa36-269d-4de8-9a34-79125242f061
   ws-opts:
     headers:
       Host: 202.85.53.7
-    path: /?ed=2560
+    path: /?ed=2560fp=chrome
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: 🇭🇰HK_1|1.2MB/s
+  network: tcp
+  port: 34038
+  server: prem-n1.go-cdn.dev
+  servername: prem.pythoncdn.com
+  skip-cert-verify: true
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: E236E279-7C1B-4A20-9AD6-DA0E067D0282
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  name: 🇭🇰[www.v2nodes.com] vless-HK-1...
+  network: ws
+  port: 443
+  server: tool.toolfable.com
+  servername: tool.toolfable.com
+  tls: true
+  type: vless
+  uuid: 9015df98-bede-40a9-a3ea-bd7b9973b48d
+  ws-opts:
+    headers:
+      Host: tool.toolfable.com
+    path: /70079ed6b1a3
+- name: 🇭🇰 香港 | HKG
+  password: 05e07026-0e23-408e-bb70-aad38c6a7a66
+  port: 51305
+  server: hk.huidu51.com
+  skip-cert-verify: true
+  sni: huiduzl892.com
+  type: anytls
+  udp: true
+- name: 🇭🇰 香港 | HKG 3
+  password: 05e07026-0e23-408e-bb70-aad38c6a7a66
+  port: 51310
+  server: hk.huidu51.com
+  skip-cert-verify: true
+  sni: huiduzl892.com
+  type: anytls
+  udp: true
+- name: '🇭🇰 香港 | HKG 4 #1'
+  password: 05e07026-0e23-408e-bb70-aad38c6a7a66
+  port: 51306
+  server: hk.huidu51.com
+  skip-cert-verify: true
+  sni: huiduzl892.com
+  type: anytls
+  udp: true
+- name: 🇭🇰 香港 | HKG 5
+  password: 05e07026-0e23-408e-bb70-aad38c6a7a66
+  port: 51308
+  server: hk.huidu51.com
+  skip-cert-verify: true
+  sni: huiduzl892.com
+  type: anytls
+  udp: true
+- name: 🇭🇰 香港 | HKG 6
+  password: 05e07026-0e23-408e-bb70-aad38c6a7a66
+  port: 51307
+  server: hk.huidu51.com
+  skip-cert-verify: true
+  sni: huiduzl892.com
+  type: anytls
+  udp: true
 - cipher: aes-256-gcm
   name: '🇭🇰[www.v2nodes.com] ss-HK-1625... #1'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
