@@ -1,11 +1,10 @@
 proxies:
 - alterId: 0
   cipher: auto
-  name: SE 🇸🇪 | @Raydikalx | 12E32C
+  name: SE 🇸🇪 | @Raydikalx | 107E8F
   network: tcp
   port: 11371
   server: 151.247.88.33
-  servername: xmfhlpy.com
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -21,26 +20,6 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: SE 🇸🇪 | @Raydikalx | 4FFCC5
-  network: tcp
-  port: 1270
-  server: 151.247.88.80
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: SE 🇸🇪 | @Raydikalx | 751D97
-  network: tcp
-  port: 1270
-  server: 151.247.88.17
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
   name: SE 🇸🇪 | @Raydikalx | 754F96
   network: tcp
   port: 11371
@@ -50,18 +29,33 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: SE 🇸🇪 | @Raydikalx | 995D7C
+  name: SE 🇸🇪 | @Raydikalx | 75E350
   network: tcp
-  port: 11371
-  server: 151.247.88.42
+  port: 1270
+  server: 151.247.88.53
   servername: xmfhlpy.com
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- client-fingerprint: chrome
+  name: 🇸🇪SE_1|4.5MB/s
+  network: xhttp
+  port: 443
+  server: 52.84.150.167
+  servername: sh.zyrpaketsalam.online
+  tls: true
+  type: vless
+  udp: true
+  uuid: 65e817bd-d972-489d-865c-1a165dee79df
+  xhttp-opts:
+    host: sh.zyrpaketsalam.online
+    mode: packet-up
+    path: /api/sync/v3
+  xudp: true
 - client-fingerprint: firefox
   grpc-opts:
     grpc-service-name: 138-124-86-230-sslip-io
-  name: '🇸🇪[www.v2nodes.com] vless-SE-1... #4'
+  name: '🏳[www.v2nodes.com] vless- #4'
   network: grpc
   port: 48115
   server: 138.124.86.230
@@ -76,22 +70,28 @@ proxies:
   server: 138.199.55.243
   type: ss
 - cipher: aes-256-gcm
-  name: '🇸🇪[www.v2nodes.com] ss-SE-1625... #1'
+  name: '🇸🇪[www.v2nodes.com] ss-SE-1626... #3'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 45.159.13.9
+  server: 151.247.88.27
   type: ss
 - cipher: aes-256-gcm
-  name: '🇸🇪[www.v2nodes.com] ss-SE-1626... #2'
+  name: '🏳[www.v2nodes.com] ss- #23'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 151.247.88.9
   type: ss
 - cipher: aes-256-gcm
-  name: '🇸🇪[www.v2nodes.com] ss-SE-1626... #4'
+  name: '🏳[www.v2nodes.com] ss- #24'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 151.247.88.27
+  server: 151.247.88.63
+  type: ss
+- cipher: aes-256-gcm
+  name: '🏳[www.v2nodes.com] ss- #25'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 45.159.13.9
   type: ss
 - name: SE_speednode_0124
   port: 8443

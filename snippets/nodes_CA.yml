@@ -20,7 +20,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: CA 🇨🇦 | @Raydikalx | 13D8E6
+  name: 'CA 🇨🇦 | @Raydikalx | 13D8E6 #1'
   network: raw
   port: 11371
   server: 178.93.212.231
@@ -29,33 +29,28 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: CA 🇨🇦 | @Raydikalx | 482644
+  name: CA 🇨🇦 | @Raydikalx | 1C6E94
   network: tcp
-  port: 1270
-  server: 178.93.212.197
+  port: 11371
+  server: 178.93.212.213
   servername: xmfhlpy.com
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: CA 🇨🇦 | @Raydikalx | 7FA9DD
-  network: tcp
-  port: 1270
-  server: 178.93.212.107
-  servername: xmfhlpy.com
+  name: CA 🇨🇦 | @Raydikalx | 4AD635
+  network: ws
+  port: 443
+  server: 15.235.83.228
+  servername: lammaland.org
   tls: true
   type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: CA 🇨🇦 | @Raydikalx | 8F7F3B
-  network: tcp
-  port: 1270
-  server: 178.93.212.98
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+  ws-opts:
+    headers:
+      Host: lammaland.org
+    path: linkvws
 - alterId: 0
   cipher: auto
   name: CA 🇨🇦 | @Raydikalx | 92100D
@@ -67,13 +62,40 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: CA 🇨🇦 | @Raydikalx | E79778
-  network: tcp
+  name: CA 🇨🇦 | @Raydikalx | 9C03C7
+  network: ws
+  port: 80
+  server: saas.sin.fan
+  servername: cf5.634193.xyz
+  tls: false
+  type: vmess
+  uuid: 08d8a02f-115b-484b-8055-14983e4add13
+  ws-opts:
+    headers:
+      Host: cf5.634193.xyz
+    path: 08d8a02f-115b-484b-8055-14983e4add13-vm
+- alterId: 0
+  cipher: auto
+  name: CA 🇨🇦 | @Raydikalx | C54722
+  network: raw
   port: 11371
-  server: 178.93.212.213
+  server: 178.93.212.150
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: CA 🇨🇦 | @Raydikalx | D842C4
+  network: ws
+  port: 8880
+  server: Jimdo.com
+  tls: false
+  type: vmess
+  uuid: 5eebcff2-42b2-4d3a-84cc-879031e9b1be
+  ws-opts:
+    headers:
+      Host: www.chatgpt.com.1.melodifypath.info
+    path: /
 - alterId: 0
   cipher: auto
   name: NL 🇳🇱 | @Raydikalx | FCDBCA
@@ -97,28 +119,28 @@ proxies:
 - name: 🇨🇦CA加拿大丨yoyapai.com\r
   password: humanity
   port: 443
-  server: 104.18.152.219
+  server: 104.18.152.225
   skip-cert-verify: true
   sni: www.ignitelimit.com
   type: trojan
 - name: '🇨🇦CA加拿大丨yoyapai.com\r #1'
   password: humanity
   port: 443
-  server: 104.18.152.140
+  server: 104.18.152.219
   skip-cert-verify: true
   sni: www.ignitelimit.com
   type: trojan
 - name: '🇨🇦CA加拿大丨yoyapai.com\r #2'
   password: humanity
   port: 443
-  server: 104.18.152.225
+  server: 104.16.174.117
   skip-cert-verify: true
   sni: www.ignitelimit.com
   type: trojan
 - name: '🇨🇦CA加拿大丨yoyapai.com\r #3'
   password: humanity
   port: 443
-  server: 104.18.152.204
+  server: 104.18.152.140
   skip-cert-verify: true
   sni: www.ignitelimit.com
   type: trojan
@@ -132,35 +154,35 @@ proxies:
 - name: '🇨🇦CA加拿大丨yoyapai.com\r #5'
   password: humanity
   port: 443
-  server: 104.16.174.117
+  server: 104.18.152.204
   skip-cert-verify: true
   sni: www.ignitelimit.com
   type: trojan
 - name: '🇨🇦CA加拿大丨yoyapai.com\r #6'
   password: humanity
   port: 443
-  server: 104.18.152.229
+  server: 104.18.152.208
   skip-cert-verify: true
   sni: www.ignitelimit.com
   type: trojan
 - name: '🇨🇦CA加拿大丨yoyapai.com\r #7'
   password: humanity
   port: 443
-  server: 104.18.152.187
+  server: 104.18.152.229
   skip-cert-verify: true
   sni: www.ignitelimit.com
   type: trojan
 - name: '🇨🇦CA加拿大丨yoyapai.com\r #8'
   password: humanity
   port: 443
-  server: 104.18.152.133
+  server: 104.18.152.187
   skip-cert-verify: true
   sni: www.ignitelimit.com
   type: trojan
 - name: '🇨🇦CA加拿大丨yoyapai.com\r #9'
   password: humanity
   port: 443
-  server: 104.18.152.208
+  server: 104.18.152.133
   skip-cert-verify: true
   sni: www.ignitelimit.com
   type: trojan
@@ -195,61 +217,61 @@ proxies:
   server: 158.173.16.9
   type: ss
 - cipher: aes-256-gcm
-  name: 🇨🇦CA-178.93.212.108-3252
+  name: 🇨🇦CA-178.93.212.108-5133
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 178.93.212.108
   type: ss
 - cipher: aes-256-gcm
-  name: 🇨🇦CA-178.93.212.171-3250
+  name: 🇨🇦CA-178.93.212.171-5135
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 178.93.212.171
   type: ss
 - cipher: aes-256-gcm
-  name: 🇨🇦CA-178.93.212.180-3241
+  name: 🇨🇦CA-178.93.212.180-5128
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 178.93.212.180
   type: ss
 - cipher: aes-256-gcm
-  name: 🇨🇦CA-178.93.212.189-3248
+  name: 🇨🇦CA-178.93.212.189-5123
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 178.93.212.189
   type: ss
 - cipher: aes-256-gcm
-  name: 🇨🇦CA-178.93.212.216-3249
+  name: 🇨🇦CA-178.93.212.216-5136
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 178.93.212.216
   type: ss
 - cipher: aes-256-gcm
-  name: 🇨🇦CA-178.93.212.225-3268
+  name: 🇨🇦CA-178.93.212.225-5146
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 178.93.212.225
   type: ss
 - cipher: aes-256-gcm
-  name: 🇨🇦CA-178.93.212.45-3256
+  name: 🇨🇦CA-178.93.212.45-5149
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 178.93.212.45
   type: ss
 - cipher: aes-256-gcm
-  name: 🇨🇦CA-178.93.212.81-3245
+  name: 🇨🇦CA-178.93.212.81-5122
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 178.93.212.81
   type: ss
 - cipher: aes-256-gcm
-  name: 🇨🇦CA-178.93.212.90-3242
+  name: 🇨🇦CA-178.93.212.90-5143
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 178.93.212.90
   type: ss
 - cipher: aes-256-gcm
-  name: 🇨🇦CA-178.93.212.99-3247
+  name: 🇨🇦CA-178.93.212.99-5140
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 178.93.212.99
@@ -270,7 +292,7 @@ proxies:
   name: '🇨🇦[www.v2nodes.com] ss-CA-1625... #10'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 178.93.212.153
+  server: 178.93.212.72
   type: ss
 - cipher: aes-256-gcm
   name: '🇨🇦[www.v2nodes.com] ss-CA-1625... #6'
@@ -307,4 +329,10 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 178.93.212.63
+  type: ss
+- cipher: aes-256-gcm
+  name: '🏳[www.v2nodes.com] ss- #6'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 178.93.212.153
   type: ss

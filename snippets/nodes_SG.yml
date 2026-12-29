@@ -1,17 +1,17 @@
 proxies:
 - alterId: 0
   cipher: auto
-  name: SG 🇸🇬 | @Raydikalx | 62EB3F
+  name: SG 🇸🇬 | @Raydikalx | 0861AB
   network: tcp
   port: 1270
-  server: 91.124.168.8
+  server: 149.88.107.67
   servername: xmfhlpy.com
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: 'SG 🇸🇬 | @Raydikalx | 7C7E96 #1'
+  name: SG 🇸🇬 | @Raydikalx | 7C7E96
   network: tcp
   port: 1270
   server: 178.83.114.62
@@ -21,10 +21,10 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: SG 🇸🇬 | @Raydikalx | 8420FF
+  name: SG 🇸🇬 | @Raydikalx | E63D62
   network: tcp
   port: 1270
-  server: 149.88.106.83
+  server: 91.124.168.17
   servername: xmfhlpy.com
   tls: true
   type: vmess
@@ -41,40 +41,18 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: vmess-2214388304
-  network: tcp
-  port: 1270
-  server: 149.88.107.67
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: vmess-2222758012
-  network: tcp
-  port: 1270
-  server: 91.124.168.17
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇸🇬SG-139.99.61.154-1429
-  network: ws
-  port: 80
-  server: 139.99.61.154
+  name: 🇸🇬SG-138.2.83.217-1954
+  network: http
+  port: 43863
+  server: 138.2.83.217
   servername: ''
   skip-cert-verify: true
   tls: false
   type: vmess
-  uuid: 6a620223-84f8-40f4-b6ba-ed6abfe4e4f2
-  ws-opts:
-    path: /vmess
+  uuid: ca984457-b017-46e5-d973-42a3c3fdc292
 - alterId: 0
   cipher: auto
-  name: 🇸🇬SG-157.230.36.235-1651
+  name: 🇸🇬SG-157.230.36.235-0002
   network: ws
   port: 80
   server: 157.230.36.235
@@ -84,20 +62,9 @@ proxies:
   type: vmess
   uuid: b484d576-b3e3-4ac5-b108-88a300dfe7e3
   ws-opts:
+    headers:
+      Host: 157.230.36.235
     path: /graphql
-- alterId: 64
-  cipher: auto
-  name: 🇸🇬SG-159.223.94.156-3764
-  network: ws
-  port: 80
-  server: 159.223.94.156
-  servername: ''
-  skip-cert-verify: true
-  tls: false
-  type: vmess
-  uuid: 533724ad-58ef-4147-88dc-9da523c15fc4
-  ws-opts:
-    path: /anti13.zingfast.vn
 - name: '🇸🇬[www.v2nodes.com] trojan-SG-... #1'
   network: ws
   password: ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f
