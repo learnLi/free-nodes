@@ -2,32 +2,30 @@ proxies:
 - alpn:
   - h2
   - http/1.1
-  client-fingerprint: firefox
-  encryption: none
-  name: 🇪🇪EE_1|1.7MB/s
+  client-fingerprint: chrome
+  name: 🇪🇪EE_1|2.3MB/s
   network: xhttp
-  port: 443
-  server: brba.onlinevsegda.com
-  servername: brba.onlinevsegda.com
+  port: 8443
+  server: 31.77.30.239
+  servername: ee1.relayhub.icu
   tls: true
   type: vless
   udp: true
-  uuid: 8ab0ed9d-dc6f-44ff-944b-8ae53bbbb8f7
+  uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
   xhttp-opts:
-    host: brba.onlinevsegda.com
     mode: packet-up
-    path: /assets/transport/
-    sc-max-each-post-bytes: 8192
-    seq-key: seq
-    seq-placement: query
-    session-key: session_id
-    session-placement: cookie
-    uplink-chunk-size: 2048
-    uplink-data-key: X-Data
-    uplink-data-placement: header
-    uplink-http-method: GET
-    x-padding-bytes: 100-1000
-  xudp: true
+    path: /connect
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: chrome
+  name: 🇪🇪EE_1|2.8MB/s
+  port: 8443
+  server: 132.243.65.220
+  servername: ee3.relayhub.icu
+  tls: true
+  type: vless
+  uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
 - cipher: aes-256-gcm
   name: '🇪🇪[www.v2nodes.com] ss-EE-1626... #1'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=

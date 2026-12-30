@@ -21,10 +21,30 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: DE 🇩🇪 | @Raydikalx | 629ABD
+  name: DE 🇩🇪 | @Raydikalx | 1A57D2
   network: tcp
-  port: 1270
-  server: 64.204.147.242
+  port: 11371
+  server: 151.242.31.123
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: DE 🇩🇪 | @Raydikalx | 33E708
+  network: tcp
+  port: 2095
+  server: ape.malwarewatch.info
+  servername: ''
+  tls: false
+  type: vmess
+  uuid: e10b6c95-7923-471a-9967-73ee7cf26cea
+- alterId: 0
+  cipher: auto
+  name: DE 🇩🇪 | @Raydikalx | 6BCD58
+  network: tcp
+  port: 11371
+  server: 151.242.31.15
+  servername: xmfhlpy.com
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -49,35 +69,6 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: DE 🇩🇪 | @Raydikalx | B28D80
-  network: tcp
-  port: 11371
-  server: 151.242.31.87
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: DE 🇩🇪 | @Raydikalx | C59226
-  network: tcp
-  port: 1270
-  server: 64.204.147.125
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: DE 🇩🇪 | @Raydikalx | CEB36D
-  network: tcp
-  port: 11371
-  server: 64.204.147.87
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
   name: DE 🇩🇪 | @Raydikalx | CF0EAC
   network: tcp
   port: 11371
@@ -87,10 +78,38 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
+  name: DE 🇩🇪 | @Raydikalx | F4BF07
+  network: tcp
+  port: 11371
+  server: 64.204.147.150
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: DE 🇩🇪 | @Raydikalx | FB67CF
+  network: tcp
+  port: 11371
+  server: 64.204.147.87
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
   name: DE 🇩🇪 | @Raydikalx | FDDF0F
   network: tcp
   port: 11371
   server: 151.242.31.177
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: DE 🇩🇪 | @Raydikalx | FE5618
+  network: tcp
+  port: 11371
+  server: 64.204.147.60
   servername: xmfhlpy.com
   tls: true
   type: vmess
@@ -107,45 +126,13 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: DE 🇩🇪 | @Raydikalx | FF3490
+  name: '🇩🇪 德国 | DEU #26'
   network: tcp
-  port: 1270
-  server: 151.242.31.197
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alpn:
-  - ''
-  alterId: 0
-  cipher: auto
-  http-opts:
-    headers:
-      Host:
-      - ir.sanich.loc.cc
-    method: GET
-    path:
-    - /google.com
-  name: '🇩🇪 德国 | DEU #18'
-  network: http
-  port: 25833
-  server: ir.sanich.loc.cc
-  skip-cert-verify: true
+  port: 443
+  server: 188.40.20.154
   tls: false
   type: vmess
-  udp: true
-  uuid: 38c5f7a1-c8bf-423f-b817-efb9b4f65180
-- alterId: 0
-  cipher: auto
-  name: 🇩🇪 德国 | DEU 10
-  network: tcp
-  port: 1270
-  server: 82.153.62.171
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  uuid: e265efc4-9000-4167-9641-151bf3876f2d
 - alterId: 0
   cipher: auto
   name: 🇩🇪 德国 | DEU 11
@@ -168,19 +155,46 @@ proxies:
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alpn:
+  - ''
+  alterId: 0
+  cipher: auto
+  name: '🇩🇪 德国 | DEU 7 #1'
+  port: 443
+  server: 188.40.20.154
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  udp: true
+  uuid: e265efc4-9000-4167-9641-151bf3876f2d
 - alterId: 0
   cipher: auto
-  name: 🇩🇪DE-130.162.47.123-8346
+  name: 🇩🇪DE-158.180.48.19-0914
   network: ws
-  port: 6854
-  server: 130.162.47.123
+  port: 23451
+  server: frankfurt.faforex.eu.org
   servername: ''
   skip-cert-verify: true
-  tls: true
+  tls: false
   type: vmess
-  uuid: b5f7e932-f730-4ad2-b425-40977b9db332
+  uuid: dc2a661c-b3eb-4e39-8853-90a5f791e699
   ws-opts:
-    path: /zBLPou
+    headers:
+      Host: us-new03.daluquan.top
+    path: /itdog?ed=2560
+- alterId: 0
+  cipher: auto
+  name: 🇩🇪DE-162.55.62.193-3477
+  network: ws
+  port: 80
+  server: 162.55.62.193
+  servername: ''
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  uuid: 2aac77de-b3e4-4017-845c-ca1380f2e8d0
+  ws-opts:
+    path: /telegram-id-@privatevpns
 - alterId: 0
   cipher: auto
   name: 🇩🇪DE德国
@@ -197,176 +211,206 @@ proxies:
   port: 19999
   server: 151.242.31.63
   type: ss
+- cipher: chacha20-ietf-poly1305
+  name: '🇩🇪 德国 | DEU #11'
+  password: yb8c8s5gpblyhia7
+  port: 8443
+  server: 172.238.113.152
+  type: ss
 - cipher: aes-256-gcm
-  name: 🇩🇪DE-151.242.31.117-0267
+  name: 🇩🇪DE-151.242.31.108-5263
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 151.242.31.108
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇩🇪DE-151.242.31.117-0251
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 151.242.31.117
   type: ss
 - cipher: aes-256-gcm
-  name: 🇩🇪DE-151.242.31.135-0266
+  name: 🇩🇪DE-151.242.31.135-0228
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 151.242.31.135
   type: ss
 - cipher: aes-256-gcm
-  name: 🇩🇪DE-151.242.31.144-0315
+  name: 🇩🇪DE-151.242.31.144-0354
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 151.242.31.144
   type: ss
 - cipher: aes-256-gcm
-  name: 🇩🇪DE-151.242.31.162-0205
+  name: 🇩🇪DE-151.242.31.153-5235
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 151.242.31.162
+  server: 151.242.31.153
   type: ss
 - cipher: aes-256-gcm
-  name: 🇩🇪DE-151.242.31.171-5389
+  name: 🇩🇪DE-151.242.31.171-0301
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 151.242.31.171
   type: ss
 - cipher: aes-256-gcm
-  name: 🇩🇪DE-151.242.31.189-0248
+  name: 🇩🇪DE-151.242.31.18-5234
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 151.242.31.18
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇩🇪DE-151.242.31.180-5261
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 151.242.31.180
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇩🇪DE-151.242.31.189-0247
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 151.242.31.189
   type: ss
 - cipher: aes-256-gcm
-  name: 🇩🇪DE-151.242.31.27-0305
+  name: 🇩🇪DE-151.242.31.27-0231
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 151.242.31.27
   type: ss
 - cipher: aes-256-gcm
-  name: 🇩🇪DE-151.242.31.36-0344
+  name: 🇩🇪DE-151.242.31.36-0232
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 151.242.31.36
   type: ss
 - cipher: aes-256-gcm
-  name: 🇩🇪DE-151.242.31.45-0244
+  name: 🇩🇪DE-151.242.31.45-0234
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 151.242.31.45
   type: ss
 - cipher: aes-256-gcm
-  name: 🇩🇪DE-151.242.31.72-0330
+  name: 🇩🇪DE-151.242.31.72-0246
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 151.242.31.72
   type: ss
 - cipher: aes-256-gcm
-  name: 🇩🇪DE-151.242.31.90-0218
+  name: 🇩🇪DE-151.242.31.90-0303
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 151.242.31.90
   type: ss
 - cipher: aes-256-gcm
-  name: 🇩🇪DE-151.242.31.99-5375
+  name: 🇩🇪DE-151.242.31.99-0229
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 151.242.31.99
   type: ss
 - cipher: aes-256-gcm
-  name: 🇩🇪DE-158.173.140.9-0294
+  name: 🇩🇪DE-158.173.140.9-0252
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 158.173.140.9
   type: ss
 - cipher: aes-256-gcm
-  name: 🇩🇪DE-64.204.147.108-0301
+  name: 🇩🇪DE-64.204.147.108-0253
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 64.204.147.108
   type: ss
 - cipher: aes-256-gcm
-  name: 🇩🇪DE-64.204.147.117-0313
+  name: 🇩🇪DE-64.204.147.117-0239
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 64.204.147.117
   type: ss
 - cipher: aes-256-gcm
-  name: 🇩🇪DE-64.204.147.153-0325
+  name: 🇩🇪DE-64.204.147.126-5369
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 64.204.147.126
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇩🇪DE-64.204.147.153-0257
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 64.204.147.153
   type: ss
 - cipher: aes-256-gcm
-  name: 🇩🇪DE-64.204.147.162-0232
+  name: 🇩🇪DE-64.204.147.162-0261
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 64.204.147.162
   type: ss
 - cipher: aes-256-gcm
-  name: 🇩🇪DE-64.204.147.198-0290
+  name: 🇩🇪DE-64.204.147.198-0266
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 64.204.147.198
   type: ss
 - cipher: aes-256-gcm
-  name: 🇩🇪DE-64.204.147.207-0241
+  name: 🇩🇪DE-64.204.147.207-0223
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 64.204.147.207
   type: ss
 - cipher: aes-256-gcm
-  name: 🇩🇪DE-64.204.147.225-0214
+  name: 🇩🇪DE-64.204.147.216-0226
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 64.204.147.216
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇩🇪DE-64.204.147.225-0292
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 64.204.147.225
   type: ss
 - cipher: aes-256-gcm
-  name: 🇩🇪DE-64.204.147.234-0332
+  name: 🇩🇪DE-64.204.147.234-0270
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 64.204.147.234
   type: ss
 - cipher: aes-256-gcm
-  name: 🇩🇪DE-64.204.147.243-0201
+  name: 🇩🇪DE-64.204.147.243-0238
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 64.204.147.243
   type: ss
 - cipher: aes-256-gcm
-  name: 🇩🇪DE-64.204.147.252-0252
+  name: 🇩🇪DE-64.204.147.252-0330
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 64.204.147.252
   type: ss
 - cipher: aes-256-gcm
+  name: 🇩🇪DE-64.204.147.36-5337
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 64.204.147.36
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇩🇪DE-64.204.147.9-5366
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 64.204.147.9
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇩🇪DE-64.204.147.90-0332
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 64.204.147.90
+  type: ss
+- cipher: aes-256-gcm
   name: '🇩🇪[www.v2nodes.com] ss-DE-1626... #3'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 82.153.62.99
-  type: ss
-- cipher: aes-256-gcm
-  name: '🇩🇪[www.v2nodes.com] ss-DE-1626... #4'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 82.153.62.18
-  type: ss
-- cipher: aes-256-gcm
-  name: '🇩🇪[www.v2nodes.com] ss-DE-1626... #5'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 95.177.109.35
-  type: ss
-- cipher: aes-256-gcm
-  name: '🇩🇪[www.v2nodes.com] ss-DE-1626... #6'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 82.153.62.54
   type: ss
-- cipher: aes-256-gcm
-  name: '🇩🇪[www.v2nodes.com] ss-DE-1626... #7'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 64.204.147.180
-  type: ss
 - cipher: chacha20-ietf-poly1305
-  name: '🇩🇪[www.v2nodes.com] ss-DE-1627... #2'
+  name: '🇩🇪[www.v2nodes.com] ss-DE-1627... #1'
   password: yb8c8s5gpblyhia7
   port: 443
   server: 172.238.113.152
@@ -383,10 +427,15 @@ proxies:
   port: 19999
   server: 152.233.20.235
   type: ss
-- cipher: chacha20-ietf-poly1305
-  name: 🇳🇱NL_3|2.8MB/s
-  password: gAw6IR1oWX52SIqv3kQJPl3pOWcBI-Z20F3YpXYsADo
-  port: 443
-  server: a-3f5364904830.cuivert.ir
+- cipher: aes-256-gcm
+  name: '🏳[www.v2nodes.com] ss- #4'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 95.177.109.35
   type: ss
-  udp: true
+- cipher: aes-256-gcm
+  name: '🏳[www.v2nodes.com] ss- #5'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 64.204.147.180
+  type: ss

@@ -21,10 +21,30 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: DE 🇩🇪 | @Raydikalx | 629ABD
+  name: DE 🇩🇪 | @Raydikalx | 1A57D2
   network: tcp
-  port: 1270
-  server: 64.204.147.242
+  port: 11371
+  server: 151.242.31.123
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: DE 🇩🇪 | @Raydikalx | 33E708
+  network: tcp
+  port: 2095
+  server: ape.malwarewatch.info
+  servername: ''
+  tls: false
+  type: vmess
+  uuid: e10b6c95-7923-471a-9967-73ee7cf26cea
+- alterId: 0
+  cipher: auto
+  name: DE 🇩🇪 | @Raydikalx | 6BCD58
+  network: tcp
+  port: 11371
+  server: 151.242.31.15
+  servername: xmfhlpy.com
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -49,35 +69,6 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: DE 🇩🇪 | @Raydikalx | B28D80
-  network: tcp
-  port: 11371
-  server: 151.242.31.87
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: DE 🇩🇪 | @Raydikalx | C59226
-  network: tcp
-  port: 1270
-  server: 64.204.147.125
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: DE 🇩🇪 | @Raydikalx | CEB36D
-  network: tcp
-  port: 11371
-  server: 64.204.147.87
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
   name: DE 🇩🇪 | @Raydikalx | CF0EAC
   network: tcp
   port: 11371
@@ -87,10 +78,38 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
+  name: DE 🇩🇪 | @Raydikalx | F4BF07
+  network: tcp
+  port: 11371
+  server: 64.204.147.150
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: DE 🇩🇪 | @Raydikalx | FB67CF
+  network: tcp
+  port: 11371
+  server: 64.204.147.87
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
   name: DE 🇩🇪 | @Raydikalx | FDDF0F
   network: tcp
   port: 11371
   server: 151.242.31.177
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: DE 🇩🇪 | @Raydikalx | FE5618
+  network: tcp
+  port: 11371
+  server: 64.204.147.60
   servername: xmfhlpy.com
   tls: true
   type: vmess
@@ -107,45 +126,13 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: DE 🇩🇪 | @Raydikalx | FF3490
+  name: '🇩🇪 德国 | DEU #26'
   network: tcp
-  port: 1270
-  server: 151.242.31.197
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alpn:
-  - ''
-  alterId: 0
-  cipher: auto
-  http-opts:
-    headers:
-      Host:
-      - ir.sanich.loc.cc
-    method: GET
-    path:
-    - /google.com
-  name: '🇩🇪 德国 | DEU #18'
-  network: http
-  port: 25833
-  server: ir.sanich.loc.cc
-  skip-cert-verify: true
+  port: 443
+  server: 188.40.20.154
   tls: false
   type: vmess
-  udp: true
-  uuid: 38c5f7a1-c8bf-423f-b817-efb9b4f65180
-- alterId: 0
-  cipher: auto
-  name: 🇩🇪 德国 | DEU 10
-  network: tcp
-  port: 1270
-  server: 82.153.62.171
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  uuid: e265efc4-9000-4167-9641-151bf3876f2d
 - alterId: 0
   cipher: auto
   name: 🇩🇪 德国 | DEU 11
@@ -168,19 +155,46 @@ proxies:
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alpn:
+  - ''
+  alterId: 0
+  cipher: auto
+  name: '🇩🇪 德国 | DEU 7 #1'
+  port: 443
+  server: 188.40.20.154
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  udp: true
+  uuid: e265efc4-9000-4167-9641-151bf3876f2d
 - alterId: 0
   cipher: auto
-  name: 🇩🇪DE-130.162.47.123-8346
+  name: 🇩🇪DE-158.180.48.19-0914
   network: ws
-  port: 6854
-  server: 130.162.47.123
+  port: 23451
+  server: frankfurt.faforex.eu.org
   servername: ''
   skip-cert-verify: true
-  tls: true
+  tls: false
   type: vmess
-  uuid: b5f7e932-f730-4ad2-b425-40977b9db332
+  uuid: dc2a661c-b3eb-4e39-8853-90a5f791e699
   ws-opts:
-    path: /zBLPou
+    headers:
+      Host: us-new03.daluquan.top
+    path: /itdog?ed=2560
+- alterId: 0
+  cipher: auto
+  name: 🇩🇪DE-162.55.62.193-3477
+  network: ws
+  port: 80
+  server: 162.55.62.193
+  servername: ''
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  uuid: 2aac77de-b3e4-4017-845c-ca1380f2e8d0
+  ws-opts:
+    path: /telegram-id-@privatevpns
 - alterId: 0
   cipher: auto
   name: 🇩🇪DE德国
@@ -191,22 +205,24 @@ proxies:
   tls: false
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alpn:
-  - h3
-  client-fingerprint: chrome
-  name: 🇩🇪 德国 | DEU
+- client-fingerprint: chrome
+  name: '🇩🇪 德国 | DEU #24'
   network: xhttp
-  port: 443
-  server: 52.84.150.17
-  servername: cf11.gedipo.cyou
+  port: 8443
+  server: 84.21.189.167
+  servername: de3.relaysurf.icu
   tls: true
   type: vless
-  uuid: 3c237783-311c-4558-b410-5ca74f731e94
+  udp: true
+  uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
+  xhttp-opts:
+    mode: packet-up
+    path: /connect
 - alpn:
   - h2
   - http/1.1
   client-fingerprint: firefox
-  name: '🇩🇪 德国 | DEU #11'
+  name: '🇩🇪 德国 | DEU #30'
   network: xhttp
   port: 443
   server: img.lumenassets.top
@@ -219,14 +235,22 @@ proxies:
     host: img.lumenassets.top
     mode: auto
     path: /assets/e23e6cf04eeeefcc
-- client-fingerprint: chrome
-  name: '🇩🇪 德国 | DEU #15'
-  port: 443
-  server: 109.107.190.45
-  servername: cloudflarestatus.com
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: chrome
+  name: '🇩🇪 德国 | DEU #32'
+  network: xhttp
+  port: 8443
+  server: 31.77.248.237
+  servername: fi1.relaysurf.icu
   tls: true
   type: vless
-  uuid: 44b8fb29-a671-4662-194b-ff0f50865c83
+  udp: true
+  uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
+  xhttp-opts:
+    mode: packet-up
+    path: /connect
 - encryption: mlkem768x25519plus.native.0rtt.pm7ViVtIHt3CBajw2BBghBgNIHHC8F8AWxKSOVD0eUM
   http-opts:
     headers:
@@ -235,7 +259,23 @@ proxies:
     method: GET
     path:
     - /api/v1/stream
-  name: '🇩🇪 德国 | DEU #22'
+  name: '🇩🇪 德国 | DEU #33'
+  network: http
+  port: 80
+  server: grs2.camellora1.ir
+  tls: false
+  type: vless
+  udp: true
+  uuid: f45a9021-3ce4-419b-9c43-c1f1703ee168
+- encryption: mlkem768x25519plus.native.0rtt.pm7ViVtIHt3CBajw2BBghBgNIHHC8F8AWxKSOVD0eUM
+  http-opts:
+    headers:
+      Host:
+      - tgju.org
+    method: GET
+    path:
+    - /api/v1/stream
+  name: '🇩🇪 德国 | DEU #38'
   network: http
   port: 80
   server: grs3.camellora1.ir
@@ -243,51 +283,69 @@ proxies:
   type: vless
   udp: true
   uuid: f45a9021-3ce4-419b-9c43-c1f1703ee168
-- encryption: mlkem768x25519plus.native.0rtt.q-9JU5G8qZ3ANz0caeDgtuK5vcIIeUGkTO3oz6XwG0E
-  name: '🇩🇪 德国 | DEU #23'
+- alpn:
+  - http/1.1
+  name: 🇩🇪DE_13|3.2MB/s
   network: ws
-  port: 8080
-  server: banana.waldron.ir
-  tls: false
+  port: 443
+  server: 172.67.75.172
+  servername: 9t94roac1ew8n93sdrq.pages.dev
+  tls: true
   type: vless
-  udp: true
-  uuid: 357b8e71-d117-47f0-8ce6-c40b0d82fa1f
+  uuid: 386d67dc-bf88-49fd-a570-301cbb013a33
   ws-opts:
     headers:
-      Host: Gt646Apxada0ZDI6C.zelmiko.ir
-    path: /
-- alpn:
-  - h3
-  - h2
-  - http/1.1
-  client-fingerprint: firefox
-  name: 🇩🇪DE_3|3.0MB/s
+      Host: 9t94roac1ew8n93sdrq.pages.dev
+    path: /vl/x1qQUZWxHs5IRVeRUjz7AteYS?ed=2560fp=chrome
+- name: 🇩🇪DE_18|2.0MB/s
+  network: ws
   port: 443
-  server: 208.103.161.98
-  servername: static.zeduium.com
+  server: 84.38.184.32
+  servername: 84-38-184-32.sslip.io
   tls: true
   type: vless
-  uuid: 4abc0bd1-3eac-4715-b248-c77418a0c8a1
+  uuid: 9791a066-8581-443f-84f5-2b63ba1eb4f8
+  ws-opts:
+    headers:
+      Host: 84-38-184-32.sslip.io
+    path: /stream/video41?smf_observe=m5GmY9XyqNcJARHXRT4koBYiluxXzrWjBpSH6anHHBAfp=chrome
 - alpn:
   - h2
   - http/1.1
-  client-fingerprint: firefox
-  encryption: none
-  name: 🇩🇪DE_4|1.8MB/s
-  network: xhttp
-  port: 443
-  server: media.lumenassets.top
-  servername: media.lumenassets.top
+  client-fingerprint: chrome
+  name: 🇩🇪DE_19|4.5MB/s
+  port: 8443
+  server: 84.21.189.167
+  servername: de3.relaysurf.icu
   tls: true
   type: vless
-  udp: true
-  uuid: ce93f248-c943-497e-800d-670bdaf40366
-  xhttp-opts:
-    mode: auto
-    path: /assets/2d7fabfa0608cc00
-  xudp: true
+  uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
+- name: 🇩🇪[www.v2nodes.com] vless-DE-1...
+  network: ws
+  port: 443
+  server: 45.135.235.1
+  servername: permskiykray.click
+  tls: true
+  type: vless
+  uuid: 61bbdd12-1ae7-42ad-9d76-b243c31e8516
+  ws-opts:
+    headers:
+      Host: permskiykray.click
+    path: /fp=chrome
+- name: '🇩🇪[www.v2nodes.com] vless-DE-1... #1'
+  port: 443
+  server: 91.98.98.152
+  tls: false
+  type: vless
+  uuid: e3861ee2-1512-496c-bd5f-c49ca2608776
+- name: '🇩🇪[www.v2nodes.com] vless-DE-1... #4'
+  port: 443
+  server: leviko-de2771.shopingggg.ir
+  tls: false
+  type: vless
+  uuid: 7105fc6b-928b-4526-936b-1ee8eb154796
 - client-fingerprint: chrome
-  name: '🇩🇪[www.v2nodes.com] vless-DE-1... #4'
+  name: '🇩🇪[www.v2nodes.com] vless-DE-1... #7'
   network: ws
   port: 443
   server: 45.135.235.1
@@ -303,27 +361,23 @@ proxies:
   - h2
   - http/1.1
   client-fingerprint: chrome
-  name: '🇩🇪[www.v2nodes.com] vless-DE-1... #5'
+  name: '🇩🇪[www.v2nodes.com] vless-DE-1... #8'
   port: 443
   server: g-input-1.kryvento.ir
   servername: g-output-1.kryvento.ir
   tls: true
   type: vless
   uuid: f45a9021-3ce4-419b-9c43-c1f1703ee168
-- name: '🇩🇪[www.v2nodes.com] vless-DE-1... #7'
-  port: 443
-  server: 91.98.98.152
+- name: vpnbaz
+  obfs: salamander
+  obfs-password: 141bykif4148rtll
+  password: 5wnfo81jw35128k0
+  port: 48295
+  server: 31.76.27.151
+  skip-cert-verify: false
+  sni: 31.76.27.151
   tls: false
-  type: vless
-  uuid: e3861ee2-1512-496c-bd5f-c49ca2608776
-- name: '🇩🇪[www.v2nodes.com] vless-DE-1... #8'
-  port: 443
-  server: leviko-de2771.shopingggg.ir
-  tls: false
-  type: vless
-  uuid: 7105fc6b-928b-4526-936b-1ee8eb154796
-  ws-opts:
-    path: /Cpanel/Api/Logs/key=m2tf7i63ju60i14jva3f8c2eofa3481j2ai7gpwxx3dihnqrvli1xyrqx181g4u8
+  type: hysteria2
 - cipher: aes-256-gcm
   name: shadowsocks-2192394692
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -331,279 +385,339 @@ proxies:
   server: 151.242.31.63
   type: ss
 - cipher: 2022-blake3-chacha20-poly1305
+  name: 🇩🇪 德国 | DEU
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  port: 443
+  server: 8.211.61.230
+  type: ss
+- cipher: 2022-blake3-chacha20-poly1305
   name: '🇩🇪 德国 | DEU #1'
   password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
   port: 443
-  server: 8.211.32.247
+  server: 8.211.49.41
+  type: ss
+- cipher: chacha20-ietf-poly1305
+  name: '🇩🇪 德国 | DEU #11'
+  password: yb8c8s5gpblyhia7
+  port: 8443
+  server: 172.238.113.152
   type: ss
 - cipher: 2022-blake3-chacha20-poly1305
-  name: '🇩🇪 德国 | DEU #10'
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  port: 443
-  server: 8.211.48.66
-  type: ss
-  udp: true
-- cipher: 2022-blake3-chacha20-poly1305
-  name: '🇩🇪 德国 | DEU #12'
+  name: '🇩🇪 德国 | DEU #13'
   password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
   port: 443
   server: 8.209.96.89
   type: ss
 - cipher: 2022-blake3-chacha20-poly1305
-  name: '🇩🇪 德国 | DEU #13'
+  name: '🇩🇪 德国 | DEU #14'
   password: qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI=
   port: 443
-  server: 47.87.178.216
+  server: 43.114.144.5
   type: ss
-  udp: true
 - cipher: 2022-blake3-chacha20-poly1305
-  name: '🇩🇪 德国 | DEU #16'
+  name: '🇩🇪 德国 | DEU #15'
   password: qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI=
   port: 443
-  server: 47.87.184.200
+  server: 47.87.184.38
   type: ss
-  udp: true
 - cipher: 2022-blake3-chacha20-poly1305
   name: '🇩🇪 德国 | DEU #17'
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  password: qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI=
   port: 443
-  server: 47.245.170.249
+  server: 43.114.183.175
   type: ss
-  udp: true
 - cipher: 2022-blake3-chacha20-poly1305
-  name: '🇩🇪 德国 | DEU #2'
+  name: '🇩🇪 德国 | DEU #2 #1'
   password: N1nfdDhh6qR5gkgv/z+AB0rU2t3zkKDM2vSWQ2kK4aU=
   port: 443
   server: 34.254.180.71
   type: ss
 - cipher: 2022-blake3-chacha20-poly1305
   name: '🇩🇪 德国 | DEU #20'
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  port: 443
-  server: 47.245.174.186
-  type: ss
-  udp: true
-- cipher: 2022-blake3-chacha20-poly1305
-  name: '🇩🇪 德国 | DEU #26'
-  password: qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI=
-  port: 443
-  server: 47.87.179.3
-  type: ss
-  udp: true
-- cipher: 2022-blake3-chacha20-poly1305
-  name: '🇩🇪 德国 | DEU #3'
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  port: 443
-  server: 8.211.53.194
-  type: ss
-- cipher: 2022-blake3-chacha20-poly1305
-  name: '🇩🇪 德国 | DEU #3 #1'
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  port: 443
-  server: 47.245.174.67
-  type: ss
-- cipher: 2022-blake3-chacha20-poly1305
-  name: '🇩🇪 德国 | DEU #5'
-  password: N1nfdDhh6qR5gkgv/z+AB0rU2t3zkKDM2vSWQ2kK4aU=
-  port: 443
-  server: 18.199.87.148
-  type: ss
-- cipher: 2022-blake3-chacha20-poly1305
-  name: '🇩🇪 德国 | DEU #7'
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  port: 443
-  server: 8.209.118.36
-  type: ss
-- cipher: 2022-blake3-chacha20-poly1305
-  name: '🇩🇪 德国 | DEU #9'
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  port: 443
-  server: 8.211.49.41
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇩🇪DE-151.242.31.117-0267
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 151.242.31.117
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇩🇪DE-151.242.31.135-0266
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 151.242.31.135
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇩🇪DE-151.242.31.144-0315
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 151.242.31.144
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇩🇪DE-151.242.31.162-0205
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 151.242.31.162
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇩🇪DE-151.242.31.171-5389
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 151.242.31.171
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇩🇪DE-151.242.31.189-0248
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 151.242.31.189
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇩🇪DE-151.242.31.27-0305
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 151.242.31.27
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇩🇪DE-151.242.31.36-0344
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 151.242.31.36
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇩🇪DE-151.242.31.45-0244
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 151.242.31.45
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇩🇪DE-151.242.31.72-0330
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 151.242.31.72
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇩🇪DE-151.242.31.90-0218
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 151.242.31.90
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇩🇪DE-151.242.31.99-5375
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 151.242.31.99
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇩🇪DE-158.173.140.9-0294
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 158.173.140.9
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇩🇪DE-64.204.147.108-0301
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 64.204.147.108
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇩🇪DE-64.204.147.117-0313
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 64.204.147.117
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇩🇪DE-64.204.147.153-0325
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 64.204.147.153
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇩🇪DE-64.204.147.162-0232
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 64.204.147.162
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇩🇪DE-64.204.147.198-0290
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 64.204.147.198
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇩🇪DE-64.204.147.207-0241
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 64.204.147.207
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇩🇪DE-64.204.147.225-0214
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 64.204.147.225
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇩🇪DE-64.204.147.234-0332
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 64.204.147.234
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇩🇪DE-64.204.147.243-0201
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 64.204.147.243
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇩🇪DE-64.204.147.252-0252
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 64.204.147.252
-  type: ss
-- cipher: 2022-blake3-chacha20-poly1305
-  name: 🇩🇪DE_2|2.2MB/s
   password: qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI=
   port: 443
   server: 47.87.184.48
   type: ss
   udp: true
 - cipher: 2022-blake3-chacha20-poly1305
-  name: 🇩🇪DE_6|2.6MB/s
+  name: '🇩🇪 德国 | DEU #22'
+  password: qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI=
+  port: 443
+  server: 47.87.185.104
+  type: ss
+  udp: true
+- cipher: 2022-blake3-chacha20-poly1305
+  name: '🇩🇪 德国 | DEU #23'
+  password: qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI=
+  port: 443
+  server: 47.87.181.176
+  type: ss
+  udp: true
+- cipher: 2022-blake3-chacha20-poly1305
+  name: '🇩🇪 德国 | DEU #28'
+  password: qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI=
+  port: 443
+  server: 47.87.184.200
+  type: ss
+  udp: true
+- cipher: 2022-blake3-chacha20-poly1305
+  name: '🇩🇪 德国 | DEU #3'
+  password: qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI=
+  port: 443
+  server: 47.87.178.216
+  type: ss
+- cipher: 2022-blake3-chacha20-poly1305
+  name: '🇩🇪 德国 | DEU #31'
   password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
   port: 443
-  server: 47.254.167.157
+  server: 47.245.174.186
+  type: ss
+  udp: true
+- cipher: 2022-blake3-chacha20-poly1305
+  name: '🇩🇪 德国 | DEU #34'
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  port: 443
+  server: 47.254.130.164
+  type: ss
+  udp: true
+- cipher: 2022-blake3-chacha20-poly1305
+  name: '🇩🇪 德国 | DEU #36'
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  port: 443
+  server: 8.211.51.189
+  type: ss
+  udp: true
+- cipher: 2022-blake3-chacha20-poly1305
+  name: '🇩🇪 德国 | DEU #37'
+  password: qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI=
+  port: 443
+  server: 47.87.179.3
+  type: ss
+  udp: true
+- cipher: 2022-blake3-chacha20-poly1305
+  name: '🇩🇪 德国 | DEU #4 #1'
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  port: 443
+  server: 8.211.53.194
+  type: ss
+- cipher: 2022-blake3-chacha20-poly1305
+  name: '🇩🇪 德国 | DEU #5'
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  port: 443
+  server: 8.211.48.66
+  type: ss
+- cipher: 2022-blake3-chacha20-poly1305
+  name: '🇩🇪 德国 | DEU #7'
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  port: 443
+  server: 47.245.170.249
+  type: ss
+- cipher: 2022-blake3-chacha20-poly1305
+  name: '🇩🇪 德国 | DEU #8'
+  password: baBXuW0Z8T38K2Hk7a8LV5kVNX2Shpgqo5mUFJ3bFa4=
+  port: 443
+  server: 3.252.250.91
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇩🇪DE-151.242.31.108-5263
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 151.242.31.108
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇩🇪DE-151.242.31.117-0251
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 151.242.31.117
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇩🇪DE-151.242.31.135-0228
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 151.242.31.135
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇩🇪DE-151.242.31.144-0354
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 151.242.31.144
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇩🇪DE-151.242.31.153-5235
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 151.242.31.153
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇩🇪DE-151.242.31.171-0301
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 151.242.31.171
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇩🇪DE-151.242.31.18-5234
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 151.242.31.18
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇩🇪DE-151.242.31.180-5261
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 151.242.31.180
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇩🇪DE-151.242.31.189-0247
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 151.242.31.189
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇩🇪DE-151.242.31.27-0231
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 151.242.31.27
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇩🇪DE-151.242.31.36-0232
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 151.242.31.36
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇩🇪DE-151.242.31.45-0234
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 151.242.31.45
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇩🇪DE-151.242.31.72-0246
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 151.242.31.72
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇩🇪DE-151.242.31.90-0303
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 151.242.31.90
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇩🇪DE-151.242.31.99-0229
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 151.242.31.99
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇩🇪DE-158.173.140.9-0252
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 158.173.140.9
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇩🇪DE-64.204.147.108-0253
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 64.204.147.108
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇩🇪DE-64.204.147.117-0239
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 64.204.147.117
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇩🇪DE-64.204.147.126-5369
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 64.204.147.126
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇩🇪DE-64.204.147.153-0257
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 64.204.147.153
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇩🇪DE-64.204.147.162-0261
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 64.204.147.162
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇩🇪DE-64.204.147.198-0266
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 64.204.147.198
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇩🇪DE-64.204.147.207-0223
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 64.204.147.207
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇩🇪DE-64.204.147.216-0226
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 64.204.147.216
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇩🇪DE-64.204.147.225-0292
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 64.204.147.225
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇩🇪DE-64.204.147.234-0270
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 64.204.147.234
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇩🇪DE-64.204.147.243-0238
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 64.204.147.243
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇩🇪DE-64.204.147.252-0330
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 64.204.147.252
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇩🇪DE-64.204.147.36-5337
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 64.204.147.36
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇩🇪DE-64.204.147.9-5366
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 64.204.147.9
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇩🇪DE-64.204.147.90-0332
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 64.204.147.90
+  type: ss
+- cipher: 2022-blake3-chacha20-poly1305
+  name: 🇩🇪DE_2|3.0MB/s
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  port: 443
+  server: 8.211.57.43
   type: ss
 - cipher: aes-256-gcm
   name: '🇩🇪[www.v2nodes.com] ss-DE-1626... #3'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 82.153.62.99
-  type: ss
-- cipher: aes-256-gcm
-  name: '🇩🇪[www.v2nodes.com] ss-DE-1626... #4'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 82.153.62.18
-  type: ss
-- cipher: aes-256-gcm
-  name: '🇩🇪[www.v2nodes.com] ss-DE-1626... #5'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 95.177.109.35
-  type: ss
-- cipher: aes-256-gcm
-  name: '🇩🇪[www.v2nodes.com] ss-DE-1626... #6'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
   server: 82.153.62.54
   type: ss
-- cipher: aes-256-gcm
-  name: '🇩🇪[www.v2nodes.com] ss-DE-1626... #7'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 64.204.147.180
-  type: ss
 - cipher: chacha20-ietf-poly1305
-  name: '🇩🇪[www.v2nodes.com] ss-DE-1627... #2'
+  name: '🇩🇪[www.v2nodes.com] ss-DE-1627... #1'
   password: yb8c8s5gpblyhia7
   port: 443
   server: 172.238.113.152
@@ -626,13 +740,18 @@ proxies:
   port: 19999
   server: 152.233.20.235
   type: ss
-- cipher: chacha20-ietf-poly1305
-  name: 🇳🇱NL_3|2.8MB/s
-  password: gAw6IR1oWX52SIqv3kQJPl3pOWcBI-Z20F3YpXYsADo
-  port: 443
-  server: a-3f5364904830.cuivert.ir
+- cipher: aes-256-gcm
+  name: '🏳[www.v2nodes.com] ss- #4'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 95.177.109.35
   type: ss
-  udp: true
+- cipher: aes-256-gcm
+  name: '🏳[www.v2nodes.com] ss- #5'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 64.204.147.180
+  type: ss
 - name: DE_speednode_0003
   port: 443
   server: 159.69.94.125
@@ -678,7 +797,28 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: 🇩🇪DE_3|1.0MB/s
+- name: DK_speednode_0009
+  port: 9002
+  server: 158.173.154.2
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: DK_speednode_0013
+  port: 9002
+  server: 158.173.154.5
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: US_speednode_0179
+  port: 443
+  server: 172.64.68.89
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: 🇩🇪DE_6|3.5MB/s
   password: None
   port: 443
   server: 149.36.50.1
@@ -687,3 +827,11 @@ proxies:
   type: http
   udp: true
   x-toolall-mihomo: true
+- name: 🇩🇪DE_9|4.1MB/s
+  password: 'null'
+  port: 9002
+  server: 158.173.154.2
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: 'null'
