@@ -1,37 +1,24 @@
 proxies:
 - alterId: 0
   cipher: auto
-  name: FR 🇫🇷 | @Raydikalx | A723A2
+  name: FR 🇫🇷 | @Raydikalx | 74A7AA
   network: tcp
-  port: 26126
-  server: 188.165.61.68
-  servername: ''
-  tls: false
-  type: vmess
-  uuid: b09b111e-f41c-4145-83c9-029027a5a745
-- alterId: 0
-  cipher: auto
-  name: FR 🇫🇷 | @Raydikalx | CDD54E
-  network: tcp
-  port: 11371
-  server: 91.134.35.19
+  port: 1270
+  server: 172.99.189.21
   servername: xmfhlpy.com
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: FR 🇫🇷 | @Raydikalx | D5F315
-  network: ws
-  port: 80
-  server: 145.239.55.210
-  tls: false
+  name: FR 🇫🇷 | @Raydikalx | E1B80D
+  network: tcp
+  port: 1270
+  server: 167.17.64.238
+  skip-cert-verify: true
+  tls: true
   type: vmess
-  uuid: 9315d5cd-56fd-40c9-83c8-d5a26aaded8f
-  ws-opts:
-    headers:
-      Host: google.whatsapp.snapp.torob.basalam.fortresshost.ir.
-    path: /
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
   name: 🇫🇷 法国 | FRA
@@ -78,7 +65,7 @@ proxies:
   type: trojan
 - alpn:
   - http/1.1
-  name: '🇫🇷[www.v2nodes.com] trojan-FR-... #2'
+  name: '🇫🇷[www.v2nodes.com] trojan-FR-... #1'
   network: ws
   password: 790c6741-ea40-4af2-99e5-8eaf193d8acc
   port: 2053

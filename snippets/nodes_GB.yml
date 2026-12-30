@@ -1,16 +1,6 @@
 proxies:
 - alterId: 0
   cipher: auto
-  name: GB 🇬🇧 | @Raydikalx | 01252A
-  network: tcp
-  port: 1270
-  server: 188.191.111.18
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
   name: GB 🇬🇧 | @Raydikalx | 0D64C7
   network: tcp
   port: 11371
@@ -30,23 +20,26 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: GB 🇬🇧 | @Raydikalx | 24FD97
+  name: GB 🇬🇧 | @Raydikalx | 0FCB5E
   network: tcp
-  port: 11371
-  server: 82.153.62.105
+  port: 2053
+  server: node-uk.connectsuite.org
+  servername: ''
   tls: true
   type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  uuid: 72f2cbe4-2874-45b7-b6aa-b93077c10c72
 - alterId: 0
   cipher: auto
-  name: GB 🇬🇧 | @Raydikalx | 580022
-  network: tcp
-  port: 11371
-  server: 87.82.61.69
-  servername: xmfhlpy.com
-  tls: true
+  name: GB 🇬🇧 | @Raydikalx | 4B9793
+  network: ws
+  port: 80
+  server: 57.129.132.223
+  servername: ''
+  tls: false
   type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  uuid: a25cbf11-2908-4a1b-a3a8-9a571777dca3
+  ws-opts:
+    path: /vmess/
 - alterId: 0
   cipher: auto
   name: GB 🇬🇧 | @Raydikalx | 63AE95
@@ -68,16 +61,6 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: GB 🇬🇧 | @Raydikalx | 9C1DA9
-  network: tcp
-  port: 1270
-  server: 87.82.61.35
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
   name: GB 🇬🇧 | @Raydikalx | A42C8D
   network: tcp
   port: 1270
@@ -88,20 +71,10 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: GB 🇬🇧 | @Raydikalx | E2E786
+  name: GB 🇬🇧 | @Raydikalx | A574A1
   network: tcp
   port: 11371
-  server: 188.191.111.36
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: vmess-2211757178
-  network: tcp
-  port: 1270
-  server: 185.122.130.17
-  servername: xmfhlpy.com
+  server: 82.153.62.78
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -116,6 +89,32 @@ proxies:
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 64
+  cipher: auto
+  name: 🇬🇧GB-140.99.120.187-8323
+  network: ws
+  port: 443
+  server: 140.99.120.187
+  servername: ''
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 418048af-a293-4b99-9b0c-98ca3580dd24
+  ws-opts:
+    path: /path/1689935243027
+- alterId: 64
+  cipher: auto
+  name: 🇬🇧GB-140.99.128.86-8320
+  network: ws
+  port: 443
+  server: 140.99.128.86
+  servername: ''
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 418048af-a293-4b99-9b0c-98ca3580dd24
+  ws-opts:
+    path: /path/1689673828070
 - cipher: aes-256-gcm
   name: 🇬🇧GB-82.153.233.27-0236
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -212,12 +211,6 @@ proxies:
   port: 19999
   server: 82.153.62.9
   type: ss
-- cipher: aes-256-gcm
-  name: 🇬🇧GB-82.153.62.90-0216
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 82.153.62.90
-  type: ss
 - cipher: chacha20-ietf-poly1305
   name: 🇬🇧GB-82.38.31.179-0335
   password: k1dBOmOB4oqi7Ump37a1bQ
@@ -271,12 +264,6 @@ proxies:
   password: k1dBOmOB4oqi7Ump37a1bQ
   port: 8080
   server: 82.38.31.192
-  type: ss
-- cipher: chacha20-ietf-poly1305
-  name: 🇬🇧GB-82.38.31.193-0243
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  port: 8080
-  server: 82.38.31.193
   type: ss
 - cipher: chacha20-ietf-poly1305
   name: 🇬🇧GB-82.38.31.194-0282

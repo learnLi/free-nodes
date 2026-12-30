@@ -1,20 +1,10 @@
 proxies:
 - alterId: 0
   cipher: auto
-  name: SE 🇸🇪 | @Raydikalx | 751D97
-  network: tcp
-  port: 1270
-  server: 151.247.88.17
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: SE 🇸🇪 | @Raydikalx | 995D7C
+  name: SE 🇸🇪 | @Raydikalx | 12E32C
   network: tcp
   port: 11371
-  server: 151.247.88.42
+  server: 151.247.88.33
   servername: xmfhlpy.com
   tls: true
   type: vmess
@@ -29,22 +19,34 @@ proxies:
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alpn:
+  - ''
+  alterId: 0
+  cipher: auto
+  http-opts:
+    headers:
+      Host:
+      - ttse.sublinkplas.ir
+    method: GET
+    path:
+    - /
+  name: '🇸🇪 瑞典 | SWE #1'
+  network: http
+  port: 37703
+  server: ttse.sublinkplas.ir
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 4cfde5b5-6548-4801-b6a1-b7b4b1059185
 - client-fingerprint: chrome
-  encryption: none
-  name: 🇸🇪SE_1|3.4MB/s
-  network: xhttp
+  name: 🇸🇪SE_1|4.5MB/s
   port: 443
   server: 52.84.150.167
   servername: sh.zyrpaketsalam.online
   tls: true
   type: vless
-  udp: true
   uuid: 65e817bd-d972-489d-865c-1a165dee79df
-  xhttp-opts:
-    host: sh.zyrpaketsalam.online
-    mode: packet-up
-    path: /api/sync/v3
-  xudp: true
 - cipher: aes-256-gcm
   name: '🇸🇪[www.v2nodes.com] ss-SE-1615... #1'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=

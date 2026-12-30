@@ -1,4 +1,19 @@
 proxies:
+- alterId: 0
+  cipher: auto
+  name: 🇰🇷KR-43.201.103.12-1020
+  network: ws
+  port: 29930
+  server: 43.201.103.12
+  servername: ''
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  uuid: f46b2e2a-e02c-437a-833c-023410840a80
+  ws-opts:
+    headers:
+      Host: 43.201.103.12
+    path: /f46b2e2a-e02c-437a-833c-023410840a80
 - cipher: chacha20-ietf-poly1305
   name: 🇰🇷KR_1|1017KB/s
   password: NGmZZD-VDMrdpAkaML3pxBfL
