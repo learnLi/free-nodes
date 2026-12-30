@@ -1,6 +1,16 @@
 proxies:
 - alterId: 0
   cipher: auto
+  name: GB 🇬🇧 | @Raydikalx | 1DDA26
+  network: tcp
+  port: 1270
+  server: 82.110.60.44
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
   name: GB 🇬🇧 | @Raydikalx | 4B9793
   network: ws
   port: 80
@@ -13,27 +23,38 @@ proxies:
     path: /vmess/
 - alterId: 0
   cipher: auto
-  name: GB 🇬🇧 | @Raydikalx | 9C02BC
+  name: GB 🇬🇧 | @Raydikalx | 9B90FF
   network: tcp
-  port: 11371
-  server: 82.153.62.87
+  port: 1270
+  server: 82.153.62.53
+  servername: xmfhlpy.com
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: GB 🇬🇧 | @Raydikalx | A26980
+  name: GB 🇬🇧 | @Raydikalx | 9C5DDD
+  network: tcp
+  port: 11371
+  server: 82.153.62.142
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: GB 🇬🇧 | @Raydikalx | 9D0023
   network: ws
   port: 80
-  server: 57.129.132.223
+  server: 57.128.164.21
   servername: ''
   tls: false
   type: vmess
-  uuid: a25cbf11-2908-4a1b-a3a8-9a571777dca3
+  uuid: d94c0c3e-94cc-4177-ae6d-9a2ead84cd97
   ws-opts:
     headers:
-      Host: google.com
-    path: /vmess/
+      Host: https.http.www.net.com.ramseyv2.ir.
+    path: /d3d3LmlyYW5ob3N0LmNvbQ==?ed=2560
 - alterId: 0
   cipher: auto
   name: GB 🇬🇧 | @Raydikalx | A574A1
@@ -45,63 +66,23 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: GB 🇬🇧 | @Raydikalx | A6B09E
-  network: tcp
-  port: 1270
-  server: 87.82.61.80
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: GB 🇬🇧 | @Raydikalx | BB898E
+  name: GB 🇬🇧 | @Raydikalx | F9829E
   network: tcp
   port: 11371
-  server: 87.83.1.15
+  server: 82.153.233.15
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: GB 🇬🇧 | @Raydikalx | FA1873
+  network: tcp
+  port: 1270
+  server: 82.153.62.135
   servername: xmfhlpy.com
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 64
-  cipher: auto
-  name: 🇬🇧GB-140.99.120.187-8323
-  network: ws
-  port: 443
-  server: 140.99.120.187
-  servername: ''
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 418048af-a293-4b99-9b0c-98ca3580dd24
-  ws-opts:
-    path: /path/1689935243027
-- alterId: 0
-  cipher: auto
-  name: 🇬🇧GB-198.244.232.39-3122
-  network: ws
-  port: 2096
-  server: 198.244.232.39
-  servername: ''
-  skip-cert-verify: true
-  tls: false
-  type: vmess
-  uuid: df46384b-1ad5-40a6-812e-48d60fb80283
-  ws-opts:
-    path: /
-- alterId: 0
-  cipher: auto
-  name: 🇬🇧GB-51.89.138.147-0441
-  network: ws
-  port: 80
-  server: 51.89.138.147
-  servername: 51.89.138.147
-  skip-cert-verify: false
-  tls: false
-  type: vmess
-  uuid: 0f95cb36-4f7d-45be-b44d-d7a4f221ad49
-  ws-opts:
-    path: /vmess
 - alpn:
   - h2
   client-fingerprint: chrome
@@ -206,6 +187,12 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 82.153.233.54
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇬🇧GB-82.153.62.108-0259
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 82.153.62.108
   type: ss
 - cipher: aes-256-gcm
   name: 🇬🇧GB-82.153.62.117-5194
@@ -322,6 +309,12 @@ proxies:
   server: 82.38.31.184
   type: ss
 - cipher: chacha20-ietf-poly1305
+  name: 🇬🇧GB-82.38.31.187-0262
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  port: 8080
+  server: 82.38.31.187
+  type: ss
+- cipher: chacha20-ietf-poly1305
   name: 🇬🇧GB-82.38.31.189-0271
   password: k1dBOmOB4oqi7Ump37a1bQ
   port: 8080
@@ -332,12 +325,6 @@ proxies:
   password: k1dBOmOB4oqi7Ump37a1bQ
   port: 8080
   server: 82.38.31.190
-  type: ss
-- cipher: chacha20-ietf-poly1305
-  name: 🇬🇧GB-82.38.31.191-0265
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  port: 8080
-  server: 82.38.31.191
   type: ss
 - cipher: chacha20-ietf-poly1305
   name: 🇬🇧GB-82.38.31.192-0260
@@ -483,13 +470,12 @@ proxies:
   port: 443
   server: 66.163.117.245
   type: ss
-- name: SE_speednode_0124
-  port: 8443
-  server: 77.221.136.60
+- name: 🇬🇧GB_2|2.1MB/s
+  port: 443
+  server: 185.164.138.156
   skip-cert-verify: true
   tls: true
   type: http
-  udp: true
 - name: GB_speednode_0028
   password: -D3s0GRfhYcd9Z4vaBy04ina
   port: 62000

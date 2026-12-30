@@ -1,15 +1,17 @@
 proxies:
 - alterId: 0
   cipher: auto
-  name: KR 🇰🇷 | @Raydikalx | 26D86F
+  name: 🇰🇷KR-152.69.230.170-0149
   network: ws
-  port: 23620
-  server: 161.118.136.62
+  port: 80
+  server: 152.69.230.170
   servername: ''
+  skip-cert-verify: true
   tls: false
   type: vmess
-  uuid: 6843fee4-fb63-4e90-bda9-039e68aa0c43
-  ws-opts: {}
+  uuid: 6aa24ded-5f15-48c7-8cba-3e2a159d6b77
+  ws-opts:
+    path: /
 - name: '🇰🇷[www.v2nodes.com] vless-KR-1... #1'
   network: ws
   port: 25555

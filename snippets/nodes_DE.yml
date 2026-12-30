@@ -21,35 +21,6 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: DE 🇩🇪 | @Raydikalx | 1A57D2
-  network: tcp
-  port: 11371
-  server: 151.242.31.123
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: DE 🇩🇪 | @Raydikalx | 33E708
-  network: tcp
-  port: 2095
-  server: ape.malwarewatch.info
-  servername: ''
-  tls: false
-  type: vmess
-  uuid: e10b6c95-7923-471a-9967-73ee7cf26cea
-- alterId: 0
-  cipher: auto
-  name: DE 🇩🇪 | @Raydikalx | 6BCD58
-  network: tcp
-  port: 11371
-  server: 151.242.31.15
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
   name: DE 🇩🇪 | @Raydikalx | 85E70F
   network: tcp
   port: 1270
@@ -69,19 +40,30 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: DE 🇩🇪 | @Raydikalx | CF0EAC
+  name: DE 🇩🇪 | @Raydikalx | A93900
+  network: tcp
+  port: 38998
+  server: 178.83.45.29
+  servername: ''
+  tls: false
+  type: vmess
+  uuid: 48422300-458f-4dbb-b0f5-96f45450ab9f
+- alterId: 0
+  cipher: auto
+  name: DE 🇩🇪 | @Raydikalx | B28D80
   network: tcp
   port: 11371
-  server: 64.204.147.249
+  server: 151.242.31.87
+  servername: xmfhlpy.com
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: DE 🇩🇪 | @Raydikalx | F4BF07
+  name: DE 🇩🇪 | @Raydikalx | CF0EAC
   network: tcp
   port: 11371
-  server: 64.204.147.150
+  server: 64.204.147.249
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -100,16 +82,6 @@ proxies:
   network: tcp
   port: 11371
   server: 151.242.31.177
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: DE 🇩🇪 | @Raydikalx | FE5618
-  network: tcp
-  port: 11371
-  server: 64.204.147.60
   servername: xmfhlpy.com
   tls: true
   type: vmess
@@ -169,32 +141,19 @@ proxies:
   uuid: e265efc4-9000-4167-9641-151bf3876f2d
 - alterId: 0
   cipher: auto
-  name: 🇩🇪DE-158.180.48.19-0914
+  name: 🇩🇪DE-57.129.64.238-1155
   network: ws
-  port: 23451
-  server: frankfurt.faforex.eu.org
+  port: 443
+  server: 57.129.64.238
   servername: ''
   skip-cert-verify: true
-  tls: false
+  tls: true
   type: vmess
-  uuid: dc2a661c-b3eb-4e39-8853-90a5f791e699
+  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
   ws-opts:
     headers:
-      Host: us-new03.daluquan.top
-    path: /itdog?ed=2560
-- alterId: 0
-  cipher: auto
-  name: 🇩🇪DE-162.55.62.193-3477
-  network: ws
-  port: 80
-  server: 162.55.62.193
-  servername: ''
-  skip-cert-verify: true
-  tls: false
-  type: vmess
-  uuid: 2aac77de-b3e4-4017-845c-ca1380f2e8d0
-  ws-opts:
-    path: /telegram-id-@privatevpns
+      Host: kapelleng.com
+    path: /linkvws
 - alterId: 0
   cipher: auto
   name: 🇩🇪DE德国
