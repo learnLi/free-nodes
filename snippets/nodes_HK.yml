@@ -1,88 +1,39 @@
 proxies:
 - alterId: 0
   cipher: auto
-  name: HK3
+  name: vmess-2171045258
   network: tcp
-  port: 23309
-  server: 45.194.20.61
-  servername: ''
-  tls: false
-  type: vmess
-  uuid: c5f7bfab-65d0-4741-9b19-b9665e66c60c
-- alterId: 0
-  cipher: auto
-  name: vmess-2177090773
-  network: tcp
-  port: 11371
-  server: 151.247.44.15
+  port: 1270
+  server: 151.247.44.8
   servername: xmfhlpy.com
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
+- alterId: 64
   cipher: auto
-  name: '🇭🇰 香港 | HKG #2'
+  name: 🇭🇰HK-64.120.121.21-1218
   network: ws
-  port: 80
-  server: 47.86.198.75
+  port: 30002
+  server: 64.120.121.21
+  servername: ''
   skip-cert-verify: true
-  tls: false
-  type: vmess
-  uuid: f0d3987f-84f5-417d-95ad-2a2f3df2a00c
-  ws-opts:
-    headers:
-      Host: realname.chinatelecomhk.com
-    path: /spn.html
-- alterId: 0
-  cipher: auto
-  name: 🇭🇰HK-8.218.140.111-5880
-  network: ws
-  port: 34193
-  server: 8.218.140.111
-  servername: 8.218.140.111
-  skip-cert-verify: false
-  tls: false
-  type: vmess
-  uuid: 544bf832-7df2-4ce1-aafc-9258a28b7cfb
-  ws-opts:
-    path: /hk
-- alterId: 0
-  cipher: auto
-  name: 🇭🇰HK-8.218.85.43-7209
-  network: http
-  port: 43645
-  server: 8.218.85.43
-  servername: 8.218.85.43
-  skip-cert-verify: false
-  tls: false
-  type: vmess
-  uuid: 0cd2e2c0-ef4f-4a49-a89f-ee2552aed247
-- alterId: '0'
-  cipher: auto
-  name: 🇭🇰HK_1|1.1MB/s
-  network: ws
-  port: 443
-  server: copies-prevent-corporate-matt.trycloudflare.com
-  servername: copies-prevent-corporate-matt.trycloudflare.com
-  skip-cert-verify: false
   tls: true
   type: vmess
-  udp: true
-  uuid: 2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea
+  uuid: b2aea3f4-c6bb-4efa-bc44-85fe0bb9aaf7
   ws-opts:
     headers:
-      Host: copies-prevent-corporate-matt.trycloudflare.com
-    path: /2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea-vm
-  xudp: true
-- cipher: chacha20-ietf-poly1305
-  name: 香港|@ripaojiedian
-  password: '!!str 428873705822'
-  port: 30341
-  server: 34.150.88.71
-  type: ss
+      Host: www.19509655.xyz
+    path: /path/191019072927
+- name: '🇭🇰 香港 | HKG #6'
+  password: 02e79dc6-40ed-41f6-b810-1c59980da3fe
+  port: 55619
+  server: 152.175.12.244
+  skip-cert-verify: true
+  sni: www.biliimg.com
+  type: trojan
   udp: true
 - cipher: aes-256-gcm
-  name: '🏳[www.v2nodes.com] ss- #11'
+  name: '🇭🇰[www.v2nodes.com] ss-HK-1625... #1'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 151.247.44.9

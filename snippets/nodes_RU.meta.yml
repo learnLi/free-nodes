@@ -1,18 +1,8 @@
 proxies:
-- alpn:
-  - h2
-  - http/1.1
-  client-fingerprint: chrome
-  encryption: none
-  name: RU VLESS-45 | free-nodes
-  network: xhttp
-  port: 443
-  server: 5k7bjl.edge-assets.ru
-  servername: 5k7bjl.edge-assets.ru
-  tls: true
-  type: vless
-  uuid: 9f0831c9-913f-42b4-aa6b-fe0cd728a152
-  ws-opts:
-    headers:
-      Host: 5k7bjl.edge-assets.ru
-    path: /api/v1/4x3hls9l/sync/
+- name: 🇷🇺[www.v2nodes.com] trojan-RU-...
+  password: ec372a36-5e22-4901-84dc-a1b1f68bcb20
+  port: 55619
+  server: 152.175.12.244
+  skip-cert-verify: true
+  sni: www.biliimg.com
+  type: trojan

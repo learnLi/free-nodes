@@ -1,10 +1,44 @@
 proxies:
-- name: TW TROJAN-29 | free-nodes
+- alterId: 0
+  cipher: auto
+  name: 🇹🇼TW-45.121.51.103-1389
+  network: http
+  port: 20715
+  server: 45.121.51.103
+  servername: ''
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  uuid: f6406b6d-5487-46da-f793-46611269a306
+- name: 台湾2|@ripaojiedian
   network: ws
-  password: 2c366360-0333-4738-9423-6d5b378e3594
+  password: a8a9664f-4d98-49bd-8c61-be1d2af257e1
   port: 443
-  server: zephyr-tw2.bpca2026.top
-  sni: zephyr-tw2.bpca2026.top
+  server: zephyr-tw1.bpca2026.top
+  skip-cert-verify: true
+  sni: zephyr-tw1.bpca2026.top
   type: trojan
   ws-opts:
+    headers:
+      Host: zephyr-tw1.bpca2026.top
     path: '%2Fimages'
+- name: '🇹🇼 台湾2|@ripaojiedian #1'
+  network: ws
+  password: a8a9664f-4d98-49bd-8c61-be1d2af257e1
+  port: 443
+  server: zephyr-tw1.bpca2026.top
+  skip-cert-verify: true
+  sni: zephyr-tw1.bpca2026.top
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      Host: zephyr-tw1.bpca2026.top
+    path: /images
+- name: 🇹🇼TW_1|1.2MB/s
+  password: exaxgqkKkd0TAMrCxeonWg==
+  port: 1443
+  server: twmoon1-cdn-route.couldflare-cdn.com
+  tls: true
+  type: http
+  username: mrwdfNTD8M79LCukCieldrqZWqs=

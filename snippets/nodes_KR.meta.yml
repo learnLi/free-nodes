@@ -1,17 +1,58 @@
 proxies:
 - alterId: 0
   cipher: auto
-  name: 🇰🇷KR-152.69.230.170-0149
+  name: KR 🇰🇷 | @Raydikalx | 9F3BE6
   network: ws
   port: 80
-  server: 152.69.230.170
-  servername: ''
-  skip-cert-verify: true
+  server: 132.145.80.230
   tls: false
   type: vmess
-  uuid: 6aa24ded-5f15-48c7-8cba-3e2a159d6b77
+  uuid: 5155860e-d07d-46c3-9128-3afbd84626c7
   ws-opts:
-    path: /
+    headers:
+      Host: 132.145.80.230
+    path: /cctv13.m3u8
+- alterId: 0
+  cipher: auto
+  name: 🇰🇷KR-1.238.102.214-7192
+  network: ws
+  port: 30001
+  server: 1.238.102.214
+  servername: p3.chigua.tk
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  uuid: ffffffff-ffff-ffff-ffff-ffffffffffff
+  ws-opts:
+    path: /vmess
+- client-fingerprint: firefox
+  name: 韩国2|@ripaojiedian
+  network: ws
+  port: 37020
+  server: 124.57.36.207
+  servername: firefly-free-nodes.pages.dev
+  skip-cert-verify: true
+  tls: true
+  type: vless
+  uuid: d9863405-25e6-4359-8fe4-2d7856c3fb1c
+  ws-opts:
+    headers:
+      Host: firefly-free-nodes.pages.dev
+    path: /flow=
+- client-fingerprint: firefox
+  name: 韩国|@ripaojiedian
+  network: ws
+  port: 58337
+  server: 152.67.211.114
+  servername: firefly-free-nodes-91k.pages.dev
+  skip-cert-verify: true
+  tls: true
+  type: vless
+  uuid: 92ab1244-9730-48d4-a899-2eb0619bd04f
+  ws-opts:
+    headers:
+      Host: firefly-free-nodes-91k.pages.dev
+    path: /flow=
 - name: '🇰🇷[www.v2nodes.com] vless-KR-1... #1'
   network: ws
   port: 25555
