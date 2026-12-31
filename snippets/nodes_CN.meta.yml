@@ -1,1 +1,16 @@
-proxies: []
+proxies:
+- alterId: 0
+  cipher: auto
+  name: 🇨🇳CN-182.85.168.4-1478
+  network: ws
+  port: 43815
+  server: blog.voewl.com
+  servername: ''
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  uuid: 7a9f026f-f7a8-40ca-f2f9-3b380c287c0d
+  ws-opts:
+    headers:
+      Host: blog.voewl.com
+    path: /abc

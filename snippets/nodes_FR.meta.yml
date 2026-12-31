@@ -1,13 +1,34 @@
 proxies:
 - alterId: 0
   cipher: auto
-  name: FR 🇫🇷 | @Raydikalx | B67A73
+  name: 'FR 🇫🇷 | @Raydikalx | 035FC4 #1'
   network: tcp
-  port: 22324
-  server: 23.162.152.6
-  tls: false
+  port: 1270
+  server: 167.17.64.54
+  servername: xmfhlpy.com
+  tls: true
   type: vmess
-  uuid: 04621bae-ab36-11ec-b909-0242ac120002
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 'FR 🇫🇷 | @Raydikalx | 38C0D6 #1'
+  network: tcp
+  port: 11371
+  server: 172.99.189.214
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 'FR 🇫🇷 | @Raydikalx | 4E40FD #1'
+  network: tcp
+  port: 1270
+  server: 38.109.228.180
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alpn:
   - h2
   client-fingerprint: chrome
@@ -24,18 +45,6 @@ proxies:
     host: drdrqex.omegagr.online
     mode: stream-up
     path: /orbit/23eeb53b95f6d87647c427f667c60530
-- name: '🏳[www.v2nodes.com] vless- #5'
-  network: ws
-  port: 80
-  server: ov-france1.09vpn.com
-  servername: ov-france1.09vpn.com
-  tls: false
-  type: vless
-  uuid: 25f86cb1-2140-4085-abcb-c3a0ea7a4be0
-  ws-opts:
-    headers:
-      Host: ov-france1.09vpn.com
-    path: /vless/
 - name: FR法国丨yoyapai.com\r
   password: humanity
   port: 443
@@ -112,12 +121,6 @@ proxies:
   server: 38.109.228.110
   type: ss
 - cipher: aes-256-gcm
-  name: '🇫🇷[www.v2nodes.com] ss-FR-1615... #6'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 167.17.64.27
-  type: ss
-- cipher: aes-256-gcm
   name: '🇫🇷[www.v2nodes.com] ss-FR-1615... #7'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
@@ -172,30 +175,23 @@ proxies:
   server: 178.92.58.36
   type: ss
 - cipher: aes-256-gcm
-  name: '🇫🇷[www.v2nodes.com] ss-FR-1627... #2'
+  name: '🇫🇷[www.v2nodes.com] ss-FR-1627... #3'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 38.109.228.99
   type: ss
 - cipher: aes-256-gcm
-  name: '🇫🇷[www.v2nodes.com] ss-FR-1627... #3'
+  name: '🇫🇷[www.v2nodes.com] ss-FR-1627... #4'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 38.109.228.149
   type: ss
 - cipher: chacha20-ietf-poly1305
-  name: '🇫🇷[www.v2nodes.com] ss-FR-1627... #4'
+  name: '🇫🇷[www.v2nodes.com] ss-FR-1627... #5'
   password: rvwD6ST56X0IqCVxinkkz7
   port: 22
   server: 54.36.209.221
   type: ss
-- name: FR_speednode_0016
-  port: 23856
-  server: 51.159.225.196
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
 - name: FR_speednode_0017
   password: None
   port: 23856
@@ -235,6 +231,12 @@ proxies:
   type: http
   udp: true
   username: 0720c874-35e8-11ef-aa88-f23c913c8d2b
+- name: 🇫🇷FR_6|3.5MB/s
+  port: 443
+  server: 141.94.16.250
+  skip-cert-verify: true
+  tls: true
+  type: http
 - alpn:
   - h3
   auth-str: dongtaiwang.com
@@ -260,3 +262,18 @@ proxies:
   type: hysteria
   udp: true
   up: 11
+- alpn:
+  - h3
+  auth-str: dongtaiwang.com
+  down: '55'
+  name: 🇫🇷FR_5|1.3MB/s
+  password: dongtaiwang.com
+  port: 33221
+  server: 62.210.70.191
+  servername: bing.com
+  skip-cert-verify: true
+  sni: bing.com
+  tls: true
+  type: hysteria
+  up: '11'
+  x-toolall-mihomo: true

@@ -1,70 +1,90 @@
 proxies:
 - alterId: 0
   cipher: auto
-  name: SG 🇸🇬 | @Raydikalx | 3C2B20
+  name: 'SG 🇸🇬 | @Raydikalx | 242388 #1'
+  network: tcp
+  port: 1270
+  server: 158.173.142.208
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 'SG 🇸🇬 | @Raydikalx | A44C48 #1'
   network: raw
   port: 1270
-  server: 178.83.114.80
+  server: 178.83.114.116
   servername: xmfhlpy.com
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: SG 🇸🇬 | @Raydikalx | 7C7E96
-  network: tcp
-  port: 1270
-  server: 178.83.114.62
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: vmess-2175697796
+  name: SG 🇸🇬 | @Raydikalx | C61D22
   network: tcp
   port: 11371
-  server: 155.117.215.15
+  server: 149.88.107.54
   servername: xmfhlpy.com
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: vmess-2246441941
-  network: tcp
-  port: 11371
-  server: 149.88.106.69
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 64
-  cipher: auto
-  name: 🇸🇬SG-118.107.46.173-8221
-  network: ws
-  port: 443
-  server: 118.107.46.173
-  servername: ''
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 418048af-a293-4b99-9b0c-98ca3580dd24
-  ws-opts:
-    path: /path/080712342310
-- alterId: 0
-  cipher: auto
-  name: 🇸🇬SG-157.230.36.235-2882
+  name: '🇸🇬SG-139.99.61.154-1393 #1'
   network: ws
   port: 80
-  server: 157.230.36.235
+  server: 139.99.61.154
   servername: ''
   skip-cert-verify: true
   tls: false
   type: vmess
-  uuid: b484d576-b3e3-4ac5-b108-88a300dfe7e3
+  uuid: 932a1f0d-f5ce-418d-8560-c88f53c534b9
   ws-opts:
-    path: /graphql
+    headers:
+      Host: 139.99.61.154
+    path: /vmess
+- alterId: 0
+  cipher: auto
+  name: '🇸🇬SG-15.235.147.186-0101 #1'
+  network: ws
+  port: 80
+  server: 15.235.147.186
+  servername: ''
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  uuid: 6fea1649-425b-4092-bf53-29792152c925
+  ws-opts:
+    headers:
+      Host: 15.235.147.186
+    path: /sshkit/Ertusg86/635014638c264/
+- alterId: 0
+  cipher: auto
+  name: '🇸🇬SG-15.235.192.196-3293 #1'
+  network: ws
+  port: 80
+  server: 15.235.192.196
+  servername: ''
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  uuid: 3701ded3-09ba-4154-970d-a9f4a090a382
+  ws-opts:
+    path: /vmess
+- alterId: 4
+  cipher: auto
+  name: 🇸🇬SG-159.223.32.230-5491
+  network: ws
+  port: 8080
+  server: 159.223.32.230
+  servername: ''
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  uuid: d019484c-2181-4d4a-a0fb-302a55351156
+  ws-opts:
+    path: /cctv13/hd.m3u8
 - name: '🇸🇬[www.v2nodes.com] trojan-SG-... #1'
   network: ws
   password: ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f

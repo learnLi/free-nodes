@@ -1,30 +1,52 @@
 proxies:
 - alterId: 0
   cipher: auto
-  name: vmess-2171045258
+  name: HK 🇭🇰 | @Raydikalx | 554545
   network: tcp
-  port: 1270
-  server: 151.247.44.8
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 64
-  cipher: auto
-  name: 🇭🇰HK-64.120.121.21-1218
-  network: ws
-  port: 30002
-  server: 64.120.121.21
+  port: 21035
+  server: dog-tw.kunlun01dns.com
   servername: ''
   skip-cert-verify: true
-  tls: true
+  tls: false
   type: vmess
-  uuid: b2aea3f4-c6bb-4efa-bc44-85fe0bb9aaf7
+  uuid: 9464ca40-dd75-3742-a628-d931a9f413b2
+- alterId: 0
+  cipher: auto
+  name: 🇭🇰 Hong Kong هنگ کنگ
+  network: ws
+  port: 54809
+  server: 8.210.140.23
+  servername: ''
+  tls: false
+  type: vmess
+  uuid: fde73daf-cc67-42f3-9935-35b132b01abd
   ws-opts:
-    headers:
-      Host: www.19509655.xyz
-    path: /path/191019072927
-- name: '🇭🇰 香港 | HKG #6'
+    path: /arki?ed=2048
+- alterId: 0
+  cipher: auto
+  name: 🇭🇰HK-185.14.47.240-3589
+  network: ws
+  port: 2086
+  server: 185.14.47.240
+  servername: ''
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  uuid: 7a8a19ec-94f5-4262-edbe-a308e1d0c66d
+  ws-opts:
+    path: /aries
+- alterId: 0
+  cipher: auto
+  name: 🇭🇰HK-8.210.248.210-1442
+  network: http
+  port: 54570
+  server: 8.210.248.210
+  servername: ''
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  uuid: aa1d02a4-60e6-4671-8107-4d5e6bacd265
+- name: '🇭🇰 香港 | HKG #5'
   password: 02e79dc6-40ed-41f6-b810-1c59980da3fe
   port: 55619
   server: 152.175.12.244
@@ -32,8 +54,14 @@ proxies:
   sni: www.biliimg.com
   type: trojan
   udp: true
-- cipher: aes-256-gcm
+- cipher: chacha20-ietf-poly1305
   name: '🇭🇰[www.v2nodes.com] ss-HK-1625... #1'
+  password: woHsND8gRnonokyrw9G0NjfOvmd5IWpsEZZWKfHY2jM
+  port: 3443
+  server: 38.207.142.92
+  type: ss
+- cipher: aes-256-gcm
+  name: '🏳[www.v2nodes.com] ss- #23'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 151.247.44.9
