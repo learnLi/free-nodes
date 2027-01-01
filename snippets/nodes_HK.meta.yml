@@ -1,65 +1,15 @@
 proxies:
 - alterId: 0
   cipher: auto
-  name: 🇭🇰HK-20.239.145.115-0860
-  network: ws
-  port: 443
-  server: 20.239.145.115
-  servername: ''
-  skip-cert-verify: true
-  tls: false
-  type: vmess
-  uuid: 4893ed3e-8a5f-48dc-aa1e-bbc2e67a065b
-  ws-opts:
-    path: /
-- alterId: 0
-  cipher: auto
-  name: 🇭🇰HK-47.242.21.177-1444
+  name: 🇭🇰HK-47.242.61.125-1556
   network: http
-  port: 51007
-  server: 47.242.21.177
+  port: 51784
+  server: 47.242.61.125
   servername: ''
   skip-cert-verify: true
   tls: false
   type: vmess
-  uuid: 318b3dd1-09cf-4980-81ed-6cf689e5825a
-- alterId: 64
-  cipher: auto
-  name: 🇭🇰HK-64.120.121.21-1234
-  network: ws
-  port: 30002
-  server: 64.120.121.21
-  servername: ''
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: b2aea3f4-c6bb-4efa-bc44-85fe0bb9aaf7
-  ws-opts:
-    headers:
-      Host: www.19509655.xyz
-    path: /path/191019072927
-- alterId: 0
-  cipher: auto
-  name: 🇭🇰HK-8.210.234.189-1571
-  network: http
-  port: 46644
-  server: 8.210.234.189
-  servername: ''
-  skip-cert-verify: true
-  tls: false
-  type: vmess
-  uuid: c25a1c9a-1c71-4c58-afba-66eed738b22b
-- alterId: 0
-  cipher: auto
-  name: 🇭🇰HK-8.210.34.212-1575
-  network: http
-  port: 51578
-  server: 8.210.34.212
-  servername: ''
-  skip-cert-verify: true
-  tls: false
-  type: vmess
-  uuid: 24cfd28c-a3d7-4028-89e8-b25fdcb28bac
+  uuid: 431c4c01-b596-4d12-a9e6-4f7f21fe82ba
 - client-fingerprint: firefox
   name: 香港2|@ripaojiedian
   network: ws
@@ -76,7 +26,7 @@ proxies:
     path: /FireflyIsTrueflow=
 - alpn:
   - http/1.1
-  name: 🇭🇰[www.v2nodes.com] vless-HK-1...
+  name: 🇭🇰HK_1|1.1MB/s
   network: ws
   port: 443
   server: tool.toolfable.com
@@ -91,7 +41,7 @@ proxies:
 - alpn:
   - http/1.1
   client-fingerprint: chrome
-  name: '🇭🇰[www.v2nodes.com] vless-HK-1... #3'
+  name: '🇭🇰[www.v2nodes.com] vless-HK-1... #1'
   network: ws
   port: 443
   server: tool.toolfable.com
