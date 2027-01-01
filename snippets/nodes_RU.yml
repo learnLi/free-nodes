@@ -1,4 +1,17 @@
 proxies:
+- alterId: 0
+  cipher: auto
+  name: 🇷🇺 RU俄罗斯(mibei77.com 米贝节点分享)
+  network: ws
+  port: 443
+  server: 89.44.193.52
+  tls: true
+  type: vmess
+  uuid: 34417210-fdd7-4168-f99f-9b68e8874a7d
+  ws-opts:
+    headers:
+      Host: zhongya.glnyhlgc.com
+    path: /7788/secret
 - name: 🇷🇺[www.v2nodes.com] trojan-RU-...
   password: ec372a36-5e22-4901-84dc-a1b1f68bcb20
   port: 55619

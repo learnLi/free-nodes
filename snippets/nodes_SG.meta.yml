@@ -1,41 +1,21 @@
 proxies:
 - alterId: 0
   cipher: auto
-  name: SG 🇸🇬 | @Raydikalx | 7C4116
-  network: raw
-  port: 1270
-  server: 178.83.114.107
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: SG 🇸🇬 | @Raydikalx | AF7D9A
-  network: tcp
-  port: 1270
-  server: 178.83.114.89
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: SG 🇸🇬 | @Raydikalx | B5390E
-  network: tcp
-  port: 10086
-  server: 195.133.135.238
-  servername: ''
-  tls: false
-  type: vmess
-  uuid: b831381d-6324-4d53-ad4f-8cda48b30811
-- alterId: 0
-  cipher: auto
-  name: vmess-2222709956
+  name: SG 🇸🇬 | @Raydikalx | 3DB8E1
   network: tcp
   port: 11371
-  server: 91.124.168.6
+  server: 178.83.114.105
   servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: vmess-2221704288
+  network: tcp
+  port: 1270
+  server: 178.83.114.80
+  servername: ''
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -57,58 +37,34 @@ proxies:
     headers:
       Host: sg2.spread-dev.com
     path: /a596c1dbbd730/
-- alterId: 0
+- alterId: 4
   cipher: auto
-  name: 🇸🇬SG-129.150.44.64-3263
+  name: 🇸🇬SG-103.253.26.134-1514
   network: ws
-  port: 46075
-  server: 129.150.44.64
+  port: 443
+  server: 103.253.26.134
   servername: ''
   skip-cert-verify: true
-  tls: false
+  tls: true
   type: vmess
-  uuid: da257e73-f02b-45ab-9916-7baf154c47a3
+  uuid: aba50dd4-5484-3b05-b14a-4661caf862d5
   ws-opts:
-    path: /jhndsmlanj11223
+    headers:
+      Host: eeh7iewe.com
+    path: /ws
 - alterId: 0
   cipher: auto
-  name: 🇸🇬SG-139.99.61.154-2978
-  network: ws
-  port: 80
-  server: 139.99.61.154
-  servername: ''
-  skip-cert-verify: true
-  tls: false
-  type: vmess
-  uuid: 6a620223-84f8-40f4-b6ba-ed6abfe4e4f2
-  ws-opts:
-    path: /vmess
-- alterId: 0
-  cipher: auto
-  name: 🇸🇬SG-139.99.61.53-0406
+  name: 🇸🇬SG-139.99.61.53-5343
   network: ws
   port: 80
   server: 139.99.61.53
-  servername: 139.99.61.53
-  skip-cert-verify: false
-  tls: false
-  type: vmess
-  uuid: 60f30e26-0af7-4b64-ba94-71450ed77e23
-  ws-opts:
-    path: /vmess
-- alterId: 0
-  cipher: auto
-  name: 🇸🇬SG-15.235.192.196-3259
-  network: ws
-  port: 80
-  server: 15.235.192.196
   servername: ''
   skip-cert-verify: true
   tls: false
   type: vmess
-  uuid: 3701ded3-09ba-4154-970d-a9f4a090a382
+  uuid: ce3868a4-e2ca-4a6f-8731-e7e88d098886
   ws-opts:
-    path: /vmess
+    path: /
 - name: 🇸🇬[www.v2nodes.com] vless-SG-1...
   network: ws
   port: 443
@@ -121,7 +77,7 @@ proxies:
     headers:
       Host: orc.a56.me
     path: /cdnwssecurity=tls
-- name: '🇸🇬[www.v2nodes.com] vless-SG-1... #2'
+- name: '🇸🇬[www.v2nodes.com] vless-SG-1... #3'
   port: 443
   server: 163.128.99.186
   tls: false
@@ -136,14 +92,14 @@ proxies:
 - alpn:
   - h2
   client-fingerprint: chrome
-  name: '🇸🇬[www.v2nodes.com] vless-SG-1... #7'
+  name: '🇸🇬[www.v2nodes.com] vless-SG-1... #6'
   port: 443
   server: specialforces.asia
   servername: m.zoom.us
   tls: true
   type: vless
   uuid: ced310d4-b55a-484a-a048-7d5151347c55
-- name: '🇸🇬[www.v2nodes.com] vless-SG-1... #8'
+- name: '🇸🇬[www.v2nodes.com] vless-SG-1... #7'
   network: ws
   port: 45119
   server: 138.2.102.168
@@ -154,18 +110,6 @@ proxies:
     headers:
       Host: 138.2.102.168
     path: /
-- name: '🇸🇬[www.v2nodes.com] vless-SG-1... #9'
-  network: ws
-  port: 443
-  server: 104.19.0.1
-  servername: orc.a56.me
-  tls: true
-  type: vless
-  uuid: 54b0b6d1-c378-47ae-b4f7-b1755bd6c63a
-  ws-opts:
-    headers:
-      Host: orc.a56.me
-    path: /cdnws
 - name: 🇸🇬[www.v2nodes.com] vless-SG-3...
   network: ws
   port: 443
@@ -207,6 +151,18 @@ proxies:
   port: 443
   server: www.getlucky.com
   servername: vp60.cc.cd
+  tls: false
+  type: vless
+  uuid: 7b102311-43fd-4e8f-877e-8090623c101d
+  ws-opts:
+    headers:
+      Host: vp60.cc.cd
+    path: /Telegram🇨🇳+@WangCai2fp=chromesecurity=tls
+- name: '🇸🇬[www.v2nodes.com] vless-SG-7... #1'
+  network: ws
+  port: 443
+  server: www.getlucky.com
+  servername: vp60.cc.cd
   tls: true
   type: vless
   uuid: 7b102311-43fd-4e8f-877e-8090623c101d
@@ -227,13 +183,7 @@ proxies:
       Host: jiangjc.pages.dev
     path: /
 - cipher: aes-256-gcm
-  name: '🇸🇬[www.v2nodes.com] ss-SG-1615... #2'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 149.88.107.74
-  type: ss
-- cipher: aes-256-gcm
-  name: '🇸🇬[www.v2nodes.com] ss-SG-1615... #3'
+  name: '🇸🇬[www.v2nodes.com] ss-SG-1615... #1'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 149.88.107.47
@@ -250,3 +200,24 @@ proxies:
   port: 19999
   server: 91.124.168.9
   type: ss
+- name: 🇸🇬SG_1|1.2MB/s
+  port: 443
+  server: 185.250.38.135
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: 🇸🇬SG_2|1.0MB/s
+  port: 443
+  server: 154.26.138.233
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: 🇸🇬SG_3|2.1MB/s
+  port: 443
+  server: 154.26.138.216
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true

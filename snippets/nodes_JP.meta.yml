@@ -1,39 +1,41 @@
 proxies:
-- alterId: 64
+- alterId: 0
   cipher: auto
-  name: 🇯🇵JP-104.219.208.195-1194
+  name: JP VMESS-05 | free-nodes
   network: ws
-  port: 34001
-  server: 104.219.208.195
+  port: 26965
+  server: 129.225.236.29
   servername: ''
-  skip-cert-verify: true
-  tls: true
+  tls: false
   type: vmess
-  uuid: 418048af-a293-4b99-9b0c-98ca3580dd24
+  uuid: 8a2fb1ed-0a9f-4de4-b16e-41c6014db025
   ws-opts:
     headers:
-      Host: www.56982071.xyz
-    path: /path/191019072927
-- alterId: 1
+      Host: www.bing.com
+    path: /8a2fb1ed-0a9f-4de4-b16e-41c6014db025-vm
+- alterId: 0
   cipher: auto
-  name: 🇯🇵JP_3|3.8MB/s
+  name: JP 🇯🇵 | @Raydikalx | 2F2D37
   network: tcp
-  port: 444
-  server: 7gqt4-g01.jp04-3771-vm0.entry.fr0307a.art
+  port: 32515
+  server: 141.11.139.102
+  servername: ''
+  tls: false
+  type: vmess
+  uuid: 081dbf5a-d8b6-40c8-96f8-3c4ca9f50442
+- alterId: 0
+  cipher: auto
+  name: 🇯🇵JP-138.2.39.67-2595
+  network: ws
+  port: 80
+  server: 138.2.39.67
+  servername: ''
   skip-cert-verify: true
   tls: false
   type: vmess
-  uuid: 7a6cb59b-fbcd-3f50-b5f2-a2534326c4c8
-- alterId: 1
-  cipher: auto
-  name: 🇯🇵JP_4|4.8MB/s
-  network: tcp
-  port: 21581
-  server: 01eb6-g01.jp03-7d22-vm0.entry.fr0307a.art
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 7a6cb59b-fbcd-3f50-b5f2-a2534326c4c8
+  uuid: ab335c88-d14a-4e67-b52c-54ed8be80c49
+  ws-opts:
+    path: /
 - alterId: 0
   cipher: auto
   name: 🇳🇬NG尼日利亚
@@ -114,20 +116,6 @@ proxies:
     headers:
       Host: itunes.apple.com
     path: /wsflow=
-- client-fingerprint: firefox
-  name: 日本6|@ripaojiedian
-  network: ws
-  port: 15039
-  server: 152.69.201.51
-  servername: firefly-free-nodes.pages.dev
-  skip-cert-verify: true
-  tls: true
-  type: vless
-  uuid: d9863405-25e6-4359-8fe4-2d7856c3fb1c
-  ws-opts:
-    headers:
-      Host: firefly-free-nodes.pages.dev
-    path: /flow=
 - client-fingerprint: chrome
   name: 日本|@ripaojiedian
   network: ws
@@ -159,7 +147,7 @@ proxies:
 - alpn:
   - http/1.1
   client-fingerprint: chrome
-  name: '🇯🇵 日本 | JPN #3'
+  name: '🇯🇵 日本 | JPN #2'
   network: ws
   port: 443
   server: 35.78.169.69
@@ -172,25 +160,19 @@ proxies:
     headers:
       Host: magic-c1j.pages.dev
     path: /
-- name: '🇯🇵[www.v2nodes.com] vless-JP-1... #1'
+- name: 🇯🇵[www.v2nodes.com] vless-JP-1...
   port: 443
   server: 23.175.24.62
   tls: false
   type: vless
   uuid: f0c9d84f-f740-4652-9ebb-d9dcca00c69f
 - cipher: aes-128-gcm
-  name: '🇯🇵 日本 | JPN #5'
+  name: '🇯🇵 日本 | JPN #4'
   password: hujqk3mw215gsiodv849
   port: 7360
   server: 47.103.146.126
   type: ss
   udp: true
-- cipher: aes-256-gcm
-  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #20'
-  password: '!!str 123456'
-  port: 5555
-  server: 8.209.221.90
-  type: ss
 - cipher: aes-256-gcm
   name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #21'
   password: '!!str 123456'
@@ -252,6 +234,12 @@ proxies:
   server: 8.216.9.42
   type: ss
 - cipher: aes-256-gcm
+  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #31'
+  password: '!!str 123456'
+  port: 5555
+  server: 8.216.15.30
+  type: ss
+- cipher: aes-256-gcm
   name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #32'
   password: '!!str 123456'
   port: 5555
@@ -306,7 +294,7 @@ proxies:
   server: 47.74.18.249
   type: ss
 - cipher: aes-256-gcm
-  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #5'
+  name: '🏳[www.v2nodes.com] ss- #17'
   password: '!!str 123456'
   port: 5555
   server: 8.209.249.190
