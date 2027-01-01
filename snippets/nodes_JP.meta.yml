@@ -1,20 +1,7 @@
 proxies:
 - alterId: 0
   cipher: auto
-  name: JP 🇯🇵 | @Raydikalx | 1E1C14
-  network: ws
-  port: 80
-  server: 168.138.43.75
-  tls: false
-  type: vmess
-  uuid: 11c3627f-31e8-4695-dfbd-34076e2f1f5d
-  ws-opts:
-    headers:
-      Host: jp01.a0a.xyz
-    path: /cctv13.m3u8
-- alterId: 0
-  cipher: auto
-  name: '🇯🇵JP-147.78.244.7-1538 #1'
+  name: 🇯🇵JP-147.78.244.7-1538
   network: ws
   port: 443
   server: 147.78.244.7
@@ -27,39 +14,6 @@ proxies:
     headers:
       Host: virmach.qweasdzxc.gq
     path: /
-- alterId: 2
-  cipher: auto
-  name: 🇯🇵JP-153.122.173.53-3361
-  network: ws
-  port: 32407
-  server: 153.122.173.53
-  servername: ''
-  skip-cert-verify: true
-  tls: false
-  type: vmess
-  uuid: 26c5fdc7-b3be-3482-9a45-d97b958a889a
-  ws-opts:
-    path: /v2ray
-- alterId: 1
-  cipher: auto
-  name: 🇯🇵JP_3|3.8MB/s
-  port: 444
-  server: 7gqt4-g01.jp04-3771-vm0.entry.fr0307a.art
-  skip-cert-verify: true
-  tls: false
-  type: vmess
-  udp: true
-  uuid: 7a6cb59b-fbcd-3f50-b5f2-a2534326c4c8
-- alterId: 1
-  cipher: auto
-  name: 🇯🇵JP_4|4.8MB/s
-  port: 21581
-  server: 01eb6-g01.jp03-7d22-vm0.entry.fr0307a.art
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 7a6cb59b-fbcd-3f50-b5f2-a2534326c4c8
 - alterId: 0
   cipher: auto
   name: 🇳🇬NG尼日利亚
@@ -168,7 +122,23 @@ proxies:
     headers:
       Host: itunes.apple.com
     path: /wsflow=
-- name: 🇯🇵[www.v2nodes.com] vless-JP-1...
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  name: '🇯🇵 日本 | JPN #1'
+  network: ws
+  port: 443
+  server: 35.78.169.69
+  servername: magic-c1j.pages.dev
+  tls: true
+  type: vless
+  udp: true
+  uuid: 0e32ff3b-6d67-45da-8846-2331f05b2bb8
+  ws-opts:
+    headers:
+      Host: magic-c1j.pages.dev
+    path: /
+- name: '🇯🇵[www.v2nodes.com] vless-JP-1... #1'
   port: 443
   server: 23.175.24.62
   tls: false
@@ -189,15 +159,13 @@ proxies:
   skip-cert-verify: true
   type: trojan
   udp: true
-- name: 🇯🇵254686 | ⚡️Telegram = t.me/S...
-  obfs: salamander
-  obfs-password: bstvav34c52yyiry
-  password: vn6ur865fuguzrhm
-  port: 10646
-  server: 156.231.116.252
-  sni: 156.231.116.252
-  tls: false
-  type: hysteria2
+- cipher: aes-128-gcm
+  name: '🇯🇵 日本 | JPN #3'
+  password: hujqk3mw215gsiodv849
+  port: 7360
+  server: 47.103.146.126
+  type: ss
+  udp: true
 - cipher: aes-256-gcm
   name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #17'
   password: '!!str 123456'
@@ -244,37 +212,37 @@ proxies:
   name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #27'
   password: '!!str 123456'
   port: 5555
-  server: 8.216.15.30
+  server: 8.216.6.19
   type: ss
 - cipher: aes-256-gcm
   name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #28'
   password: '!!str 123456'
   port: 5555
-  server: 8.216.6.19
-  type: ss
-- cipher: aes-256-gcm
-  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #29'
-  password: '!!str 123456'
-  port: 5555
   server: 8.216.18.170
   type: ss
 - cipher: aes-256-gcm
-  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #31'
+  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #30'
   password: '!!str 123456'
   port: 5555
   server: 8.216.6.223
   type: ss
 - cipher: aes-256-gcm
-  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #32'
+  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #31'
   password: '!!str 123456'
   port: 5555
   server: 47.74.17.125
   type: ss
 - cipher: aes-256-gcm
-  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #33'
+  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #32'
   password: '!!str 123456'
   port: 5555
   server: 8.216.9.217
+  type: ss
+- cipher: aes-256-gcm
+  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #33'
+  password: '!!str 123456'
+  port: 5555
+  server: 8.216.14.94
   type: ss
 - cipher: aes-256-gcm
   name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #34'
@@ -295,26 +263,8 @@ proxies:
   server: 8.209.249.190
   type: ss
 - cipher: aes-256-gcm
-  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #37'
+  name: '🏳[www.v2nodes.com] ss- #30'
   password: '!!str 123456'
   port: 5555
-  server: 8.209.221.90
+  server: 8.216.15.30
   type: ss
-- cipher: aes-256-gcm
-  name: '🏳[www.v2nodes.com] ss- #24'
-  password: '!!str 123456'
-  port: 5555
-  server: 8.216.14.94
-  type: ss
-- name: 🇯🇵JP_2|1.8MB/s
-  port: 443
-  server: fan.587475.xyz
-  sni: fan.587475.xyz
-  tls: true
-  type: http
-- name: 🇯🇵JP_1|4.4MB/s
-  password: EGJDy5Kg
-  port: 42000
-  server: 103.248.150.50
-  type: socks5
-  username: paZFN3JA

@@ -1,7 +1,7 @@
 proxies:
 - alterId: 0
   cipher: auto
-  name: 'TW 🇹🇼 | @Raydikalx | 060651 #1'
+  name: TW 🇹🇼 | @Raydikalx | 060651
   network: raw
   port: 11371
   server: 136.176.200.15
@@ -11,41 +11,16 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: 🇹🇼TW-165.154.246.107-1516
+  name: 🇹🇼TW-104.29.64.2-1273
   network: ws
-  port: 80
-  server: 165.154.246.107
+  port: 443
+  server: 104.29.64.2
   servername: ''
   skip-cert-verify: true
-  tls: false
+  tls: true
   type: vmess
-  uuid: fa0702f4-8ec9-48e5-9b53-a0afb7c3717e
+  uuid: f33957e8-372e-4fba-99ed-f4db32cce9e5
   ws-opts:
     headers:
-      Host: tms.dingtalk.com
-    path: /
-- name: 台湾2|@ripaojiedian
-  network: ws
-  password: a8a9664f-4d98-49bd-8c61-be1d2af257e1
-  port: 443
-  server: zephyr-tw1.bpca2026.top
-  skip-cert-verify: true
-  sni: zephyr-tw1.bpca2026.top
-  type: trojan
-  ws-opts:
-    headers:
-      Host: zephyr-tw1.bpca2026.top
-    path: '%2Fimages'
-- name: 🇹🇼 台湾2|@ripaojiedian
-  network: ws
-  password: a8a9664f-4d98-49bd-8c61-be1d2af257e1
-  port: 443
-  server: zephyr-tw1.bpca2026.top
-  skip-cert-verify: true
-  sni: zephyr-tw1.bpca2026.top
-  type: trojan
-  udp: true
-  ws-opts:
-    headers:
-      Host: zephyr-tw1.bpca2026.top
-    path: /images
+      Host: fr2.cfcdn4.xyz
+    path: /ray

@@ -13,8 +13,18 @@ proxies:
     headers:
       Host: firefly-free-nodes.pages.dev
     path: /flow=
+- name: '🇰🇷 韩国 | KOR #2'
+  network: ws
+  port: 443
+  server: 8.220.219.254
+  tls: false
+  type: vless
+  udp: true
+  uuid: dc764d09-375d-4697-99cf-ffe6b3b01f96
+  ws-opts:
+    path: /ws
 - client-fingerprint: firefox
-  name: 韩国|@ripaojiedian
+  name: 🇰🇷[www.v2nodes.com] vless-KR
   network: ws
   port: 58337
   server: 152.67.211.114
@@ -27,7 +37,7 @@ proxies:
     headers:
       Host: firefly-free-nodes-91k.pages.dev
     path: /flow=
-- name: '🇰🇷[www.v2nodes.com] vless-KR-1... #1'
+- name: '🇰🇷[www.v2nodes.com] vless-KR-1... #2'
   network: ws
   port: 25555
   server: 152.69.226.63
@@ -36,16 +46,6 @@ proxies:
   uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
   ws-opts:
     path: /
-- auth: 7e68e32f-8015-4f37-9082-70e8b0b58043
-  fingerprint: 89:61:86:FE:B2:0C:B7:40:31:87:A4:5F:F3:BD:5D:DC:8B:FB:DD:41:9D:77:9D:55:D7:86:18:9D:36:73:1A:69
-  name: '🇰🇷 韩国 | KOR #1'
-  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
-  port: 443
-  server: 43.203.192.202
-  skip-cert-verify: true
-  sni: www.bing.com
-  tls: false
-  type: hysteria2
 - cipher: chacha20-ietf-poly1305
   name: 🇰🇷[www.v2nodes.com] ss-KR-1126...
   password: '!!str 12242'
