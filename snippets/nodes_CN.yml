@@ -1,10 +1,27 @@
 proxies:
 - alterId: 0
   cipher: auto
-  name: CN 🇨🇳 | @Raydikalx | DD7B6D
-  network: tcp
-  port: 50013
-  server: 36.133.78.37
+  name: 🇨🇳CN-153.101.64.221-2223
+  network: ws
+  port: 40013
+  server: 153.101.64.221
+  servername: ''
+  skip-cert-verify: true
   tls: false
   type: vmess
-  uuid: e37149b8-63df-4b4e-bd17-d7fc0b3009db
+  uuid: 5716c1b4-c2d3-4a9d-a9a8-5d9919d0ed8f
+  ws-opts:
+    path: /qwe123321ewq
+- alterId: 0
+  cipher: auto
+  name: 🇨🇳CN-223.111.202.139-2376
+  network: ws
+  port: 63086
+  server: 223.111.202.139
+  servername: ''
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: e159f409-af0e-38b6-b34e-404a98089471
+  ws-opts:
+    path: /mugua

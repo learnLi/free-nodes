@@ -1,31 +1,40 @@
 proxies:
-- alterId: 64
-  cipher: auto
-  name: 🇰🇷KR-104.37.215.102-1213
-  network: ws
-  port: 443
-  server: 104.37.215.102
-  servername: ''
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 418048af-a293-4b99-9b0c-98ca3580dd24
-  ws-opts:
-    headers:
-      Host: www.31733109.xyz
-    path: /path/191019072927
 - alterId: 0
   cipher: auto
-  name: 🇰🇷KR-13.125.24.112-4611
+  name: KR 🇰🇷 | @Raydikalx | 232D4A
+  network: tcp
+  port: 1270
+  server: 158.247.225.206
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇰🇷KR-152.69.230.170-0473
   network: ws
-  port: 49517
-  server: 13.125.24.112
-  servername: ''
-  skip-cert-verify: true
+  port: 80
+  server: 152.69.230.170
+  servername: 152.69.230.170
+  skip-cert-verify: false
   tls: false
   type: vmess
-  uuid: b5b5209f-bcbd-4bac-b044-0d179698c62d
+  uuid: 6aa24ded-5f15-48c7-8cba-3e2a159d6b77
   ws-opts:
+    path: /
+- alterId: 0
+  cipher: auto
+  name: 🇰🇷KR韩国
+  network: ws
+  port: 16616
+  server: dp8yk.xiaoyan.io
+  servername: ''
+  tls: false
+  type: vmess
+  uuid: 904f0569-8695-466f-97cf-0de2face1b46
+  ws-opts:
+    headers:
+      Host: f9309cc88637c26f552a1a64fb311cae.mobgslb.tbcache.com
     path: /
 - client-fingerprint: firefox
   name: 韩国2|@ripaojiedian
@@ -41,17 +50,20 @@ proxies:
     headers:
       Host: firefly-free-nodes.pages.dev
     path: /flow=
-- name: '🇰🇷 韩国 | KOR #4'
+- name: 🇰🇷[www.v2nodes.com] vless-KR
   network: ws
-  port: 443
-  server: 8.220.219.254
+  port: 58337
+  server: 152.67.211.114
+  servername: firefly-free-nodes-91k.pages.dev
+  skip-cert-verify: true
   tls: false
   type: vless
-  udp: true
-  uuid: dc764d09-375d-4697-99cf-ffe6b3b01f96
+  uuid: 92ab1244-9730-48d4-a899-2eb0619bd04f
   ws-opts:
-    path: /ws
-- name: 🇰🇷[www.v2nodes.com] vless-KR
+    headers:
+      Host: firefly-free-nodes-91k.pages.dev
+    path: /flow=fp=firefoxsecurity=tls
+- name: '🇰🇷[www.v2nodes.com] vless-KR #1'
   network: ws
   port: 58337
   server: 152.67.211.114
@@ -64,20 +76,15 @@ proxies:
     headers:
       Host: firefly-free-nodes-91k.pages.dev
     path: /flow=fp=firefox
-- client-fingerprint: firefox
-  name: '🇰🇷[www.v2nodes.com] vless-KR #1'
+- name: '🇰🇷[www.v2nodes.com] vless-KR-1... #1'
   network: ws
-  port: 58337
-  server: 152.67.211.114
-  servername: firefly-free-nodes-91k.pages.dev
-  skip-cert-verify: true
-  tls: true
+  port: 443
+  server: 8.220.219.254
+  tls: false
   type: vless
-  uuid: 92ab1244-9730-48d4-a899-2eb0619bd04f
+  uuid: dc764d09-375d-4697-99cf-ffe6b3b01f96
   ws-opts:
-    headers:
-      Host: firefly-free-nodes-91k.pages.dev
-    path: /flow=
+    path: /ws
 - name: '🇰🇷[www.v2nodes.com] vless-KR-1... #2'
   network: ws
   port: 25555
